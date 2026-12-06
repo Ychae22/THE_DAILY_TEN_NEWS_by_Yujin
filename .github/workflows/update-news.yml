@@ -1,0 +1,43 @@
+name: Daily News Auto Update
+
+on:
+  schedule:
+    # 매일 오전 07:00 KST (22:00 UTC) & 오후 13:00 KST (04:00 UTC)
+    - cron: '0 22 * * *'
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news-update
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest news from 14 Korean outlets
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File scripts/fetch_news.ps1
+
+      - name: Commit and push updated news data
+        shell: pwsh
+        run: |
+          $kst = [System.TimeZoneInfo]::ConvertTimeFromUtc([DateTime]::UtcNow, [System.TimeZoneInfo]::FindSystemTimeZoneById("Korea Standard Time"))
+          $stamp = $kst.ToString("yyyy-MM-dd HH:mm")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet
+          if ($LASTEXITCODE -ne 0) {
+            git commit -m "chore(news): update daily news ($stamp KST)"
+            git push
+          } else {
+            Write-Host "No changes in data/ to commit."
+          }

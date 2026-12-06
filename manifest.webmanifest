@@ -1,0 +1,32 @@
+{
+  "name": "THE DAILY TEN NEWS by Yujin",
+  "short_name": "Daily Ten",
+  "description": "Google 뉴스 · 중앙일보 · 조선일보 · 동아일보 · 연합뉴스 · 매일경제 · 한국경제 · 머니투데이 · 이데일리 · 서울경제 · 조선비즈 · 헤럴드경제 · 아시아경제 · 파이낸셜뉴스 데일리 뉴스 웹매거진",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F3EC",
+  "theme_color": "#F6F3EC",
+  "lang": "ko",
+  "categories": ["news", "magazines"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
