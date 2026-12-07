@@ -41,7 +41,7 @@ Google 뉴스 · 중앙일보 · 조선일보 · 동아일보 · 연합뉴스 ·
 
 ### 방법 B. 밖에서도 24시간·매일 자동 업데이트로 쓰기 (GitHub Pages + GitHub Actions)
 - 이 저장소에는 `.github/workflows/update-news.yml` 자동 수집 워크플로우가 포함되어 있습니다.
-- 매일 **오전 07:00 / 오후 13:00 (KST)** 에 14개 언론사 최신 기사를 자동 수집·중복 정리하여 `data/`를 갱신하며, GitHub 저장소의 **Actions → Daily News Auto Update → Run workflow** 버튼으로 언제든 수동 갱신할 수 있습니다.
+- 매일 **06:17 · 07:13 · 12:43 · 18:17 (KST)** 에 14개 언론사 최신 기사를 자동 수집·중복 정리하여 `data/`를 갱신하며(정각 부하 누락 방지를 위한 비정각 + 오전 백업 슬롯), GitHub 저장소의 **Actions → Daily News Auto Update → Run workflow** 버튼으로 언제든 수동 갱신할 수 있습니다.
 - GitHub Pages 주소로 휴대폰에서 접속한 뒤 `홈 화면에 추가`하면 PC를 꺼둬도 매일 최신 뉴스를 앱처럼 볼 수 있습니다.
 
 ---

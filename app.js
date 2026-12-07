@@ -55,7 +55,8 @@
     economySource: 'all',     // outlet chip filter inside economy tab
     openRows: new Set(),      // preserves open accordion rows across bookmark toggles
     bookmarks: loadBookmarks(),
-    deferredInstallPrompt: null
+    deferredInstallPrompt: null,
+    lastFetchedAt: 0
   };
 
   const el = {
@@ -189,6 +190,7 @@
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
       state.data = data;
+      state.lastFetchedAt = Date.now();
       renderAll();
       return true;
     } catch {
@@ -920,13 +922,37 @@
 
   function registerServiceWorker() {
     if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.register('./sw.js').then((reg) => {
+        reg.update().catch(() => {});
+      }).catch(() => {});
     }
+  }
+
+  // Auto-refresh when returning to the PWA/tab (e.g. next morning from background)
+  function bindAutoResumeRefresh() {
+    const MIN_REFRESH_GAP_MS = 5 * 60 * 1000;
+    const maybeRefreshLatest = () => {
+      const val = el.archiveSelect ? el.archiveSelect.value : 'latest';
+      const viewingLatest = val === 'latest' || val === 'data/latest.json';
+      if (!viewingLatest) return;
+      if (Date.now() - state.lastFetchedAt < MIN_REFRESH_GAP_MS) return;
+      loadNewsData('data/latest.json').then(() => loadArchiveList());
+    };
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') {
+        maybeRefreshLatest();
+      }
+    });
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted) maybeRefreshLatest();
+    });
   }
 
   // ---------- Init ----------
   initTheme();
   bindEvents();
+  bindAutoResumeRefresh();
   registerServiceWorker();
   loadNewsData('data/latest.json').then(() => {
     loadArchiveList();

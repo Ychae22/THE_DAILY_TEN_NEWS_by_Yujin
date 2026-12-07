@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daily-ten-v10';
+const CACHE_NAME = 'daily-ten-v11';
 const APP_SHELL = [
   './',
   './index.html',
@@ -30,12 +30,29 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET') return;
 
-  // Network-first for dynamic news JSON & API so daily updates always show fresh
+  // Network-first (no-store) for dynamic news JSON & API so daily updates always show fresh
   if (url.pathname.includes('/data/') || url.pathname.includes('/api/')) {
+    const cleanCacheKey = url.origin + url.pathname;
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'no-store' })
         .then((res) => {
           if (res.ok && url.pathname.includes('/data/')) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(cleanCacheKey, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(cleanCacheKey))
+    );
+    return;
+  }
+
+  // Network-first for HTML documents so updated app shell/scripts roll out immediately
+  if (event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/')) {
+    event.respondWith(
+      fetch(event.request, { cache: 'no-cache' })
+        .then((res) => {
+          if (res.ok) {
             const copy = res.clone();
             caches.open(CACHE_NAME).then((c) => c.put(event.request, copy));
           }
@@ -46,7 +63,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Stale-while-revalidate for app shell
+  // Stale-while-revalidate for static assets (CSS/JS/icons)
   event.respondWith(
     caches.match(event.request).then((cached) => {
       const networkFetch = fetch(event.request)

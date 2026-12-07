@@ -2,9 +2,12 @@ name: Daily News Auto Update
 
 on:
   schedule:
-    # 매일 오전 07:00 KST (22:00 UTC) & 오후 13:00 KST (04:00 UTC)
-    - cron: '0 22 * * *'
-    - cron: '0 4 * * *'
+    # GitHub Actions 정각(:00) 부하 누락 방지를 위해 비정각 분산 + 오전 백업 슬롯 포함
+    # 매일 06:17 KST (21:17 UTC) · 07:13 KST (22:13 UTC) · 12:43 KST (03:43 UTC) · 18:17 KST (09:17 UTC)
+    - cron: '17 21 * * *'
+    - cron: '13 22 * * *'
+    - cron: '43 3 * * *'
+    - cron: '17 9 * * *'
   workflow_dispatch:
 
 permissions:
@@ -37,6 +40,7 @@ jobs:
           git diff --cached --quiet
           if ($LASTEXITCODE -ne 0) {
             git commit -m "chore(news): update daily news ($stamp KST)"
+            git pull --rebase origin main
             git push
           } else {
             Write-Host "No changes in data/ to commit."
