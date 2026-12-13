@@ -2,14 +2,14 @@ window.__DAILY_BRIEF_DATA__ = {
     "meta":  {
                  "date":  "2026-12-13",
                  "displayDate":  "2026년 12월 13일 (일)",
-                 "updatedAt":  "2026-12-13 18:06",
+                 "updatedAt":  "2026-12-13 18:38",
                  "edition":  "Vol. 26.12.13",
-                 "totalCollected":  98,
-                 "duplicatesRemoved":  7,
+                 "totalCollected":  100,
+                 "duplicatesRemoved":  5,
                  "generalCount":  37,
-                 "economyCount":  61,
+                 "economyCount":  63,
                  "topCount":  10,
-                 "economyBrief":  "오늘 경제 뉴스 61건은 \u0027AI · 부동산 · 투자\u0027 키워드를 축으로 금융·증시(29건) 및 산업·테크(17건) 이슈가 시장의 핵심 흐름을 이끌고 있습니다.",
+                 "economyBrief":  "오늘 경제 뉴스 63건은 \u0027AI · 기업 · 부동산\u0027 키워드를 축으로 금융·증시(32건) 및 산업·테크(18건) 이슈가 시장의 핵심 흐름을 이끌고 있습니다.",
                  "sourceStats":  {
                                      "mk":  6,
                                      "hankyung":  7,
@@ -19,9 +19,9 @@ window.__DAILY_BRIEF_DATA__ = {
                                      "herald":  5,
                                      "yna":  8,
                                      "chosunbiz":  7,
-                                     "sedaily":  5,
+                                     "sedaily":  6,
                                      "donga":  8,
-                                     "fnnews":  6,
+                                     "fnnews":  7,
                                      "chosun":  8,
                                      "google":  10,
                                      "edaily":  7
@@ -31,111 +31,109 @@ window.__DAILY_BRIEF_DATA__ = {
                         {
                             "rank":  1,
                             "keyword":  "AI",
-                            "count":  15,
-                            "sourceCount":  8,
+                            "count":  18,
+                            "sourceCount":  7,
                             "sources":  [
                                             "조선비즈",
                                             "동아일보",
-                                            "파이낸셜뉴스",
                                             "이데일리",
+                                            "파이낸셜뉴스",
                                             "머니투데이",
                                             "한국경제",
-                                            "헤럴드경제",
-                                            "서울경제"
+                                            "헤럴드경제"
                                         ],
-                            "score":  112
+                            "score":  122
                         },
                         {
                             "rank":  2,
-                            "keyword":  "미국",
-                            "count":  9,
-                            "sourceCount":  7,
+                            "keyword":  "부동산",
+                            "count":  8,
+                            "sourceCount":  6,
                             "sources":  [
+                                            "아시아경제",
                                             "중앙일보",
-                                            "동아일보",
                                             "조선비즈",
-                                            "파이낸셜뉴스",
-                                            "이데일리",
                                             "머니투데이",
-                                            "Google 뉴스"
+                                            "서울경제",
+                                            "헤럴드경제"
                                         ],
                             "score":  66
                         },
                         {
                             "rank":  3,
-                            "keyword":  "대통령",
-                            "count":  9,
+                            "keyword":  "기업",
+                            "count":  8,
                             "sourceCount":  6,
                             "sources":  [
-                                            "중앙일보",
-                                            "동아일보",
+                                            "아시아경제",
                                             "조선비즈",
-                                            "파이낸셜뉴스",
+                                            "매일경제",
                                             "머니투데이",
-                                            "Google 뉴스"
+                                            "헤럴드경제",
+                                            "서울경제"
                                         ],
-                            "score":  66
+                            "score":  64
                         }
                     ],
     "economyTopKeywords":  [
                                {
                                    "rank":  1,
                                    "keyword":  "AI",
-                                   "count":  15,
-                                   "sourceCount":  8,
+                                   "count":  18,
+                                   "sourceCount":  7,
                                    "sources":  [
                                                    "조선비즈",
                                                    "동아일보",
-                                                   "파이낸셜뉴스",
                                                    "이데일리",
+                                                   "파이낸셜뉴스",
                                                    "머니투데이",
                                                    "한국경제",
-                                                   "헤럴드경제",
-                                                   "서울경제"
+                                                   "헤럴드경제"
                                                ],
-                                   "score":  112
+                                   "score":  122
                                },
                                {
                                    "rank":  2,
-                                   "keyword":  "부동산",
-                                   "count":  6,
-                                   "sourceCount":  5,
+                                   "keyword":  "기업",
+                                   "count":  8,
+                                   "sourceCount":  6,
                                    "sources":  [
                                                    "아시아경제",
+                                                   "조선비즈",
+                                                   "매일경제",
+                                                   "머니투데이",
+                                                   "헤럴드경제",
+                                                   "서울경제"
+                                               ],
+                                   "score":  64
+                               },
+                               {
+                                   "rank":  3,
+                                   "keyword":  "부동산",
+                                   "count":  7,
+                                   "sourceCount":  6,
+                                   "sources":  [
+                                                   "아시아경제",
+                                                   "조선비즈",
                                                    "중앙일보",
                                                    "머니투데이",
                                                    "서울경제",
                                                    "헤럴드경제"
                                                ],
-                                   "score":  52
-                               },
-                               {
-                                   "rank":  3,
-                                   "keyword":  "투자",
-                                   "count":  6,
-                                   "sourceCount":  5,
-                                   "sources":  [
-                                                   "아시아경제",
-                                                   "이데일리",
-                                                   "머니투데이",
-                                                   "파이낸셜뉴스",
-                                                   "한국경제"
-                                               ],
-                                   "score":  50
+                                   "score":  62
                                }
                            ],
     "integratedIssues":  [
                              {
                                  "rank":  1,
                                  "keyword":  "AI",
-                                 "count":  15,
-                                 "sourceCount":  8,
+                                 "count":  18,
+                                 "sourceCount":  7,
                                  "sources":  [
                                                  "동아일보",
                                                  "한국경제",
                                                  "머니투데이",
                                                  "이데일리",
-                                                 "서울경제",
                                                  "조선비즈",
                                                  "헤럴드경제",
                                                  "파이낸셜뉴스"
@@ -144,24 +142,8 @@ window.__DAILY_BRIEF_DATA__ = {
                              },
                              {
                                  "rank":  2,
-                                 "keyword":  "대통령",
-                                 "count":  10,
-                                 "sourceCount":  7,
-                                 "sources":  [
-                                                 "Google 뉴스",
-                                                 "중앙일보",
-                                                 "동아일보",
-                                                 "머니투데이",
-                                                 "조선비즈",
-                                                 "헤럴드경제",
-                                                 "파이낸셜뉴스"
-                                             ],
-                                 "url":  "https://news.google.com/search?q=%EB%8C%80%ED%86%B5%EB%A0%B9\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
-                             },
-                             {
-                                 "rank":  3,
                                  "keyword":  "미국",
-                                 "count":  9,
+                                 "count":  7,
                                  "sourceCount":  7,
                                  "sources":  [
                                                  "Google 뉴스",
@@ -175,9 +157,39 @@ window.__DAILY_BRIEF_DATA__ = {
                                  "url":  "https://news.google.com/search?q=%EB%AF%B8%EA%B5%AD\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
                              },
                              {
+                                 "rank":  3,
+                                 "keyword":  "부동산",
+                                 "count":  10,
+                                 "sourceCount":  6,
+                                 "sources":  [
+                                                 "중앙일보",
+                                                 "머니투데이",
+                                                 "서울경제",
+                                                 "조선비즈",
+                                                 "헤럴드경제",
+                                                 "아시아경제"
+                                             ],
+                                 "url":  "https://news.google.com/search?q=%EB%B6%80%EB%8F%99%EC%82%B0\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
+                             },
+                             {
                                  "rank":  4,
+                                 "keyword":  "대통령",
+                                 "count":  9,
+                                 "sourceCount":  6,
+                                 "sources":  [
+                                                 "Google 뉴스",
+                                                 "중앙일보",
+                                                 "동아일보",
+                                                 "머니투데이",
+                                                 "조선비즈",
+                                                 "헤럴드경제"
+                                             ],
+                                 "url":  "https://news.google.com/search?q=%EB%8C%80%ED%86%B5%EB%A0%B9\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
+                             },
+                             {
+                                 "rank":  5,
                                  "keyword":  "투자",
-                                 "count":  7,
+                                 "count":  8,
                                  "sourceCount":  6,
                                  "sources":  [
                                                  "한국경제",
@@ -190,7 +202,22 @@ window.__DAILY_BRIEF_DATA__ = {
                                  "url":  "https://news.google.com/search?q=%ED%88%AC%EC%9E%90\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
                              },
                              {
-                                 "rank":  5,
+                                 "rank":  6,
+                                 "keyword":  "기업",
+                                 "count":  8,
+                                 "sourceCount":  6,
+                                 "sources":  [
+                                                 "매일경제",
+                                                 "머니투데이",
+                                                 "서울경제",
+                                                 "조선비즈",
+                                                 "헤럴드경제",
+                                                 "아시아경제"
+                                             ],
+                                 "url":  "https://news.google.com/search?q=%EA%B8%B0%EC%97%85\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
+                             },
+                             {
+                                 "rank":  7,
                                  "keyword":  "서울",
                                  "count":  7,
                                  "sourceCount":  6,
@@ -205,131 +232,172 @@ window.__DAILY_BRIEF_DATA__ = {
                                  "url":  "https://news.google.com/search?q=%EC%84%9C%EC%9A%B8\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
                              },
                              {
-                                 "rank":  6,
-                                 "keyword":  "부동산",
-                                 "count":  9,
-                                 "sourceCount":  5,
-                                 "sources":  [
-                                                 "중앙일보",
-                                                 "머니투데이",
-                                                 "서울경제",
-                                                 "헤럴드경제",
-                                                 "아시아경제"
-                                             ],
-                                 "url":  "https://news.google.com/search?q=%EB%B6%80%EB%8F%99%EC%82%B0\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
-                             },
-                             {
-                                 "rank":  7,
-                                 "keyword":  "탄핵",
-                                 "count":  6,
-                                 "sourceCount":  5,
-                                 "sources":  [
-                                                 "Google 뉴스",
-                                                 "중앙일보",
-                                                 "조선일보",
-                                                 "동아일보",
-                                                 "연합뉴스"
-                                             ],
-                                 "url":  "https://news.google.com/search?q=%ED%83%84%ED%95%B5\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
-                             },
-                             {
                                  "rank":  8,
-                                 "keyword":  "성장",
+                                 "keyword":  "연속",
                                  "count":  6,
                                  "sourceCount":  5,
                                  "sources":  [
-                                                 "연합뉴스",
+                                                 "조선일보",
                                                  "매일경제",
+                                                 "머니투데이",
                                                  "이데일리",
-                                                 "헤럴드경제",
-                                                 "아시아경제"
+                                                 "조선비즈"
                                              ],
-                                 "url":  "https://news.google.com/search?q=%EC%84%B1%EC%9E%A5\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
+                                 "url":  "https://news.google.com/search?q=%EC%97%B0%EC%86%8D\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
                              },
                              {
                                  "rank":  9,
-                                 "keyword":  "억원",
+                                 "keyword":  "정부",
                                  "count":  7,
                                  "sourceCount":  5,
                                  "sources":  [
+                                                 "중앙일보",
                                                  "매일경제",
                                                  "머니투데이",
                                                  "이데일리",
-                                                 "조선비즈",
-                                                 "파이낸셜뉴스"
+                                                 "아시아경제"
                                              ],
-                                 "url":  "https://news.google.com/search?q=%EC%96%B5%EC%9B%90\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
+                                 "url":  "https://news.google.com/search?q=%EC%A0%95%EB%B6%80\u0026hl=ko\u0026gl=KR\u0026ceid=KR:ko"
                              }
                          ],
     "top10":  [
                   {
-                      "id":  "chosunbiz-2",
+                      "id":  "chosunbiz-1",
                       "sourceId":  "chosunbiz",
                       "sourceName":  "조선비즈",
                       "subSource":  "조선비즈",
                       "category":  "economy",
-                      "categoryLabel":  "금융·증시",
-                      "sourceRank":  2,
-                      "title":  "앤트로픽 이어 오픈AI도 상장 채비… 내년 상반기 IPO 추진",
-                      "summary":  "챗GPT 개발사 오픈AI가 2027년 상반기 기업공개(IPO)를 추진한다는 보도가 나왔다. 경쟁사 앤트로픽이 지난달 상장한 뒤 공모가 대비 주가가 약 50% 상승하는 등 시장 수요가 확인되자 상장 준비에 속도를 내는 모습이다. 미국 경제매체 비즈니스 인사이더는 복수의 관계자를 인용해 오픈AI가 최근 IPO 업계 관계자들에게 2027년 상반기 상장을 추진할 계획을 공유했다고 12일(현지시간) 보도했다.",
+                      "categoryLabel":  "산업·테크",
+                      "sourceRank":  1,
+                      "title":  "신세계면세점, 4회 연속 ‘소비자중심경영 사업자’ 지정… AI 상담 확대",
+                      "summary":  "신세계면세점이 소비자 보호를 위한 제도와 서비스 개선 노력을 인정받아 소비자중심경영(CCM) 사업자로 4회 연속 지정됐다고 13일 밝혔다. 공정거래위원회가 인증하고 한국소비자원이 운영하는 CCM은 기업의 모든 경영활동을 소비자 중심으로 구성하고 운영하는지를 평가하는 국가공인제도다. 올해 9월 소비자기본법 개정 시행으로 기존 ‘인증’에서 ‘사업자 지정’으로 바뀌었다.",
                       "hasRealDesc":  true,
-                      "url":  "https://biz.chosun.com/it-science/ict/2026/12/13/HSIJTMB3N5EONMFHBKH3WEEZU4/",
-                      "image":  "https://biz.chosun.com/resizer/v2/WL3W6QW6YJNXFAFEJOBAT2CRTY.jpg?auth=03111d68dbed36b8f54bf4898a1d354e93bb404ceda04d6f0b5da5be77d1638c\u0026smart=true\u0026width=3000\u0026height=2000",
-                      "publishedAt":  "2026-12-13 17:25",
-                      "relativeTime":  "42분 전",
+                      "url":  "https://biz.chosun.com/distribution/channel/2026/12/13/6SVH5DWTYVEFHDELFWN3X2D6SY/",
+                      "image":  "https://biz.chosun.com/resizer/v2/GM3DKNZZMNRTOYLBHBRTSNTGG4.jpg?auth=6eba406f8a09014bdf32eddf06a77f0f78a5d1d4b8e1fdc1e8dd29a2998352eb\u0026smart=true\u0026width=1000\u0026height=698",
+                      "publishedAt":  "2026-12-13 17:51",
+                      "relativeTime":  "47분 전",
                       "keywords":  [
                                        "AI",
-                                       "앤트로픽",
-                                       "오픈"
+                                       "기업",
+                                       "신세계면세점"
                                    ],
-                      "editorialScore":  47,
+                      "editorialScore":  49,
                       "topRank":  1
                   },
                   {
-                      "id":  "joongang-2",
+                      "id":  "joongang-7",
                       "sourceId":  "joongang",
                       "sourceName":  "중앙일보",
                       "subSource":  "중앙일보",
-                      "category":  "general",
-                      "categoryLabel":  "정치·정책",
-                      "sourceRank":  2,
-                      "title":  "G20 떠난 이 대통령…“결정적 한 방 없었다” 한준호 강행 기류",
-                      "summary":  "G20 순방 떠난 이 대통령, 한준호 임명 강행 기류 이재명 대통령이 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의 참석을 위해 13일 오후 경기 성남 서울공항에서 출국했다.",
+                      "category":  "economy",
+                      "categoryLabel":  "부동산·민생",
+                      "sourceRank":  7,
+                      "title":  "李 “부동산 불법투기 전담기구 설치…투기 이익 이상 환수”",
+                      "summary":  "이재명 대통령이 13일 “모든 불법적 부동산 투기행위에 대해서는 세무조사와 징세, 수사와 형사처벌, 전수조사와 고액과징금 등의 행정벌을 예외 없이 엄격하게 시행할 것”이라고 밝혔다. 그러면서 “이를 전담할 기구를 설치하며 그 이전이라도 전담팀을 구성해 운영할 것”이라고 강조했다.",
                       "hasRealDesc":  true,
-                      "url":  "https://www.joongang.co.kr/article/25487097",
-                      "image":  "https://pds.joongang.co.kr/news/FbMetaImage/202612/8e01f480-46c8-4af3-b72a-abfa06aea28b.jpg",
-                      "publishedAt":  "2026-12-13 16:40",
-                      "relativeTime":  "1시간 전",
+                      "url":  "https://www.joongang.co.kr/article/25487019",
+                      "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/329517a2-9094-4de1-bed2-4e3a66dc420f.jpg",
+                      "publishedAt":  "2026-12-13 09:19",
+                      "relativeTime":  "9시간 전",
                       "keywords":  [
-                                       "미국",
-                                       "대통령",
-                                       "떠난"
+                                       "부동산",
+                                       "불법투기",
+                                       "전담기구"
                                    ],
-                      "editorialScore":  40,
+                      "editorialScore":  37,
                       "topRank":  2
                   },
                   {
-                      "id":  "donga-2",
+                      "id":  "donga-6",
                       "sourceId":  "donga",
                       "sourceName":  "동아일보",
                       "subSource":  "동아일보",
-                      "category":  "general",
-                      "categoryLabel":  "정치·정책",
-                      "sourceRank":  2,
-                      "title":  "中요리사 사망케한 12세에…트럼프 “정신나간 폭력배, 합당 처벌 받아야”",
-                      "summary":  "지난달 미국 뉴욕 지하철에서 10대들에게 폭행당한 뒤 이달 4일 숨진 중국계 요리사 재키 제 차이 량(중국명 량제차이·42)을 추모하는 물결이 미국 전역으로 확산하고 있다. 특히 량 씨에게 치명상을 입힌 가해자 중 한 명이 범행 당시 12세였다는 이유로 가정법원에서 재판을 받게 되면서 ‘촉법소년(형사미성년자)’ 연령을 둘러싼 논란도 커지고 있다. 이런 가운데 도널드 트럼프 미국 대통령은 연일 미성년자의 중범죄 처벌 강화를 촉구하고 있다.",
+                      "category":  "economy",
+                      "categoryLabel":  "산업·테크",
+                      "sourceRank":  6,
+                      "title":  "삼성전자, 에이전틱 AI 내세운 프리미엄 가전으로 DX 회복 나선다",
+                      "summary":  "삼성전자가 내년 사업전략을 수립하기 위해 이달 16일부터 ‘하반기(7~12월) 글로벌 전략협의회’를 연다. 이번 전략협의회에서는 올해 전례없던 ‘칩플레이션(메모리 가격 상승)’으로 수익성이 악화된 디바이스경험(DX) 부문의 실적 개선 전략 마련에 힘을 실을 것으로 예상된다. ● 에이전틱 AI 앞세운 가전으로 수익성 회복13일 재계에 따르면 삼성전자는 16일부터 하반기 글로벌 전략협의회를 개최한다.",
                       "hasRealDesc":  true,
-                      "url":  "https://www.donga.com/news/Inter/article/all/20261213/135189913/1",
-                      "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191679.1.jpg",
-                      "publishedAt":  "2026-12-13 17:50",
-                      "relativeTime":  "17분 전",
+                      "url":  "https://www.donga.com/news/Economy/article/all/20261213/135190519/1",
+                      "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191509.1.jpg",
+                      "publishedAt":  "2026-12-13 17:25",
+                      "relativeTime":  "1시간 전",
                       "keywords":  [
-                                       "미국",
-                                       "대통령",
-                                       "요리사"
+                                       "AI",
+                                       "삼성전자",
+                                       "에이전틱"
                                    ],
-                      "editorialScore":  39,
+                      "editorialScore":  35,
                       "topRank":  3
+                  },
+                  {
+                      "id":  "hankyung-3",
+                      "sourceId":  "hankyung",
+                      "sourceName":  "한국경제",
+                      "subSource":  "한국경제",
+                      "category":  "economy",
+                      "categoryLabel":  "산업·테크",
+                      "sourceRank":  3,
+                      "title":  "AI 덕에 일감 넘쳐나는데…韓 기업들 \u0027출혈경쟁\u0027 무슨 일?",
+                      "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
+                      "hasRealDesc":  false,
+                      "url":  "https://www.hankyung.com/article/2026121367241",
+                      "image":  "",
+                      "publishedAt":  "2026-12-13 17:35",
+                      "relativeTime":  "1시간 전",
+                      "keywords":  [
+                                       "AI",
+                                       "기업",
+                                       "일감"
+                                   ],
+                      "editorialScore":  41,
+                      "topRank":  4
+                  },
+                  {
+                      "id":  "mk-5",
+                      "sourceId":  "mk",
+                      "sourceName":  "매일경제",
+                      "subSource":  "매일경제",
+                      "category":  "economy",
+                      "categoryLabel":  "산업·테크",
+                      "sourceRank":  5,
+                      "title":  "\"밸류업, 기업의 지속가능한 성장 틀서 봐야\"",
+                      "summary":  "\"밸류업은 주식시장을 부양한다는 단기적 관점을 넘어 우리 기업과 경제의 지속가능한 성장을 유도하고 지원한다는 큰 틀에서 봐야 합니다.\" 김주현 전 금융위원장(68)은 최근 매일경제..",
+                      "hasRealDesc":  true,
+                      "url":  "https://www.mk.co.kr/news/economy/12232964",
+                      "image":  "https://pimg.mk.co.kr/news/cms/202612/14/20261214_01110133000002_L00.jpg",
+                      "publishedAt":  "2026-12-13 17:04",
+                      "relativeTime":  "2시간 전",
+                      "keywords":  [
+                                       "기업",
+                                       "밸류업",
+                                       "지속가능한"
+                                   ],
+                      "editorialScore":  33,
+                      "topRank":  5
+                  },
+                  {
+                      "id":  "chosun-1",
+                      "sourceId":  "chosun",
+                      "sourceName":  "조선일보",
+                      "subSource":  "조선일보",
+                      "category":  "general",
+                      "categoryLabel":  "스포츠·연예",
+                      "sourceRank":  1,
+                      "title":  "\u0027안세영 눈물, 선배들이 갚아주네\u0027서승재-김원호, 월드파이널 중국 완파 금메달…대회 2연패, 국제대회 연속 우승으로 부활 \u0027화룡점정\u0027",
+                      "summary":  "안세영의 역사적 우승 도전을 막았던 \u0027만리장성\u0027을 남자복식 선배들이 허물었다. 배드민턴 남자복식 최강 서승재-김원호(이상 삼성생명)가 월드투어파이널 2년 연속 우승에 성공했다. 세계랭킹 1위 서승재-김원호는 13일 중국 항저우 올림픽 스포츠센터 체육관에서 벌어진 \u00272026 세계배드민턴연맹(BWF) 월드투어파이널\u0027 남자복식 결승전",
+                      "hasRealDesc":  true,
+                      "url":  "https://www.chosun.com/sports/sports_general/2026/12/13/MVSTOMBQMU4TOY3EGU4DIYLEGY/",
+                      "image":  "https://www.chosun.com/resizer/v2/G43GENZUME4DCMDFMIYDSODCMM.jpg?auth=ac9e099136d184fa867a9baa3587873c1bec7d6184f35558927573c8c7a8c630\u0026smart=true\u0026width=700\u0026height=460",
+                      "publishedAt":  "2026-12-13 18:31",
+                      "relativeTime":  "7분 전",
+                      "keywords":  [
+                                       "안세영",
+                                       "눈물",
+                                       "선배들"
+                                   ],
+                      "editorialScore":  33,
+                      "topRank":  6
                   },
                   {
                       "id":  "mt-5",
@@ -345,58 +413,14 @@ window.__DAILY_BRIEF_DATA__ = {
                       "url":  "https://www.mt.co.kr/industry/2026/12/13/2026121316431247652",
                       "image":  "",
                       "publishedAt":  "2026-12-13 16:58",
-                      "relativeTime":  "1시간 전",
+                      "relativeTime":  "2시간 전",
                       "keywords":  [
                                        "AI",
-                                       "투자",
+                                       "기업",
                                        "삼성전자"
                                    ],
                       "editorialScore":  40,
-                      "topRank":  4
-                  },
-                  {
-                      "id":  "mk-2",
-                      "sourceId":  "mk",
-                      "sourceName":  "매일경제",
-                      "subSource":  "매일경제",
-                      "category":  "economy",
-                      "categoryLabel":  "금융·증시",
-                      "sourceRank":  2,
-                      "title":  "[표] 외국환율고시표",
-                      "summary":  "[매일경제 브리핑] 매일경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
-                      "hasRealDesc":  false,
-                      "url":  "https://www.mk.co.kr/news/economy/12232992",
-                      "image":  "https://pimg.mk.co.kr/news/cms/202612/14/20261214_01110112000007_L00.jpg",
-                      "publishedAt":  "2026-12-13 17:12",
-                      "relativeTime":  "55분 전",
-                      "keywords":  [
-                                       "외국환율고시표"
-                                   ],
-                      "editorialScore":  30,
-                      "topRank":  5
-                  },
-                  {
-                      "id":  "chosun-1",
-                      "sourceId":  "chosun",
-                      "sourceName":  "조선일보",
-                      "subSource":  "조선일보",
-                      "category":  "general",
-                      "categoryLabel":  "사회",
-                      "sourceRank":  1,
-                      "title":  "[문태준의 가슴이 따뜻해지는 詩] [146] 경고문",
-                      "summary":  "[조선일보 브리핑] 조선일보가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
-                      "hasRealDesc":  false,
-                      "url":  "https://www.chosun.com/opinion/specialist_column/2026/11/08/BDTFYHZUMFDWDNS7S53JBMZKHQ/",
-                      "image":  "https://www.chosun.com/resizer/v2/JZ2DPK7OZBANLBLB5SS5OH3S6I.png?auth=9fb621a8d43376974dd4c21736aba72e87fd3876911d9303e1df9f5adebb9cb7\u0026smart=true\u0026width=500\u0026height=500",
-                      "publishedAt":  "2026-11-08 23:38",
-                      "relativeTime":  "11월 8일",
-                      "keywords":  [
-                                       "문태준",
-                                       "가슴",
-                                       "따뜻해지"
-                                   ],
-                      "editorialScore":  29,
-                      "topRank":  6
+                      "topRank":  7
                   },
                   {
                       "id":  "sedaily-1",
@@ -419,7 +443,7 @@ window.__DAILY_BRIEF_DATA__ = {
                                        "AIDC"
                                    ],
                       "editorialScore":  36,
-                      "topRank":  7
+                      "topRank":  8
                   },
                   {
                       "id":  "edaily-1",
@@ -442,77 +466,53 @@ window.__DAILY_BRIEF_DATA__ = {
                                        "반도체"
                                    ],
                       "editorialScore":  35,
-                      "topRank":  8
-                  },
-                  {
-                      "id":  "hankyung-2",
-                      "sourceId":  "hankyung",
-                      "sourceName":  "한국경제",
-                      "subSource":  "한국경제",
-                      "category":  "economy",
-                      "categoryLabel":  "산업·테크",
-                      "sourceRank":  2,
-                      "title":  "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
-                      "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
-                      "hasRealDesc":  false,
-                      "url":  "https://www.hankyung.com/article/202612136620i",
-                      "image":  "",
-                      "publishedAt":  "2026-12-13 16:17",
-                      "relativeTime":  "2시간 전",
-                      "keywords":  [
-                                       "AI",
-                                       "전력",
-                                       "수요"
-                                   ],
-                      "editorialScore":  34,
                       "topRank":  9
                   },
                   {
-                      "id":  "yna-3",
+                      "id":  "yna-1",
                       "sourceId":  "yna",
                       "sourceName":  "연합뉴스",
                       "subSource":  "연합뉴스",
                       "category":  "general",
-                      "categoryLabel":  "정치·정책",
-                      "sourceRank":  3,
-                      "title":  "경기지역 중·고생 명의 \u0027대법원장 탄핵 비판\u0027 시국선언 잇따라",
-                      "summary":  "이영주 권준우 기자 = 국회의 대법원장 탄핵소추안 가결을 비판하는 경기지역 중·고등학생 명의의 시국선언문이 잇따라 나오고 있다...",
+                      "categoryLabel":  "스포츠·연예",
+                      "sourceRank":  1,
+                      "title":  "[프로농구 중간순위] 13일",
+                      "summary":  "◇ 2026-2027 KCC 프로농구 정규시즌 중간순위(13일)",
                       "hasRealDesc":  true,
-                      "url":  "https://www.yna.co.kr/view/AKR20261213042500061",
-                      "image":  "https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121304390001300_P2.jpg",
-                      "publishedAt":  "2026-12-13 17:51",
-                      "relativeTime":  "16분 전",
+                      "url":  "https://www.yna.co.kr/view/AKR20261213045300007",
+                      "image":  "",
+                      "publishedAt":  "2026-12-13 18:30",
+                      "relativeTime":  "8분 전",
                       "keywords":  [
-                                       "경기지역",
-                                       "고생",
-                                       "대법원장"
+                                       "프로농구",
+                                       "중간순위"
                                    ],
-                      "editorialScore":  25,
+                      "editorialScore":  24,
                       "topRank":  10
                   }
               ],
     "articles":  [
                      {
-                         "id":  "joongang-1",
-                         "sourceId":  "joongang",
-                         "sourceName":  "중앙일보",
-                         "subSource":  "중앙일보",
-                         "category":  "general",
-                         "categoryLabel":  "정치·정책",
+                         "id":  "asiae-1",
+                         "sourceId":  "asiae",
+                         "sourceName":  "아시아경제",
+                         "subSource":  "아시아경제",
+                         "category":  "economy",
+                         "categoryLabel":  "산업·테크",
                          "sourceRank":  1,
-                         "title":  "‘曺 탄핵 규탄’ 대학가 시국선언 확산…민심 오판에 흔들리는 與",
-                         "summary":  "조희대 대법원장 탄핵안 가결 이후 대학가의 반발이 거세지면서 여론전으로 역풍을 잠재우려던 더불어민주당 내부의 위기감이 커지고 있다. 탄핵안 가결 사흘 만에 전국 85개 대학(13일 오후 기준)에서 총학생회 명의의 시국선언이 나오는 등 반발이 확산하자 민주당 내부에선 “탄핵의 정치적 파장을 과소평가한 것 아니냐”(재선 의원)는 목소리가 나오고 있다.",
+                         "title":  "에너지공기업 기술, 중소기업 성장 디딤돌로…70개사에 123건 무상 이전",
+                         "summary":  "에너지공기업들이 연구개발 과정에서 축적한 우수 기술을 중소·중견기업에 무상으로 개방하며 민간 산업의 경쟁력 강화에 나서고 있다. 공기업이 보유한 특허와 기술을 사장시키는 대신 민간 기업의 사업 역량과 결합해 새로운 제품과 서비스로 발전시키는 기술 상생 모델이다. 태양광 발전량 예측과 전력 소비 최적화, 데이터 오류 검증, 항만 안전관리 등 활용 분야도 에너지 산업을 넘어 정보기술(IT)과 안전 분야로 넓어지고 있다.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.joongang.co.kr/article/25487104",
-                         "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/1c1d672c-89fb-48df-b56f-4bcef7190f4d.jpg",
-                         "publishedAt":  "2026-12-13 17:37",
-                         "relativeTime":  "30분 전",
+                         "url":  "https://view.asiae.co.kr/article/2026121317035984042",
+                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026053115151882620_1780208118.jpg",
+                         "publishedAt":  "2026-12-13 17:04",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
-                                          "탄핵",
-                                          "규탄",
-                                          "대학"
+                                          "기업",
+                                          "에너지공기업",
+                                          "기술"
                                       ],
-                         "editorialScore":  33,
+                         "editorialScore":  45,
                          "topRank":  0
                      },
                      {
@@ -529,36 +529,36 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://biz.chosun.com/distribution/channel/2026/12/13/6SVH5DWTYVEFHDELFWN3X2D6SY/",
                          "image":  "https://biz.chosun.com/resizer/v2/GM3DKNZZMNRTOYLBHBRTSNTGG4.jpg?auth=6eba406f8a09014bdf32eddf06a77f0f78a5d1d4b8e1fdc1e8dd29a2998352eb\u0026smart=true\u0026width=1000\u0026height=698",
                          "publishedAt":  "2026-12-13 17:51",
-                         "relativeTime":  "16분 전",
+                         "relativeTime":  "47분 전",
                          "keywords":  [
                                           "AI",
-                                          "신세계면세점",
-                                          "연속"
+                                          "기업",
+                                          "신세계면세점"
                                       ],
-                         "editorialScore":  45,
-                         "topRank":  0
+                         "editorialScore":  49,
+                         "topRank":  1
                      },
                      {
-                         "id":  "asiae-1",
-                         "sourceId":  "asiae",
-                         "sourceName":  "아시아경제",
-                         "subSource":  "아시아경제",
-                         "category":  "economy",
-                         "categoryLabel":  "산업·테크",
+                         "id":  "joongang-1",
+                         "sourceId":  "joongang",
+                         "sourceName":  "중앙일보",
+                         "subSource":  "중앙일보",
+                         "category":  "general",
+                         "categoryLabel":  "정치·정책",
                          "sourceRank":  1,
-                         "title":  "에너지공기업 기술, 중소기업 성장 디딤돌로…70개사에 123건 무상 이전",
-                         "summary":  "에너지공기업들이 연구개발 과정에서 축적한 우수 기술을 중소·중견기업에 무상으로 개방하며 민간 산업의 경쟁력 강화에 나서고 있다. 공기업이 보유한 특허와 기술을 사장시키는 대신 민간 기업의 사업 역량과 결합해 새로운 제품과 서비스로 발전시키는 기술 상생 모델이다. 태양광 발전량 예측과 전력 소비 최적화, 데이터 오류 검증, 항만 안전관리 등 활용 분야도 에너지 산업을 넘어 정보기술(IT)과 안전 분야로 넓어지고 있다.",
+                         "title":  "‘曺 탄핵 규탄’ 대학가 시국선언 확산…민심 오판에 흔들리는 與",
+                         "summary":  "조희대 대법원장 탄핵안 가결 이후 대학가의 반발이 거세지면서 여론전으로 역풍을 잠재우려던 더불어민주당 내부의 위기감이 커지고 있다. 탄핵안 가결 사흘 만에 전국 85개 대학(13일 오후 기준)에서 총학생회 명의의 시국선언이 나오는 등 반발이 확산하자 민주당 내부에선 “탄핵의 정치적 파장을 과소평가한 것 아니냐”(재선 의원)는 목소리가 나오고 있다.",
                          "hasRealDesc":  true,
-                         "url":  "https://view.asiae.co.kr/article/2026121317035984042",
-                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026053115151882620_1780208118.jpg",
-                         "publishedAt":  "2026-12-13 17:04",
+                         "url":  "https://www.joongang.co.kr/article/25487104",
+                         "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/1c1d672c-89fb-48df-b56f-4bcef7190f4d.jpg",
+                         "publishedAt":  "2026-12-13 17:37",
                          "relativeTime":  "1시간 전",
                          "keywords":  [
-                                          "에너지공기업",
-                                          "기술",
-                                          "중소기업"
+                                          "탄핵",
+                                          "규탄",
+                                          "대학"
                                       ],
-                         "editorialScore":  36,
+                         "editorialScore":  33,
                          "topRank":  0
                      },
                      {
@@ -566,22 +566,68 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceId":  "donga",
                          "sourceName":  "동아일보",
                          "subSource":  "동아일보",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
+                         "category":  "general",
+                         "categoryLabel":  "국제",
                          "sourceRank":  1,
-                         "title":  "고금리에 車 담보대출 늘어…신용대출보다 금리 저렴, 감가상각 유의해야",
-                         "summary":  "경기 오산시에서 2022년 애견 카페를 창업한 김모 씨는 경기 불황에 지난해 2000만 원의 소득을 올리는 데 그쳤다. 사업장 이전을 위해 대출을 알아봤지만 이미 주택담보대출, 신용대출 등을 이용해 심사에서 거절당할 가능성이 높다는 얘기를 들었다. 김 씨는 “대출 한도가 넉넉하면서도 금리가 신용대출보다",
+                         "title":  "2700만원짜리 명품 반지 찾아줬는데…사례금 아까워 되레 도둑 의심한 男",
+                         "summary":  "중국에서 2700만 원 상당의 명품 반지를 잃어버린 남성이 반지를 찾아준 여성에게 약속한 사례금 지급을 미룬 사실이 알려지면서 갑론을박이 일고 있다.12일 홍콩 사우스차이나모닝포스트(SCMP)에 따르면 중국 상하이에 거주하는 남성 리모 씨는 지난달 2일 디즈니랜드에서 14만 위안(약 2700만 원) 상당의 불가리 반지를 잃어버렸다는 게시글을 올렸다. 이어 해당 반지를 찾아주는 사람에게 사례금으로 1만 위안(약 200만 원)을 지급하겠다고 제안했다.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.donga.com/news/Economy/article/all/20261213/135191375/1",
-                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191697.1.jpg",
-                         "publishedAt":  "2026-12-13 18:04",
-                         "relativeTime":  "방금 전",
+                         "url":  "https://www.donga.com/news/Inter/article/all/20261213/135191790/2",
+                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191789.3.jpg",
+                         "publishedAt":  "2026-12-13 18:22",
+                         "relativeTime":  "16분 전",
                          "keywords":  [
-                                          "고금리",
-                                          "담보대출",
-                                          "늘어"
+                                          "만원짜리",
+                                          "명품",
+                                          "반지"
                                       ],
-                         "editorialScore":  36,
+                         "editorialScore":  33,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "chosun-1",
+                         "sourceId":  "chosun",
+                         "sourceName":  "조선일보",
+                         "subSource":  "조선일보",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  1,
+                         "title":  "\u0027안세영 눈물, 선배들이 갚아주네\u0027서승재-김원호, 월드파이널 중국 완파 금메달…대회 2연패, 국제대회 연속 우승으로 부활 \u0027화룡점정\u0027",
+                         "summary":  "안세영의 역사적 우승 도전을 막았던 \u0027만리장성\u0027을 남자복식 선배들이 허물었다. 배드민턴 남자복식 최강 서승재-김원호(이상 삼성생명)가 월드투어파이널 2년 연속 우승에 성공했다. 세계랭킹 1위 서승재-김원호는 13일 중국 항저우 올림픽 스포츠센터 체육관에서 벌어진 \u00272026 세계배드민턴연맹(BWF) 월드투어파이널\u0027 남자복식 결승전",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.chosun.com/sports/sports_general/2026/12/13/MVSTOMBQMU4TOY3EGU4DIYLEGY/",
+                         "image":  "https://www.chosun.com/resizer/v2/G43GENZUME4DCMDFMIYDSODCMM.jpg?auth=ac9e099136d184fa867a9baa3587873c1bec7d6184f35558927573c8c7a8c630\u0026smart=true\u0026width=700\u0026height=460",
+                         "publishedAt":  "2026-12-13 18:31",
+                         "relativeTime":  "7분 전",
+                         "keywords":  [
+                                          "안세영",
+                                          "눈물",
+                                          "선배들"
+                                      ],
+                         "editorialScore":  33,
+                         "topRank":  6
+                     },
+                     {
+                         "id":  "chosun-2",
+                         "sourceId":  "chosun",
+                         "sourceName":  "조선일보",
+                         "subSource":  "조선일보",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  2,
+                         "title":  "신혼여행 미룬 지예은♥바타, 첫날밤 대신 한땀한땀 바느질..이틀째 결혼식 여운 [종합]",
+                         "summary":  "배우 지예은과 댄서 바타가 백년가약을 맺은 가운데 신혼여행은 연기하고 하객들의 인증 사진으로 SNS를 바느질하고 있다.지예은과 바타는 지난 12일 서울 강남구 역삼동 라움아트센터에서 가족과 친척, 가까운 지인들을 초대해 결혼식을 올렸다.1부 사회는 \u0027런닝맨\u0027·\u0027유재석캠프\u0027 등으로 인연이 있는 유재석이, 2부 사회는 \u0027SNL코리아\u0027",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.chosun.com/entertainments/broadcast/2026/12/13/GRRDINZYGM3WIZTDG42WGZTCGU/",
+                         "image":  "https://www.chosun.com/resizer/v2/MYYDOOJXMVQTAOBVMU3GIMJUHA.jpg?auth=2f34b5fb70500aa1729910c133fe09906011358beedac455132de72c45c414a0\u0026smart=true\u0026width=530\u0026height=948",
+                         "publishedAt":  "2026-12-13 18:31",
+                         "relativeTime":  "7분 전",
+                         "keywords":  [
+                                          "신혼여행",
+                                          "미룬",
+                                          "지예"
+                                      ],
+                         "editorialScore":  31,
                          "topRank":  0
                      },
                      {
@@ -598,60 +644,14 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.joongang.co.kr/article/25487097",
                          "image":  "https://pds.joongang.co.kr/news/FbMetaImage/202612/8e01f480-46c8-4af3-b72a-abfa06aea28b.jpg",
                          "publishedAt":  "2026-12-13 16:40",
-                         "relativeTime":  "1시간 전",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
-                                          "미국",
+                                          "떠난",
                                           "대통령",
-                                          "떠난"
+                                          "결정적"
                                       ],
-                         "editorialScore":  40,
-                         "topRank":  2
-                     },
-                     {
-                         "id":  "donga-2",
-                         "sourceId":  "donga",
-                         "sourceName":  "동아일보",
-                         "subSource":  "동아일보",
-                         "category":  "general",
-                         "categoryLabel":  "정치·정책",
-                         "sourceRank":  2,
-                         "title":  "中요리사 사망케한 12세에…트럼프 “정신나간 폭력배, 합당 처벌 받아야”",
-                         "summary":  "지난달 미국 뉴욕 지하철에서 10대들에게 폭행당한 뒤 이달 4일 숨진 중국계 요리사 재키 제 차이 량(중국명 량제차이·42)을 추모하는 물결이 미국 전역으로 확산하고 있다. 특히 량 씨에게 치명상을 입힌 가해자 중 한 명이 범행 당시 12세였다는 이유로 가정법원에서 재판을 받게 되면서 ‘촉법소년(형사미성년자)’ 연령을 둘러싼 논란도 커지고 있다. 이런 가운데 도널드 트럼프 미국 대통령은 연일 미성년자의 중범죄 처벌 강화를 촉구하고 있다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.donga.com/news/Inter/article/all/20261213/135189913/1",
-                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191679.1.jpg",
-                         "publishedAt":  "2026-12-13 17:50",
-                         "relativeTime":  "17분 전",
-                         "keywords":  [
-                                          "미국",
-                                          "대통령",
-                                          "요리사"
-                                      ],
-                         "editorialScore":  39,
-                         "topRank":  3
-                     },
-                     {
-                         "id":  "chosunbiz-2",
-                         "sourceId":  "chosunbiz",
-                         "sourceName":  "조선비즈",
-                         "subSource":  "조선비즈",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  2,
-                         "title":  "앤트로픽 이어 오픈AI도 상장 채비… 내년 상반기 IPO 추진",
-                         "summary":  "챗GPT 개발사 오픈AI가 2027년 상반기 기업공개(IPO)를 추진한다는 보도가 나왔다. 경쟁사 앤트로픽이 지난달 상장한 뒤 공모가 대비 주가가 약 50% 상승하는 등 시장 수요가 확인되자 상장 준비에 속도를 내는 모습이다. 미국 경제매체 비즈니스 인사이더는 복수의 관계자를 인용해 오픈AI가 최근 IPO 업계 관계자들에게 2027년 상반기 상장을 추진할 계획을 공유했다고 12일(현지시간) 보도했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://biz.chosun.com/it-science/ict/2026/12/13/HSIJTMB3N5EONMFHBKH3WEEZU4/",
-                         "image":  "https://biz.chosun.com/resizer/v2/WL3W6QW6YJNXFAFEJOBAT2CRTY.jpg?auth=03111d68dbed36b8f54bf4898a1d354e93bb404ceda04d6f0b5da5be77d1638c\u0026smart=true\u0026width=3000\u0026height=2000",
-                         "publishedAt":  "2026-12-13 17:25",
-                         "relativeTime":  "42분 전",
-                         "keywords":  [
-                                          "AI",
-                                          "앤트로픽",
-                                          "오픈"
-                                      ],
-                         "editorialScore":  47,
-                         "topRank":  1
+                         "editorialScore":  27,
+                         "topRank":  0
                      },
                      {
                          "id":  "asiae-2",
@@ -667,13 +667,59 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://view.asiae.co.kr/article/2026121312250701061",
                          "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026121312235244074_1797132232.jpg",
                          "publishedAt":  "2026-12-13 12:43",
-                         "relativeTime":  "5시간 전",
+                         "relativeTime":  "6시간 전",
                          "keywords":  [
                                           "부동산",
                                           "부자",
                                           "부자됐네"
                                       ],
-                         "editorialScore":  38,
+                         "editorialScore":  47,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "chosunbiz-2",
+                         "sourceId":  "chosunbiz",
+                         "sourceName":  "조선비즈",
+                         "subSource":  "조선비즈",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  2,
+                         "title":  "앤트로픽 이어 오픈AI도 상장 채비… 내년 상반기 IPO 추진",
+                         "summary":  "챗GPT 개발사 오픈AI가 2027년 상반기 기업공개(IPO)를 추진한다는 보도가 나왔다. 경쟁사 앤트로픽이 지난달 상장한 뒤 공모가 대비 주가가 약 50% 상승하는 등 시장 수요가 확인되자 상장 준비에 속도를 내는 모습이다. 미국 경제매체 비즈니스 인사이더는 복수의 관계자를 인용해 오픈AI가 최근 IPO 업계 관계자들에게 2027년 상반기 상장을 추진할 계획을 공유했다고 12일(현지시간) 보도했다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://biz.chosun.com/it-science/ict/2026/12/13/HSIJTMB3N5EONMFHBKH3WEEZU4/",
+                         "image":  "https://biz.chosun.com/resizer/v2/WL3W6QW6YJNXFAFEJOBAT2CRTY.jpg?auth=03111d68dbed36b8f54bf4898a1d354e93bb404ceda04d6f0b5da5be77d1638c\u0026smart=true\u0026width=3000\u0026height=2000",
+                         "publishedAt":  "2026-12-13 17:25",
+                         "relativeTime":  "1시간 전",
+                         "keywords":  [
+                                          "AI",
+                                          "기업",
+                                          "앤트로픽"
+                                      ],
+                         "editorialScore":  47,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "donga-2",
+                         "sourceId":  "donga",
+                         "sourceName":  "동아일보",
+                         "subSource":  "동아일보",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  2,
+                         "title":  "고금리에 車 담보대출 늘어…신용대출보다 금리 저렴, 감가상각 유의해야",
+                         "summary":  "경기 오산시에서 2022년 애견 카페를 창업한 김모 씨는 경기 불황에 지난해 2000만 원의 소득을 올리는 데 그쳤다. 사업장 이전을 위해 대출을 알아봤지만 이미 주택담보대출, 신용대출 등을 이용해 심사에서 거절당할 가능성이 높다는 얘기를 들었다. 김 씨는 “대출 한도가 넉넉하면서도 금리가 신용대출보다",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.donga.com/news/Economy/article/all/20261213/135191375/1",
+                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191697.1.jpg",
+                         "publishedAt":  "2026-12-13 18:04",
+                         "relativeTime":  "34분 전",
+                         "keywords":  [
+                                          "고금리",
+                                          "담보대출",
+                                          "늘어"
+                                      ],
+                         "editorialScore":  34,
                          "topRank":  0
                      },
                      {
@@ -690,13 +736,36 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.mk.co.kr/news/economy/12232990",
                          "image":  "https://pimg.mk.co.kr/news/cms/202612/14/20261214_01110112000005_S00.jpg",
                          "publishedAt":  "2026-12-13 17:12",
-                         "relativeTime":  "55분 전",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
                                           "은행",
                                           "조정한",
                                           "사장님"
                                       ],
                          "editorialScore":  28,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "chosun-3",
+                         "sourceId":  "chosun",
+                         "sourceName":  "조선일보",
+                         "subSource":  "조선일보",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  3,
+                         "title":  "\"안 뛰어도 돼\" 감독 배려에도 \"무조건 뛰겠다\"...전역 직후 광주 구해낸 박태준, 이정규 감독도 꼭 안아줬다[현장 인터뷰]",
+                         "summary":  "전역의 기쁨을 누릴 새도 없이 벼랑 끝 승부에 뛰어들었다. 광주FC의 K리그1 잔류에 힘을 보탠 박태준(27)이 다사다난했던 한 해를 돌아봤다.광주FC는 12일 오후 2시 광주월드컵경기장에서 열린 하나은행 K리그 2026 승강 플레이오프(PO) 2차전에서 연장 접전 끝에 서울 이랜드를 2-1로 제압했다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.chosun.com/sports/football/2026/12/13/HFRTAMZXHBRDOZTEGVTDINBWHA/",
+                         "image":  "https://www.chosun.com/resizer/v2/MMYTMZRSGZQWENJQGA2WGZRZMY.jpg?auth=2ce0f2f1ee8f6050d4f167e2c3b60b091654ba686e99b39f58432d4468740c05\u0026smart=true\u0026width=530\u0026height=624",
+                         "publishedAt":  "2026-12-13 18:28",
+                         "relativeTime":  "10분 전",
+                         "keywords":  [
+                                          "뛰어",
+                                          "감독",
+                                          "배려"
+                                      ],
+                         "editorialScore":  29,
                          "topRank":  0
                      },
                      {
@@ -708,12 +777,12 @@ window.__DAILY_BRIEF_DATA__ = {
                          "categoryLabel":  "정치·정책",
                          "sourceRank":  3,
                          "title":  "靑 “한준호 청문회 당시 문자 상대, 청와대 관계자 아니다”",
-                         "summary":  "청와대는 한준호 행정안전부 장관 후보자가 국회 인사청문회 당일 문자메시지를 주고받은 상대방이 청와대 관계자가 아니라고 13일 밝혔다. 청와대 관계자는 이날 “청와대 대변인실은 인사청문회 당시 한 후보자와 문자메시지를 주고받은 적이 없다”며 “문자메시지 상대방은 청와대 대변인실을 포함해 청와대 관계자 어느 누구도 아니다”라고 말했다. 이어 “추측성 주장과 보도에 유감을 표한다”며 “향후 이 같은 주장이나 보도를 자제해달라”고 덧붙였다.",
+                         "summary":  "청와대는 한준호 행정안전부 장관 후보자가 국회 인사청문회 당일 문자메시지를 주고받은 상대방이 청와대 관계자가 아니라고 13일 밝혔다. 청와대 관계자는 이날 “청와대 대변인실은 인사청문회 당시 한 후보자와 문자메시지를 주고받은 적이 없다”며 “문자메시지 상대방은 청와대 대변인실을 포함해 청와대 관계자 어느 누구도 아니다”라고 말했다. 이어 “추측성 주장과 보도에 유감을 표한다”며 “향후 이 같은 주장이나 보도를 자제해 달라”고 덧붙였다.",
                          "hasRealDesc":  true,
                          "url":  "https://www.joongang.co.kr/article/25487107",
                          "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/a3083429-c526-455e-af23-4c4e93f5f8d2.jpg",
                          "publishedAt":  "2026-12-13 18:02",
-                         "relativeTime":  "방금 전",
+                         "relativeTime":  "36분 전",
                          "keywords":  [
                                           "한준호",
                                           "청문회",
@@ -736,13 +805,36 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://biz.chosun.com/stock/finance/2026/12/13/WD2KNRLYHNFWZJFRDZTVV7IVZ4/",
                          "image":  "https://biz.chosun.com/resizer/v2/U2UN33UQ75CATPDGJE2JONC45U.jpg?auth=551ce544018de535b07b85f4d482e3d05a0111f2710cddf0400a173d71f6dc21\u0026smart=true\u0026width=5568\u0026height=3712",
                          "publishedAt":  "2026-12-13 10:04",
-                         "relativeTime":  "8시간 전",
+                         "relativeTime":  "9시간 전",
                          "keywords":  [
                                           "차기",
                                           "NH",
                                           "농협금융지주"
                                       ],
                          "editorialScore":  32,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "donga-3",
+                         "sourceId":  "donga",
+                         "sourceName":  "동아일보",
+                         "subSource":  "동아일보",
+                         "category":  "general",
+                         "categoryLabel":  "정치·정책",
+                         "sourceRank":  3,
+                         "title":  "中요리사 사망케한 12세에…트럼프 “정신나간 폭력배, 합당 처벌 받아야”",
+                         "summary":  "지난달 미국 뉴욕 지하철에서 10대들에게 폭행당한 뒤 이달 4일 숨진 중국계 요리사 재키 제 차이 량(중국명 량제차이·42)을 추모하는 물결이 미국 전역으로 확산하고 있다. 특히 량 씨에게 치명상을 입힌 가해자 중 한 명이 범행 당시 12세였다는 이유로 가정법원에서 재판을 받게 되면서 ‘촉법소년(형사미성년자)’ 연령을 둘러싼 논란도 커지고 있다. 이런 가운데 도널드 트럼프 미국 대통령은 연일 미성년자의 중범죄 처벌 강화를 촉구하고 있다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.donga.com/news/Inter/article/all/20261213/135189913/1",
+                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135149486.1.jpg",
+                         "publishedAt":  "2026-12-13 17:50",
+                         "relativeTime":  "48분 전",
+                         "keywords":  [
+                                          "요리사",
+                                          "사망케한",
+                                          "트럼프"
+                                      ],
+                         "editorialScore":  29,
                          "topRank":  0
                      },
                      {
@@ -769,72 +861,26 @@ window.__DAILY_BRIEF_DATA__ = {
                          "topRank":  0
                      },
                      {
-                         "id":  "donga-3",
+                         "id":  "donga-4",
                          "sourceId":  "donga",
                          "sourceName":  "동아일보",
                          "subSource":  "동아일보",
                          "category":  "general",
                          "categoryLabel":  "정치·정책",
-                         "sourceRank":  3,
+                         "sourceRank":  4,
                          "title":  "정점식 “거짓인생 한준호가 대법원장 탄핵하는 세상…헌재, 신속 기각해야”",
                          "summary":  "국민의힘 정점식 원내대표는 13일 한준호 행정안전부 장관 후보자가 조희대 대법원장 탄핵소추안을 공동 발의하고 표결에 참여했다면서 “비루한 거짓 인생이 사법부의 수장을 탄핵하는 나라가 됐다”고 비판했다.정 원내대표는 이날 오후 국회에서 현안 관련 기자간담회를 열고 “국민 여러분께서 꼭 아셔야 할 사실이 있다. 거짓말쟁이 한준호도 대법원장 탄핵소추안을 공동 발의하고 표결에 참여했다는 것”이라며 이같이 말했다.",
                          "hasRealDesc":  true,
                          "url":  "https://www.donga.com/news/Politics/article/all/20261213/135191570/2",
                          "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191571.2.jpg",
                          "publishedAt":  "2026-12-13 17:42",
-                         "relativeTime":  "25분 전",
+                         "relativeTime":  "56분 전",
                          "keywords":  [
                                           "정점식",
                                           "거짓인생",
                                           "한준호"
                                       ],
-                         "editorialScore":  29,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "yna-3",
-                         "sourceId":  "yna",
-                         "sourceName":  "연합뉴스",
-                         "subSource":  "연합뉴스",
-                         "category":  "general",
-                         "categoryLabel":  "정치·정책",
-                         "sourceRank":  3,
-                         "title":  "경기지역 중·고생 명의 \u0027대법원장 탄핵 비판\u0027 시국선언 잇따라",
-                         "summary":  "이영주 권준우 기자 = 국회의 대법원장 탄핵소추안 가결을 비판하는 경기지역 중·고등학생 명의의 시국선언문이 잇따라 나오고 있다...",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213042500061",
-                         "image":  "https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121304390001300_P2.jpg",
-                         "publishedAt":  "2026-12-13 17:51",
-                         "relativeTime":  "16분 전",
-                         "keywords":  [
-                                          "경기지역",
-                                          "고생",
-                                          "대법원장"
-                                      ],
-                         "editorialScore":  25,
-                         "topRank":  10
-                     },
-                     {
-                         "id":  "donga-4",
-                         "sourceId":  "donga",
-                         "sourceName":  "동아일보",
-                         "subSource":  "동아일보",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  4,
-                         "title":  "“제발 좀 싸워”…조슈아-퓨리, 대전료 1억달러 받고 껴안기만",
-                         "summary":  "제발 좀 싸워라(They are booing you, Let’s have a fight).”12일 영국 웨일스 카디프의 프린시펄리티 스타디움. 앤서니 조슈아(37)와 타이슨 퓨리(38·이상 영국)의 세계복싱협회(WBA) 헤비급 슈퍼 챔피언 타이틀 매치 도중 하워드 포스터 주심이 두 선수를 불러 모았다. 두 선수가 서로를 끌어안는 클린치만 반복하자 보다",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.donga.com/news/Inter/article/all/20261213/135189785/1",
-                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135189776.1.jpg",
-                         "publishedAt":  "2026-12-13 17:30",
-                         "relativeTime":  "37분 전",
-                         "keywords":  [
-                                          "제발",
-                                          "싸워",
-                                          "조슈아"
-                                      ],
-                         "editorialScore":  30,
+                         "editorialScore":  27,
                          "topRank":  0
                      },
                      {
@@ -843,44 +889,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceName":  "조선일보",
                          "subSource":  "조선일보",
                          "category":  "general",
-                         "categoryLabel":  "사회",
+                         "categoryLabel":  "스포츠·연예",
                          "sourceRank":  4,
-                         "title":  "\u0027915⅔이닝\u0027 우승 포수 이렇게 조용하다고?…필요한 구단 분명한데, \u0027한 살 형\u0027 KIA 포수가 기준선 될까",
-                         "summary":  "\"포수로서도, 타자로서도 분명 가치가 있는 선수다.\" 박동원(36)은 2023년과 2025년 LG 트윈스의 통합우승을 이끌며 \u0027우승 포수\u0027로 거듭났다. 두 차례의 한국시리즈에서 홈런 두 방을 때리면서 \u0027결정적 한 방\u0027을 칠 수 있는 능력까지 보여줬다. 올 시즌을 마치고 FA 자격을 얻었지만, 예상보다",
+                         "title":  "\u0027故엄이웅 전 경북도 부지사 별세\u0027 딸 엄지원, 생전 父께 바친 마지막 효도 먹먹 [핫피플]",
+                         "summary":  "배우 엄지원이 최근 세상을 떠난 아버지를 향한 그리움에 끝내 눈물을 쏟으며 안방극장을 먹먹하게 만들었다.지난 12일 방송된 MBC \u0027전지적 참견 시점\u0027(이하 \u0027전참시\u0027)에는 엄지원과 가수 윤민수·윤후 부자가 출연해 일상을 공개했다.이날 방송에서 엄지원은 지난해 열린 \u00272025 KBS 연기대상\u0027 수상 장면을 지켜보던 중 북받치는 감정",
                          "hasRealDesc":  true,
-                         "url":  "https://www.chosun.com/sports/baseball/2026/12/13/GAZGKOJTGFRWEZRUG5RGINDCGQ/",
-                         "image":  "https://www.chosun.com/resizer/v2/MUYDSNTCGBSDKZRSMI3TCYRTGE.jpg?auth=d3af4ab049295be35e6ee31f7e8ff115a63ba64f752701ee88db1f9fc8a33d20\u0026smart=true\u0026width=700\u0026height=926",
-                         "publishedAt":  "2026-12-13 14:19",
-                         "relativeTime":  "4시간 전",
+                         "url":  "https://www.chosun.com/entertainments/broadcast/2026/12/13/MVRWEZDDGZRGKY3EGUZDGN3EGE/",
+                         "image":  "https://www.chosun.com/resizer/v2/MNRDKOLDMUZTINTCGM4WGYJWMI.jpg?auth=40901d701c4c5003a6435fb411f2860ea0e87a829c8da6dde49e1d1cda513f6f\u0026smart=true\u0026width=530\u0026height=1197",
+                         "publishedAt":  "2026-12-13 18:16",
+                         "relativeTime":  "22분 전",
                          "keywords":  [
-                                          "이닝",
-                                          "우승",
-                                          "포수"
+                                          "엄이웅",
+                                          "경북",
+                                          "부지사"
                                       ],
                          "editorialScore":  27,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "mk-4",
-                         "sourceId":  "mk",
-                         "sourceName":  "매일경제",
-                         "subSource":  "매일경제",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  4,
-                         "title":  "농업에 금융리스 바람 … 수확기에 원금 갚는다",
-                         "summary":  "#충남 금산군 제원면에서 인삼을 재배하는 김 모씨(50)는 올해 금융리스를 이용해 트랙터 두 대를 마련했다. 가격이 총 9600만원에 달했지만 계약 당시 초기 납입금은 두 대를 합..",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.mk.co.kr/news/economy/12232987",
-                         "image":  "https://pimg.mk.co.kr/news/cms/202612/14/20261214_01110112000002_S00.jpg",
-                         "publishedAt":  "2026-12-13 17:12",
-                         "relativeTime":  "55분 전",
-                         "keywords":  [
-                                          "농업",
-                                          "금융리스",
-                                          "바람"
-                                      ],
-                         "editorialScore":  30,
                          "topRank":  0
                      },
                      {
@@ -897,36 +920,13 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://biz.chosun.com/policy/politics/president_office/2026/12/13/ZPA5ZXQQDBBPVLNBTGOFEK3PI4/",
                          "image":  "https://biz.chosun.com/resizer/v2/GAYGGNJXMFRWGZRWMQYTCNBRGI.jpg?auth=0fcd26e47380512f87e3cf0c6c8ddd16588236d9b0665e3ac1fa7593dd7a4518\u0026smart=true\u0026width=5918\u0026height=3879",
                          "publishedAt":  "2026-12-13 16:37",
-                         "relativeTime":  "1시간 전",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
                                           "분당",
                                           "아파트",
                                           "근저당권"
                                       ],
-                         "editorialScore":  34,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "joongang-4",
-                         "sourceId":  "joongang",
-                         "sourceName":  "중앙일보",
-                         "subSource":  "중앙일보",
-                         "category":  "general",
-                         "categoryLabel":  "정치·정책",
-                         "sourceRank":  4,
-                         "title":  "탄핵 맞서 촛불시위·100일 투쟁·총사퇴…동투(冬鬪) 올인한 국힘",
-                         "summary":  "여권의 조희대 대법원장 탄핵안 처리에 반발해 국회 상임위원회 보이콧을 선언한 국민의힘은 향후 5~6가지 동투(冬鬪) 방안을 검토하고 있다. 당 지도부는 14일 의원총회에서 투쟁 안을 확정할 계획이다. 정점식 원내대표는 13일 국회 기자회견에서 “한준호 행정안전부 장관 후보자의 인사청문경과보고서 채택에 일절 협조하지 않겠다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.joongang.co.kr/article/25487096",
-                         "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/57f5d776-779c-4a5a-ba18-9f1e3a28c1e9.jpg",
-                         "publishedAt":  "2026-12-13 16:26",
-                         "relativeTime":  "2시간 전",
-                         "keywords":  [
-                                          "탄핵",
-                                          "촛불시위",
-                                          "투쟁"
-                                      ],
-                         "editorialScore":  27,
+                         "editorialScore":  30,
                          "topRank":  0
                      },
                      {
@@ -953,6 +953,29 @@ window.__DAILY_BRIEF_DATA__ = {
                          "topRank":  0
                      },
                      {
+                         "id":  "joongang-4",
+                         "sourceId":  "joongang",
+                         "sourceName":  "중앙일보",
+                         "subSource":  "중앙일보",
+                         "category":  "general",
+                         "categoryLabel":  "정치·정책",
+                         "sourceRank":  4,
+                         "title":  "탄핵 맞서 촛불시위·100일 투쟁·총사퇴…동투(冬鬪) 올인한 국힘",
+                         "summary":  "여권의 조희대 대법원장 탄핵안 처리에 반발해 국회 상임위원회 보이콧을 선언한 국민의힘은 향후 5~6가지 동투(冬鬪) 방안을 검토하고 있다. 당 지도부는 14일 의원총회에서 투쟁 안을 확정할 계획이다. 정점식 원내대표는 13일 국회 기자회견에서 “한준호 행정안전부 장관 후보자의 인사청문경과보고서 채택에 일절 협조하지 않겠다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.joongang.co.kr/article/25487096",
+                         "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/57f5d776-779c-4a5a-ba18-9f1e3a28c1e9.jpg",
+                         "publishedAt":  "2026-12-13 16:26",
+                         "relativeTime":  "2시간 전",
+                         "keywords":  [
+                                          "탄핵",
+                                          "촛불시위",
+                                          "투쟁"
+                                      ],
+                         "editorialScore":  27,
+                         "topRank":  0
+                     },
+                     {
                          "id":  "yna-4",
                          "sourceId":  "yna",
                          "sourceName":  "연합뉴스",
@@ -960,65 +983,42 @@ window.__DAILY_BRIEF_DATA__ = {
                          "category":  "general",
                          "categoryLabel":  "사회",
                          "sourceRank":  4,
-                         "title":  "韓총리 \"국제개발협력, 일방지원 넘어 협력 성장 모델 만들어야\"",
-                         "summary":  "한성숙 국무총리는 13일 \"국제개발 협력이 지속 가능하려면 일방적인 지원을 넘어 함께 성장할 수 있는 협력 모...",
+                         "title":  "술자리 흉기 살해 50대, 지난달 폭행 구속영장 공소청서 기각",
+                         "summary":  "술자리에서 반말하거나 무시한다는 이유로 여자친구와 그의 여성 지인 2명에게 흉기를 휘둘러 2명을 숨지게 한...",
                          "hasRealDesc":  true,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213042300001",
-                         "image":  "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213042300001_01_i_P2.jpg",
-                         "publishedAt":  "2026-12-13 17:47",
-                         "relativeTime":  "20분 전",
+                         "url":  "https://www.yna.co.kr/view/AKR20261213042800054",
+                         "image":  "https://img.yna.co.kr/photo/cms/2024/06/04/84/PCM20240604000084990_P2.jpg",
+                         "publishedAt":  "2026-12-13 18:23",
+                         "relativeTime":  "15분 전",
                          "keywords":  [
-                                          "총리",
-                                          "국제개발협력",
-                                          "일방지원"
+                                          "술자리",
+                                          "흉기",
+                                          "살해"
                                       ],
                          "editorialScore":  23,
                          "topRank":  0
                      },
                      {
-                         "id":  "asiae-5",
-                         "sourceId":  "asiae",
-                         "sourceName":  "아시아경제",
-                         "subSource":  "아시아경제",
+                         "id":  "mk-4",
+                         "sourceId":  "mk",
+                         "sourceName":  "매일경제",
+                         "subSource":  "매일경제",
                          "category":  "economy",
-                         "categoryLabel":  "산업·테크",
-                         "sourceRank":  5,
-                         "title":  "가계부채 비율 80.4%로 10년 만에 최저…반도체 특수 빼면 87.6%",
-                         "summary":  "우리나라 명목 국내총생산(GDP) 대비 가계부채 비율이 올해 3분기 말 80.4%로 낮아지며 10년 만에 최저 수준으로 떨어졌다. 금융당국의 대출 규제와 기준금리 인상으로 가계부채 증가 속도가 둔화한 데다 반도체 산업 호황으로 명목 GDP가 크게 확대된 결과로, 정부의 2030년 목표 수준에 4년 먼저 도달한 것이다.",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  4,
+                         "title":  "농업에 금융리스 바람 … 수확기에 원금 갚는다",
+                         "summary":  "#충남 금산군 제원면에서 인삼을 재배하는 김 모씨(50)는 올해 금융리스를 이용해 트랙터 두 대를 마련했다. 가격이 총 9600만원에 달했지만 계약 당시 초기 납입금은 두 대를 합..",
                          "hasRealDesc":  true,
-                         "url":  "https://view.asiae.co.kr/article/2026121311425361011",
-                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026121311412444053_1797129684.jpg",
-                         "publishedAt":  "2026-12-13 11:42",
-                         "relativeTime":  "6시간 전",
+                         "url":  "https://www.mk.co.kr/news/economy/12232987",
+                         "image":  "https://pimg.mk.co.kr/news/cms/202612/14/20261214_01110112000002_S00.jpg",
+                         "publishedAt":  "2026-12-13 17:12",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
-                                          "가계부채",
-                                          "비율",
-                                          "최저"
+                                          "농업",
+                                          "금융리스",
+                                          "바람"
                                       ],
-                         "editorialScore":  32,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "yna-5",
-                         "sourceId":  "yna",
-                         "sourceName":  "연합뉴스",
-                         "subSource":  "연합뉴스",
-                         "category":  "general",
-                         "categoryLabel":  "사회",
-                         "sourceRank":  5,
-                         "title":  "오늘 밤부터 강원산지에 또 폭설…최대 40㎝ 더 쌓인다",
-                         "summary":  "13일 밤부터 강원산지에 최대 40㎝의 눈이 더 내리겠다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213042200530",
-                         "image":  "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121100900006200_P2.jpg",
-                         "publishedAt":  "2026-12-13 17:40",
-                         "relativeTime":  "27분 전",
-                         "keywords":  [
-                                          "강원산지",
-                                          "폭설",
-                                          "쌓인다"
-                                      ],
-                         "editorialScore":  21,
+                         "editorialScore":  30,
                          "topRank":  0
                      },
                      {
@@ -1027,44 +1027,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceName":  "동아일보",
                          "subSource":  "동아일보",
                          "category":  "economy",
-                         "categoryLabel":  "산업·테크",
+                         "categoryLabel":  "금융·증시",
                          "sourceRank":  5,
-                         "title":  "삼성전자, 에이전틱 AI 내세운 프리미엄 가전으로 DX 회복 나선다",
-                         "summary":  "삼성전자가 내년 사업전략을 수립하기 위해 이달 16일부터 ‘하반기(7~12월) 글로벌 전략협의회’를 연다. 이번 전략협의회에서는 올해 전례없던 ‘칩플레이션(메모리 가격 상승)’으로 수익성이 악화된 디바이스경험(DX) 부문의 실적 개선 전략 마련에 힘을 실을 것으로 예상된다. ● 에이전틱 AI 앞세운 가전으로 수익성 회복13일 재계에 따르면 삼성전자는 16일부터 하반기 글로벌 전략협의회를 개최한다.",
+                         "title":  "“제발 좀 싸워”…조슈아-퓨리, 대전료 1억달러 받고 껴안기만",
+                         "summary":  "제발 좀 싸워라(They are booing you, Let’s have a fight).”12일 영국 웨일스 카디프의 프린시펄리티 스타디움. 앤서니 조슈아(37)와 타이슨 퓨리(38·이상 영국)의 세계복싱협회(WBA) 헤비급 슈퍼 챔피언 타이틀 매치 도중 하워드 포스터 주심이 두 선수를 불러 모았다. 두 선수가 서로를 끌어안는 클린치만 반복하자 보다",
                          "hasRealDesc":  true,
-                         "url":  "https://www.donga.com/news/Economy/article/all/20261213/135190519/1",
-                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191509.1.jpg",
-                         "publishedAt":  "2026-12-13 17:25",
-                         "relativeTime":  "42분 전",
+                         "url":  "https://www.donga.com/news/Inter/article/all/20261213/135189785/1",
+                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135189776.1.jpg",
+                         "publishedAt":  "2026-12-13 17:30",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
-                                          "AI",
-                                          "삼성전자",
-                                          "에이전틱"
+                                          "제발",
+                                          "싸워",
+                                          "조슈아"
                                       ],
-                         "editorialScore":  37,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "joongang-5",
-                         "sourceId":  "joongang",
-                         "sourceName":  "중앙일보",
-                         "subSource":  "중앙일보",
-                         "category":  "general",
-                         "categoryLabel":  "정치·정책",
-                         "sourceRank":  5,
-                         "title":  "李 근저당 논란에 “잔금담보는 필요…거짓 선동은 중대 범죄”",
-                         "summary":  "이재명 대통령은 13일 G20 정상회의 참석을 위해 출국하기 직전까지 부동산과 관련한 메시지 3건을 잇따라 X에 올렸다. 이 중엔 본인의 분당 아파트 매각 당시 근저당권 설정 논란과 관련해 “대출담보는 부동산 투기에 악용될 수 있지만, 잔금담보는 투기와 무관하게 거래활성화를 위해 필요한 제도”라고 반박하는 글도 있었다. 이 대통령은 ‘사금융 근저당도 불법 투기에 해당되느냐’는 한 이용자의 저격글을 공유하면서 이와 같이 적었다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.joongang.co.kr/article/25487106",
-                         "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/329517a2-9094-4de1-bed2-4e3a66dc420f.jpg",
-                         "publishedAt":  "2026-12-13 17:39",
-                         "relativeTime":  "28분 전",
-                         "keywords":  [
-                                          "대통령",
-                                          "근저당",
-                                          "잔금담보"
-                                      ],
-                         "editorialScore":  29,
+                         "editorialScore":  28,
                          "topRank":  0
                      },
                      {
@@ -1081,13 +1058,105 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://biz.chosun.com/stock/stock_general/2026/12/13/KNPELPNX5FES5JAI3VQNKVAHZM/",
                          "image":  "https://biz.chosun.com/resizer/v2/C5KUXSXKVVGRDO43JWOJGTQHDY.png?auth=11d643b720b923e8f061f748c80d08731defe0c1780caf13abbcb96d5e4f2cd9\u0026smart=true\u0026width=1672\u0026height=941",
                          "publishedAt":  "2026-12-13 10:38",
+                         "relativeTime":  "8시간 전",
+                         "keywords":  [
+                                          "기업",
+                                          "PBR",
+                                          "공표"
+                                      ],
+                         "editorialScore":  32,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "yna-5",
+                         "sourceId":  "yna",
+                         "sourceName":  "연합뉴스",
+                         "subSource":  "연합뉴스",
+                         "category":  "general",
+                         "categoryLabel":  "사회",
+                         "sourceRank":  5,
+                         "title":  "\"우여곡절 많았지만\"…돌아온 배드민턴 \u0027최강\u0027 서승재·김원호",
+                         "summary":  "한국 배드민턴 남자복식 서승재와 김원호에게 2026년은 굴곡 속에서 단단해진 한 해였다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.yna.co.kr/view/AKR20261213044600007",
+                         "image":  "https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121308520001300_P2.jpg https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121308540001300_P2.jpg https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121308250001300_P2.jpg https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121308450001300_P2.jpg https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121308560001300_P2.jpg",
+                         "publishedAt":  "2026-12-13 18:22",
+                         "relativeTime":  "16분 전",
+                         "keywords":  [
+                                          "우여곡절",
+                                          "많았지",
+                                          "돌아온"
+                                      ],
+                         "editorialScore":  21,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "asiae-5",
+                         "sourceId":  "asiae",
+                         "sourceName":  "아시아경제",
+                         "subSource":  "아시아경제",
+                         "category":  "economy",
+                         "categoryLabel":  "산업·테크",
+                         "sourceRank":  5,
+                         "title":  "가계부채 비율 80.4%로 10년 만에 최저…반도체 특수 빼면 87.6%",
+                         "summary":  "우리나라 명목 국내총생산(GDP) 대비 가계부채 비율이 올해 3분기 말 80.4%로 낮아지며 10년 만에 최저 수준으로 떨어졌다. 금융당국의 대출 규제와 기준금리 인상으로 가계부채 증가 속도가 둔화한 데다 반도체 산업 호황으로 명목 GDP가 크게 확대된 결과로, 정부의 2030년 목표 수준에 4년 먼저 도달한 것이다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://view.asiae.co.kr/article/2026121311425361011",
+                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026121311412444053_1797129684.jpg",
+                         "publishedAt":  "2026-12-13 11:42",
                          "relativeTime":  "7시간 전",
                          "keywords":  [
-                                          "PBR",
-                                          "공표",
-                                          "평균"
+                                          "가계부채",
+                                          "비율",
+                                          "최저"
                                       ],
                          "editorialScore":  28,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "chosun-5",
+                         "sourceId":  "chosun",
+                         "sourceName":  "조선일보",
+                         "subSource":  "조선일보",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  5,
+                         "title":  "부부 된 하정우·차정원 “과분한 사랑 평생 돌려드리겠다”",
+                         "summary":  "배우 하정우와 차정원이 결혼 소식을 전하며 축하를 보내준 이들에게 감사 인사를 건넸다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.chosun.com/entertainments/2026/12/13/Y7VWEFJSGZBGFCRHUFCA7H6CBU/",
+                         "image":  "https://www.chosun.com/resizer/v2/T3P7RUHUBNDK5H6SCEXYPIIXVM.jpg?auth=ce23b9436272efc38d22006a2bea0ceb9c8fa13ffd75c19e8f0101356c68ea82\u0026smart=true\u0026width=416\u0026height=312",
+                         "publishedAt":  "2026-12-13 17:52",
+                         "relativeTime":  "46분 전",
+                         "keywords":  [
+                                          "부부",
+                                          "하정우",
+                                          "차정원"
+                                      ],
+                         "editorialScore":  21,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "joongang-5",
+                         "sourceId":  "joongang",
+                         "sourceName":  "중앙일보",
+                         "subSource":  "중앙일보",
+                         "category":  "general",
+                         "categoryLabel":  "정치·정책",
+                         "sourceRank":  5,
+                         "title":  "李 근저당 논란에 “잔금담보는 필요…거짓 선동은 중대 범죄”",
+                         "summary":  "이재명 대통령은 13일 G20 정상회의 참석을 위해 출국하기 직전까지 부동산과 관련한 메시지 3건을 잇따라 X에 올렸다. 이 중엔 본인의 분당 아파트 매각 당시 근저당권 설정 논란과 관련해 “대출담보는 부동산 투기에 악용될 수 있지만, 잔금담보는 투기와 무관하게 거래활성화를 위해 필요한 제도”라고 반박하는 글도 있었다. 이 대통령은 ‘사금융 근저당도 불법 투기에 해당되느냐’는 한 이용자의 저격글을 공유하면서 이와 같이 적었다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.joongang.co.kr/article/25487106",
+                         "image":  "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/329517a2-9094-4de1-bed2-4e3a66dc420f.jpg",
+                         "publishedAt":  "2026-12-13 17:39",
+                         "relativeTime":  "59분 전",
+                         "keywords":  [
+                                          "부동산",
+                                          "근저당",
+                                          "잔금담보"
+                                      ],
+                         "editorialScore":  29,
                          "topRank":  0
                      },
                      {
@@ -1104,13 +1173,105 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.mk.co.kr/news/economy/12232964",
                          "image":  "https://pimg.mk.co.kr/news/cms/202612/14/20261214_01110133000002_L00.jpg",
                          "publishedAt":  "2026-12-13 17:04",
-                         "relativeTime":  "1시간 전",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
-                                          "밸류업",
                                           "기업",
+                                          "밸류업",
                                           "지속가능한"
                                       ],
-                         "editorialScore":  24,
+                         "editorialScore":  33,
+                         "topRank":  5
+                     },
+                     {
+                         "id":  "yna-6",
+                         "sourceId":  "yna",
+                         "sourceName":  "연합뉴스",
+                         "subSource":  "연합뉴스",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  6,
+                         "title":  "\u0027케트진스키 23점\u0027 대한항공, OK저축은행 완파하고 2연승(종합)",
+                         "summary":  "남자 프로배구 대한항공이 외국인 주포 케트진스키 센더(등록명 케트진스키)의 화력을 앞세워 2연승을 달렸다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.yna.co.kr/view/AKR20261213037451007",
+                         "image":  "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213037451007_01_i_P2.jpg https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213037451007_02_i_P2.jpg https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213037451007_03_i_P2.jpg",
+                         "publishedAt":  "2026-12-13 18:20",
+                         "relativeTime":  "18분 전",
+                         "keywords":  [
+                                          "케트진스키",
+                                          "대한항공",
+                                          "OK"
+                                      ],
+                         "editorialScore":  19,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "mk-6",
+                         "sourceId":  "mk",
+                         "sourceName":  "매일경제",
+                         "subSource":  "매일경제",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  6,
+                         "title":  "“장보기 겁났는데, 좀 나아지는 건가요?”…물가상승률 3개월 연속 둔화",
+                         "summary":  "한국 장바구니 물가 OECD중 2번째로 낮아 농산물 가격이 떨어지며 소비자 물가 상승폭 제한국제 유가 상승에도 농산물 가격이 하락세를 이어가면서 국내 소비자 물가 상승률이 3개월 ..",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.mk.co.kr/news/economy/12232858",
+                         "image":  "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.905689d5126747b5a4d9503705881605_R.png",
+                         "publishedAt":  "2026-12-13 14:41",
+                         "relativeTime":  "4시간 전",
+                         "keywords":  [
+                                          "장보기",
+                                          "나아지",
+                                          "건가요"
+                                      ],
+                         "editorialScore":  22,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "chosunbiz-6",
+                         "sourceId":  "chosunbiz",
+                         "sourceName":  "조선비즈",
+                         "subSource":  "조선비즈",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  6,
+                         "title":  "OECD 회원국 가운데 한국 재산 관련 세수 비중 1위...부동산 보유세는 12위",
+                         "summary":  "한국이 경제협력개발기구(OECD) 회원국 가운데 전체 세수에서 재산 관련 세금이 차지하는 비율이 2023년 이후 3년 연속 가장 높은 것으로 나타났다. 취득세 및 증권거래세 등 거래세와 상속·증여세 비율은 OECD 1위였지만 재산세·종합부동산세 등 부동산 보유세 비율은 12위였다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.chosun.com/economy/economy_general/2026/12/13/423RLUNTLVDZLPW4YQFU6NCJF4/",
+                         "image":  "https://www.chosun.com/resizer/v2/LWAHV5LB4FGDPGG3GYEDBOA2HE.jpg?auth=83948e9e5a71bca9756e28f629b23ce1b78fd250c3f722fdbc6cc1d82050ead4\u0026smart=true\u0026width=700\u0026height=350",
+                         "publishedAt":  "2026-12-13 11:12",
+                         "relativeTime":  "7시간 전",
+                         "keywords":  [
+                                          "부동산",
+                                          "OECD",
+                                          "회원국"
+                                      ],
+                         "editorialScore":  35,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "chosun-6",
+                         "sourceId":  "chosun",
+                         "sourceName":  "조선일보",
+                         "subSource":  "조선일보",
+                         "category":  "general",
+                         "categoryLabel":  "국제",
+                         "sourceRank":  6,
+                         "title":  "도영이 안 온대.. 日매체 실망했나 → \u0027김도영 최고대우\u0027 속보. \"한국의 홈런왕, 국내 집중\"",
+                         "summary":  "KIA 타이거즈 김도영 연봉 재계약 뉴스를 일본 매체까지 속보로 전했다. 일본 매체 \u0027풀카운트\u0027는 13일 \u0027한국의 홈런왕이 역대 최고액으로 계약을 갱신했다. 메이저리그 관심 속에도 우승을 위해 국내에 집중한다\u0027고 보도했다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.chosun.com/sports/baseball/2026/12/13/GJSDMZTDGEYGMMDCG43DMMLEGE/",
+                         "image":  "https://www.chosun.com/resizer/v2/GBRDCMBWGAYGKZRZMVSDQZJTMY.jpg?auth=d9db25e04d2101523dedfd3f7159815468b092a236d15e98782164a92dad668e\u0026smart=true\u0026width=700\u0026height=466",
+                         "publishedAt":  "2026-12-13 18:24",
+                         "relativeTime":  "14분 전",
+                         "keywords":  [
+                                          "도영",
+                                          "온대",
+                                          "실망했나"
+                                      ],
+                         "editorialScore":  23,
                          "topRank":  0
                      },
                      {
@@ -1118,22 +1279,45 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceId":  "donga",
                          "sourceName":  "동아일보",
                          "subSource":  "동아일보",
-                         "category":  "general",
-                         "categoryLabel":  "스포츠·연예",
+                         "category":  "economy",
+                         "categoryLabel":  "산업·테크",
                          "sourceRank":  6,
-                         "title":  "옛 동료에 비수…아이데일 한 방에 K리그1 광주 웃고, K리그2 이랜드 울었다",
-                         "summary":  "“아이데일, 너마저?”옛 동료가 꽂은 비수라 더 쓰라렸다. 서울 이랜드가 광주 공격수 아이데일(27·호주)에게 결승 골을 허용하며 창단 첫 K리그1(1부) 승격의 꿈을 접었다. 아이데일은 반년 전만 해도 이랜드 선수들과 한솥밥을 먹으며 승격을 함께 꿈꾸던 선수였다.K리그2(2부) 이랜드는 12일 전남광주에서 열린 프로축구 승강 플레이오프(PO) 2차전에서 K리그1 최하위 광주에 1-2로 역전패했다.",
+                         "title":  "삼성전자, 에이전틱 AI 내세운 프리미엄 가전으로 DX 회복 나선다",
+                         "summary":  "삼성전자가 내년 사업전략을 수립하기 위해 이달 16일부터 ‘하반기(7~12월) 글로벌 전략협의회’를 연다. 이번 전략협의회에서는 올해 전례없던 ‘칩플레이션(메모리 가격 상승)’으로 수익성이 악화된 디바이스경험(DX) 부문의 실적 개선 전략 마련에 힘을 실을 것으로 예상된다. ● 에이전틱 AI 앞세운 가전으로 수익성 회복13일 재계에 따르면 삼성전자는 16일부터 하반기 글로벌 전략협의회를 개최한다.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.donga.com/news/Sports/article/all/20261213/135190035/1",
-                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191461.1.jpg",
-                         "publishedAt":  "2026-12-13 17:15",
-                         "relativeTime":  "52분 전",
+                         "url":  "https://www.donga.com/news/Economy/article/all/20261213/135190519/1",
+                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191509.1.jpg",
+                         "publishedAt":  "2026-12-13 17:25",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
-                                          "동료",
-                                          "비수",
-                                          "아이데일"
+                                          "AI",
+                                          "삼성전자",
+                                          "에이전틱"
                                       ],
-                         "editorialScore":  23,
+                         "editorialScore":  35,
+                         "topRank":  3
+                     },
+                     {
+                         "id":  "asiae-6",
+                         "sourceId":  "asiae",
+                         "sourceName":  "아시아경제",
+                         "subSource":  "아시아경제",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  6,
+                         "title":  "\"요즘 애들 여기서 논다고?\"…2030 우르르 몰리자 킴 카다시안 투자사도 뭉칫돈",
+                         "summary":  "최근 2030세대를 중심으로 목욕탕과 사우나가 감각적인 웰니스와 취향을 경험하는 문화 공간으로 주목받고 있다. 이에 사우나를 새로운 라이프스타일 산업으로 바라보는 투자 움직임도 나타나는 중이다. 이같은 흐름은 국내외에서 나타나고 있다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://view.asiae.co.kr/article/2026121215595479560",
+                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026121217254343896_1797063942.png",
+                         "publishedAt":  "2026-12-12 16:16",
+                         "relativeTime":  "어제",
+                         "keywords":  [
+                                          "요즘",
+                                          "애들",
+                                          "여기"
+                                      ],
+                         "editorialScore":  26,
                          "topRank":  0
                      },
                      {
@@ -1152,218 +1336,11 @@ window.__DAILY_BRIEF_DATA__ = {
                          "publishedAt":  "2026-12-13 14:10",
                          "relativeTime":  "4시간 전",
                          "keywords":  [
+                                          "부동산",
                                           "대통령",
-                                          "서울",
-                                          "주요지역"
+                                          "서울"
                                       ],
-                         "editorialScore":  32,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "asiae-6",
-                         "sourceId":  "asiae",
-                         "sourceName":  "아시아경제",
-                         "subSource":  "아시아경제",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  6,
-                         "title":  "\"요즘 애들 여기서 논다고?\"…2030 우르르 몰리자 킴 카다시안 투자사도 뭉칫돈",
-                         "summary":  "최근 2030세대를 중심으로 목욕탕과 사우나가 감각적인 웰니스와 취향을 경험하는 문화 공간으로 주목받고 있다. 이에 사우나를 새로운 라이프스타일 산업으로 바라보는 투자 움직임도 나타나는 중이다. 이같은 흐름은 국내외에서 나타나고 있다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://view.asiae.co.kr/article/2026121215595479560",
-                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026121217254343896_1797063942.png",
-                         "publishedAt":  "2026-12-12 16:16",
-                         "relativeTime":  "어제",
-                         "keywords":  [
-                                          "투자",
-                                          "요즘",
-                                          "애들"
-                                      ],
-                         "editorialScore":  26,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "chosunbiz-6",
-                         "sourceId":  "chosunbiz",
-                         "sourceName":  "조선비즈",
-                         "subSource":  "조선비즈",
-                         "category":  "economy",
-                         "categoryLabel":  "산업·테크",
-                         "sourceRank":  6,
-                         "title":  "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
-                         "summary":  "##삼성전자##와 ##SK하이닉스##의 주가가 가파르게 하락하면서 코스피 전체 시가총액에서 두 종목이 차지하는 비중이 7개월 만에 최저치를 기록했다. 13일 금융투자 업계에 따르면 지난 11일 기준 삼성전자와 SK하이닉스를 합친 시가총액은 1851조7813억원으로 나타났다. 코스피 전체 시가총액인 4152조3463억원 중 두 대형주가 차지하는 비중은 44.5961%다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://biz.chosun.com/stock/stock_general/2026/12/13/CN7F3K7OU5EXHPBFNV2RDYYVRM/",
-                         "image":  "https://biz.chosun.com/resizer/v2/MJRWENLEGQZGKZDDGZTGMNLFMY.jpg?auth=2fac6d4ae3d59101e95946a75f734e0e5a306ccf24901dc8228309e12769c055\u0026smart=true\u0026width=600\u0026height=400",
-                         "publishedAt":  "2026-12-13 16:45",
-                         "relativeTime":  "1시간 전",
-                         "keywords":  [
-                                          "투자",
-                                          "삼성전자",
-                                          "SK"
-                                      ],
-                         "editorialScore":  30,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "mk-6",
-                         "sourceId":  "mk",
-                         "sourceName":  "매일경제",
-                         "subSource":  "매일경제",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  6,
-                         "title":  "“장보기 겁났는데, 좀 나아지는 건가요?”…물가상승률 3개월 연속 둔화",
-                         "summary":  "한국 장바구니 물가 OECD중 2번째로 낮아 농산물 가격이 떨어지며 소비자 물가 상승폭 제한국제 유가 상승에도 농산물 가격이 하락세를 이어가면서 국내 소비자 물가 상승률이 3개월 ..",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.mk.co.kr/news/economy/12232858",
-                         "image":  "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.905689d5126747b5a4d9503705881605_R.png",
-                         "publishedAt":  "2026-12-13 14:41",
-                         "relativeTime":  "3시간 전",
-                         "keywords":  [
-                                          "장보기",
-                                          "나아지",
-                                          "건가요"
-                                      ],
-                         "editorialScore":  22,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "yna-6",
-                         "sourceId":  "yna",
-                         "sourceName":  "연합뉴스",
-                         "subSource":  "연합뉴스",
-                         "category":  "general",
-                         "categoryLabel":  "정치·정책",
-                         "sourceRank":  6,
-                         "title":  "靑 \"한준호와 \u0027청문회날 문자\u0027 오간 상대방, 청와대관계자 아냐\"",
-                         "summary":  "청와대는 13일 한준호 행정안전부 장관 후보자가 국회 인사청문회 당일 문자메시지를 주고받는 장면이 포착된 것과...",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213042100001",
-                         "image":  "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121009060001300_P2.jpg",
-                         "publishedAt":  "2026-12-13 17:37",
-                         "relativeTime":  "30분 전",
-                         "keywords":  [
-                                          "한준호",
-                                          "청문회날",
-                                          "문자"
-                                      ],
-                         "editorialScore":  19,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "chosunbiz-7",
-                         "sourceId":  "chosunbiz",
-                         "sourceName":  "조선비즈",
-                         "subSource":  "조선비즈",
-                         "category":  "economy",
-                         "categoryLabel":  "부동산·민생",
-                         "sourceRank":  7,
-                         "title":  "“위고비, 폐경 여성도 체중 감량 효과…고용량서 최대 22.6%”",
-                         "summary":  "노보의 비만치료제 ‘위고비’가 폐경 전후 여성 모두에게서 유의미한 체중 감량 효과를 보였다는 분석 결과가 나왔다. 표준 용량인 2.4㎎을 투여한 여성은 평균 16~18%, 고용량인 7.2㎎을 투여한 여성은 평균 20~23% 체중을 줄였다. 다만 이번 결과는 폐경 단계별 약효를 비교하기 위해 설계된 임상시험이 아니라, 기존 임상시험 데이터를 사후 분석한 탐색적 결과다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://biz.chosun.com/science-chosun/bio/2026/12/13/CFQOXHL7U5BBHMOZANVZNVVGDE/",
-                         "image":  "https://biz.chosun.com/resizer/v2/GNYTTHEKJRKBDD4LUPZD4G56F4.jpg?auth=5f1f4b927080e5b6e3da796be6826161a32d830709fb7c89c74b5474558d3891\u0026smart=true\u0026width=3482\u0026height=2321",
-                         "publishedAt":  "2026-12-13 15:48",
-                         "relativeTime":  "2시간 전",
-                         "keywords":  [
-                                          "위고비",
-                                          "폐경",
-                                          "여성"
-                                      ],
-                         "editorialScore":  24,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "asiae-7",
-                         "sourceId":  "asiae",
-                         "sourceName":  "아시아경제",
-                         "subSource":  "아시아경제",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  7,
-                         "title":  "BNK금융, 자회사 5곳 대표 최종후보 선정",
-                         "summary":  "12일 BNK금융지주는 전날 자회사 최고경영자(CEO)후보추천위원회(자추위)를 열어 자회사 5곳의 차기 대표이사 최종 후보를 확정했다고 밝혔다. 이번 인사는 외부 인재 영입을 통한 경영 쇄신과 조직 안정을 병행한 것이 특징이다. BNK투자증권·BNK자산운용·BNK벤처투자 등 3곳에는 외부 전문가를 전진 배치해 경쟁력 강화를 꾀했고, BNK저축은행은 내부의 젊은 인재를 발탁했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://view.asiae.co.kr/article/2026121213123059152",
-                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026111616480311095_1794815283.jpg",
-                         "publishedAt":  "2026-12-12 13:12",
-                         "relativeTime":  "어제",
-                         "keywords":  [
-                                          "투자",
-                                          "BNK",
-                                          "자회사"
-                                      ],
-                         "editorialScore":  28,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "chosun-7",
-                         "sourceId":  "chosun",
-                         "sourceName":  "조선일보",
-                         "subSource":  "조선일보",
-                         "category":  "general",
-                         "categoryLabel":  "스포츠·연예",
-                         "sourceRank":  7,
-                         "title":  "부부 된 하정우·차정원 “과분한 사랑 평생 돌려드리겠다”",
-                         "summary":  "배우 하정우와 차정원이 결혼 소식을 전하며 축하를 보내준 이들에게 감사 인사를 건넸다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.chosun.com/entertainments/2026/12/13/Y7VWEFJSGZBGFCRHUFCA7H6CBU/",
-                         "image":  "https://www.chosun.com/resizer/v2/G5TDQYJRGI3TQM3FMIYDKMLDG4.jpg?auth=30fd69ada3e912ff839b9c196da32907c7e7790b71df0c71fa19161c7f6b4381\u0026smart=true\u0026width=720\u0026height=1080",
-                         "publishedAt":  "2026-12-13 17:52",
-                         "relativeTime":  "15분 전",
-                         "keywords":  [
-                                          "부부",
-                                          "하정우",
-                                          "차정원"
-                                      ],
-                         "editorialScore":  17,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "donga-7",
-                         "sourceId":  "donga",
-                         "sourceName":  "동아일보",
-                         "subSource":  "동아일보",
-                         "category":  "general",
-                         "categoryLabel":  "사회",
-                         "sourceRank":  7,
-                         "title":  "경총 “국산차 판매 부진에 3분기 소매판매 증가율 둔화”",
-                         "summary":  "올 상반기(1~6월) 회복세를 보이던 국내 소매판매가 승용차 판매 부진의 영향으로 3분기(7~9월) 들어 감소세로 돌아섰다. 수천만 원대로 단가가 높은 자동차 내수 시장이 주춤하면서 소매 시장 흐름이 바뀐 것으로 풀이된다.한국경영자총협회(경총)는 국가데이터처 자료를 분석해 13일 이 같은 ‘최근 소매판매 현황과 시사점’ 보고서를 발표했다. 해당 보고서에 따르면 올 3분기 불변지수는 전년 동기 대비 0.6% 감소했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.donga.com/news/Economy/article/all/20261213/135190327/1",
-                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191458.1.jpg",
-                         "publishedAt":  "2026-12-13 17:11",
-                         "relativeTime":  "56분 전",
-                         "keywords":  [
-                                          "경총",
-                                          "국산차",
-                                          "판매"
-                                      ],
-                         "editorialScore":  21,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "yna-7",
-                         "sourceId":  "yna",
-                         "sourceName":  "연합뉴스",
-                         "subSource":  "연합뉴스",
-                         "category":  "general",
-                         "categoryLabel":  "사회",
-                         "sourceRank":  7,
-                         "title":  "서울 은평구서 40대 오토바이 운전자 버스 바퀴에 깔려 중상",
-                         "summary":  "13일 낮 12시 38분께 서울 은평구 수색동에서 버스와 오토바이가 충돌하는 사고가 발생했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213041600004",
-                         "image":  "https://img.yna.co.kr/photo/cms/2025/08/24/04/PCM20250824000004990_P2.jpg",
-                         "publishedAt":  "2026-12-13 17:27",
-                         "relativeTime":  "40분 전",
-                         "keywords":  [
-                                          "서울",
-                                          "은평구",
-                                          "오토바"
-                                      ],
-                         "editorialScore":  17,
+                         "editorialScore":  27,
                          "topRank":  0
                      },
                      {
@@ -1386,30 +1363,122 @@ window.__DAILY_BRIEF_DATA__ = {
                                           "불법투기",
                                           "전담기구"
                                       ],
-                         "editorialScore":  32,
-                         "topRank":  0
+                         "editorialScore":  37,
+                         "topRank":  2
                      },
                      {
-                         "id":  "chosun-8",
+                         "id":  "chosun-7",
                          "sourceId":  "chosun",
                          "sourceName":  "조선일보",
                          "subSource":  "조선일보",
                          "category":  "general",
                          "categoryLabel":  "사회",
-                         "sourceRank":  8,
-                         "title":  "‘새해 첫날부터’… 창원시, 초등학생 시내버스 요금 ‘무료화’",
-                         "summary":  "경남 창원시가 2027년 새해 첫날부터 초등학생 시내버스 요금을 전면 무료화하며 보편적 교통 복지 실현에 나선다.",
+                         "sourceRank":  7,
+                         "title":  "남의 불행보다 좋은 건 없다? 다저스 싱글벙글…\"우리 따라오겠다더니 골칫거리를 못 보냈다\"",
+                         "summary":  "LA 다저스 소식을 주로 다루는 \u0027다저스 웨이\u0027는 13일(한국시각) \u0027애리조나 다이아몬드백스가 직장폐쇄 내내 케텔 마르테 논란에 묶여 있는 상황을 기대하고 있다\u0027며 경쟁팀 애리조나의 상황을 짚었다. 매체는 \u0027지난 15년 안팎에 걸친 다저스의 역사적인 내셔널리그 서부지구 지배력과 락아웃",
                          "hasRealDesc":  true,
-                         "url":  "https://www.chosun.com/national/2026/12/13/54LRZPJAXBFNFCXEGFL35B5GSE/",
-                         "image":  "https://www.chosun.com/resizer/v2/GEZDOZJVHEZTMNDGGQ2DANJWMQ.jpg?auth=fd8c0be2a606c230fb7abc570dd73e43c6231fdef421f2ecf649158f3b7ed951\u0026smart=true\u0026width=720\u0026height=501",
-                         "publishedAt":  "2026-12-13 17:27",
-                         "relativeTime":  "40분 전",
+                         "url":  "https://www.chosun.com/sports/world-baseball/2026/12/13/G43TEOLCGZSTMZBWMRSGINJQGM/",
+                         "image":  "https://www.chosun.com/resizer/v2/GUZTSMJUMM3DCOBSMQYDIMZWG4.jpg?auth=894d21d1974ed0fcba696c0278239b9d92af5f860a034f8f459ffbd4ce2a849b\u0026smart=true\u0026width=599\u0026height=399",
+                         "publishedAt":  "2026-12-13 18:19",
+                         "relativeTime":  "19분 전",
                          "keywords":  [
-                                          "새해",
-                                          "첫날",
-                                          "창원시"
+                                          "불행보다",
+                                          "다저스",
+                                          "싱글벙글"
                                       ],
-                         "editorialScore":  15,
+                         "editorialScore":  21,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "asiae-7",
+                         "sourceId":  "asiae",
+                         "sourceName":  "아시아경제",
+                         "subSource":  "아시아경제",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  7,
+                         "title":  "BNK금융, 자회사 5곳 대표 최종후보 선정",
+                         "summary":  "12일 BNK금융지주는 전날 자회사 최고경영자(CEO)후보추천위원회(자추위)를 열어 자회사 5곳의 차기 대표이사 최종 후보를 확정했다고 밝혔다. 이번 인사는 외부 인재 영입을 통한 경영 쇄신과 조직 안정을 병행한 것이 특징이다. BNK투자증권·BNK자산운용·BNK벤처투자 등 3곳에는 외부 전문가를 전진 배치해 경쟁력 강화를 꾀했고, BNK저축은행은 내부의 젊은 인재를 발탁했다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://view.asiae.co.kr/article/2026121213123059152",
+                         "image":  "https://cphoto.asiae.co.kr/listimglink/6/2026111616480311095_1794815283.jpg",
+                         "publishedAt":  "2026-12-12 13:12",
+                         "relativeTime":  "어제",
+                         "keywords":  [
+                                          "BNK",
+                                          "자회사",
+                                          "대표"
+                                      ],
+                         "editorialScore":  28,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "yna-7",
+                         "sourceId":  "yna",
+                         "sourceName":  "연합뉴스",
+                         "subSource":  "연합뉴스",
+                         "category":  "general",
+                         "categoryLabel":  "사회",
+                         "sourceRank":  7,
+                         "title":  "서울 광진구서 담장에 택시 충돌…80대 운전자 경상",
+                         "summary":  "13일 오후 4시 54분께 서울 광진구 구의동에서 택시가 담장을 들이박는 사고가 났다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.yna.co.kr/view/AKR20261213044000004",
+                         "image":  "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213044000004_01_i_P2.jpg",
+                         "publishedAt":  "2026-12-13 18:16",
+                         "relativeTime":  "22분 전",
+                         "keywords":  [
+                                          "서울",
+                                          "광진구",
+                                          "담장"
+                                      ],
+                         "editorialScore":  17,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "chosunbiz-7",
+                         "sourceId":  "chosunbiz",
+                         "sourceName":  "조선비즈",
+                         "subSource":  "조선비즈",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  7,
+                         "title":  "“비트코인 ‘항복 매도’로 3만달러 초반까지 하락 가능”",
+                         "summary":  "가상자산 ‘대장주’인 비트코인이 AI(인공지능) 기술 발전에 따른 보안 위협으로 가격이 급락한 가운데, 3만달러 초반까지 밀려날 수 있다는 전망이 나왔다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.chosun.com/economy/money/2026/12/13/N64HELRMZFEXBKJFYMOAIPPA2I/",
+                         "image":  "https://www.chosun.com/resizer/v2/G5RDKM3CGYYDAMJQGQ4WCYRTGM.jpg?auth=121f5369cd8fba6961de65337eceba34323c69214e9ab476f028b08aa52956af\u0026smart=true\u0026width=4000\u0026height=2668",
+                         "publishedAt":  "2026-12-13 10:01",
+                         "relativeTime":  "9시간 전",
+                         "keywords":  [
+                                          "AI",
+                                          "비트코인",
+                                          "항복"
+                                      ],
+                         "editorialScore":  24,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "donga-7",
+                         "sourceId":  "donga",
+                         "sourceName":  "동아일보",
+                         "subSource":  "동아일보",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  7,
+                         "title":  "옛 동료에 비수…아이데일 한 방에 K리그1 광주 웃고, K리그2 이랜드 울었다",
+                         "summary":  "“아이데일, 너마저?”옛 동료가 꽂은 비수라 더 쓰라렸다. 서울 이랜드가 광주 공격수 아이데일(27·호주)에게 결승 골을 허용하며 창단 첫 K리그1(1부) 승격의 꿈을 접었다. 아이데일은 반년 전만 해도 이랜드 선수들과 한솥밥을 먹으며 승격을 함께 꿈꾸던 선수였다.K리그2(2부) 이랜드는 12일 전남광주에서 열린 프로축구 승강 플레이오프(PO) 2차전에서 K리그1 최하위 광주에 1-2로 역전패했다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.donga.com/news/Sports/article/all/20261213/135190035/1",
+                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191461.1.jpg",
+                         "publishedAt":  "2026-12-13 17:15",
+                         "relativeTime":  "1시간 전",
+                         "keywords":  [
+                                          "동료",
+                                          "비수",
+                                          "아이데일"
+                                      ],
+                         "editorialScore":  21,
                          "topRank":  0
                      },
                      {
@@ -1418,21 +1487,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceName":  "동아일보",
                          "subSource":  "동아일보",
                          "category":  "general",
-                         "categoryLabel":  "생활·문화",
+                         "categoryLabel":  "사회",
                          "sourceRank":  8,
-                         "title":  "유물 어떻게 만들어졌나…“이집트인의 ‘손길’을 눈여겨보세요”",
-                         "summary":  "“이건 제가 지난해 만든 반지예요. 그런데 이 기술은 5000년 전 이집트 방식 그대로입니다.”캐서린 퍼터 미국 브루클린박물관 수석큐레이터는 10일 서울 서초구 예술의전당 서울서예박물관에서 만나자마자 손을 들어 금반지부터 보여줬다. 브루클린박물관의 고대 이집트 유물 149점을 소개하는 특별전 ‘미라, 봉인된 신비’의 11일 개막식에 맞춰 내한한 그는 “이번 전시에서 이집트인들의 ‘손길’을 눈여겨보길 바란다”고 했다.",
+                         "title":  "경총 “국산차 판매 부진에 3분기 소매판매 증가율 둔화”",
+                         "summary":  "올 상반기(1~6월) 회복세를 보이던 국내 소매판매가 승용차 판매 부진의 영향으로 3분기(7~9월) 들어 감소세로 돌아섰다. 수천만 원대로 단가가 높은 자동차 내수 시장이 주춤하면서 소매 시장 흐름이 바뀐 것으로 풀이된다.한국경영자총협회(경총)는 국가데이터처 자료를 분석해 13일 이 같은 ‘최근 소매판매 현황과 시사점’ 보고서를 발표했다. 해당 보고서에 따르면 올 3분기 불변지수는 전년 동기 대비 0.6% 감소했다.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.donga.com/news/Culture/article/all/20261213/135189677/1",
-                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135188119.1.jpg",
-                         "publishedAt":  "2026-12-13 16:59",
+                         "url":  "https://www.donga.com/news/Economy/article/all/20261213/135190327/1",
+                         "image":  "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/13/135191458.1.jpg",
+                         "publishedAt":  "2026-12-13 17:11",
                          "relativeTime":  "1시간 전",
                          "keywords":  [
-                                          "미국",
-                                          "유물",
-                                          "만들어졌나"
+                                          "경총",
+                                          "국산차",
+                                          "판매"
                                       ],
-                         "editorialScore":  23,
+                         "editorialScore":  19,
                          "topRank":  0
                      },
                      {
@@ -1455,52 +1524,30 @@ window.__DAILY_BRIEF_DATA__ = {
                                           "칩달러",
                                           "띄웠다"
                                       ],
-                         "editorialScore":  22,
+                         "editorialScore":  26,
                          "topRank":  0
                      },
                      {
-                         "id":  "fnnews-1",
-                         "sourceId":  "fnnews",
-                         "sourceName":  "파이낸셜뉴스",
-                         "subSource":  "파이낸셜뉴스",
-                         "category":  "economy",
-                         "categoryLabel":  "산업·테크",
-                         "sourceRank":  1,
-                         "title":  "\"화요일과 금요일 새벽이 두렵다\"…삼전·하이닉스 개미들 앞에 놓인 운명의 시험대 [머니 시그널]",
-                         "summary":  "이번 주에는 정말 웃을 수 있을까. 폭락과 반등을 롤러코스터처럼 오가는 주식시장에 개인투자자들의 피로감이 극에 달했다. 인공지능(AI) 시대가 온다는 믿음 하나로 버티고 있지만, 하루에도 수백만 원씩 깎여 나가는 계좌를 지켜보는 일은 결코 만만치 않다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.fnnews.com/news/202612131040168243",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 11:00",
-                         "relativeTime":  "7시간 전",
-                         "keywords":  [
-                                          "AI",
-                                          "투자",
-                                          "화요일"
-                                      ],
-                         "editorialScore":  35,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "yna-1",
-                         "sourceId":  "yna",
-                         "sourceName":  "연합뉴스",
-                         "subSource":  "연합뉴스",
+                         "id":  "chosun-8",
+                         "sourceId":  "chosun",
+                         "sourceName":  "조선일보",
+                         "subSource":  "조선일보",
                          "category":  "general",
                          "categoryLabel":  "스포츠·연예",
-                         "sourceRank":  1,
-                         "title":  "[여자농구 중간순위] 13일",
-                         "summary":  "◇ KB스타뱅킹 2026-2027 여자프로농구 정규시즌 중간순위(13일)",
+                         "sourceRank":  8,
+                         "title":  "열애설 해명 6개월 만에 또? 대성·허영지, 몰래 손잡기에..지드래곤도 \u0027좋아요\u0027",
+                         "summary":  "빅뱅 대성과 카라 허영지가 열애설을 해명한 지 약 6개월 만에 또다시 묘한 분위기의 기념사진으로 눈길을 끌고 있다.지난 12일 카라 강지영은 개인 SNS를 통해 \"빅뱅 최고 대성 최고\"라는 글과 함께 대성, 허영지와 찍은 사진을 여러 장 공개했다.공개된 사진 속 세 사람은 나란히 서서 다양한 포즈를 취하고 있는 모습.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213043100007",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:54",
-                         "relativeTime":  "13분 전",
+                         "url":  "https://www.chosun.com/entertainments/broadcast/2026/12/13/HFSTMNJRHAYDMMDDGJTGMY3GGE/",
+                         "image":  "https://www.chosun.com/resizer/v2/GY2GEOJVMMYDKM3DME3TIOJRGA.png?auth=720bb854b484f1e6f6f58dab4d2973f355fecb83c84c7ccca08e5ead729648e6\u0026smart=true\u0026width=650\u0026height=595",
+                         "publishedAt":  "2026-12-13 18:19",
+                         "relativeTime":  "19분 전",
                          "keywords":  [
-                                          "여자농구",
-                                          "중간순위"
+                                          "열애설",
+                                          "해명",
+                                          "대성"
                                       ],
-                         "editorialScore":  24,
+                         "editorialScore":  19,
                          "topRank":  0
                      },
                      {
@@ -1524,7 +1571,7 @@ window.__DAILY_BRIEF_DATA__ = {
                                           "반도체"
                                       ],
                          "editorialScore":  35,
-                         "topRank":  8
+                         "topRank":  9
                      },
                      {
                          "id":  "mk-1",
@@ -1534,19 +1581,64 @@ window.__DAILY_BRIEF_DATA__ = {
                          "category":  "economy",
                          "categoryLabel":  "경제·정책",
                          "sourceRank":  1,
-                         "title":  "\"경제정책, 성장 넘어 국민행복으로\"",
+                         "title":  "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
                          "summary":  "정부가 지난 5월부터 준비해오던 \u00272045 중장기 국가발전전략\u0027을 다음달 발표한다. \u00272045 전략\u0027의 핵심 슬로건은 \u0027행복\u0027으로 결정된 것으로 알려졌다.",
                          "hasRealDesc":  true,
                          "url":  "https://www.mk.co.kr/news/economy/12233060",
                          "image":  "",
                          "publishedAt":  "2026-12-13 17:33",
-                         "relativeTime":  "34분 전",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
                                           "경제정책",
                                           "성장",
                                           "넘어"
                                       ],
                          "editorialScore":  27,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "yna-1",
+                         "sourceId":  "yna",
+                         "sourceName":  "연합뉴스",
+                         "subSource":  "연합뉴스",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  1,
+                         "title":  "[프로농구 중간순위] 13일",
+                         "summary":  "◇ 2026-2027 KCC 프로농구 정규시즌 중간순위(13일)",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.yna.co.kr/view/AKR20261213045300007",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 18:30",
+                         "relativeTime":  "8분 전",
+                         "keywords":  [
+                                          "프로농구",
+                                          "중간순위"
+                                      ],
+                         "editorialScore":  24,
+                         "topRank":  10
+                     },
+                     {
+                         "id":  "fnnews-1",
+                         "sourceId":  "fnnews",
+                         "sourceName":  "파이낸셜뉴스",
+                         "subSource":  "파이낸셜뉴스",
+                         "category":  "economy",
+                         "categoryLabel":  "산업·테크",
+                         "sourceRank":  1,
+                         "title":  "\"화요일과 금요일 새벽이 두렵다\"…삼전·하이닉스 개미들 앞에 놓인 운명의 시험대 [머니 시그널]",
+                         "summary":  "이번 주에는 정말 웃을 수 있을까. 폭락과 반등을 롤러코스터처럼 오가는 주식시장에 개인투자자들의 피로감이 극에 달했다. 인공지능(AI) 시대가 온다는 믿음 하나로 버티고 있지만, 하루에도 수백만 원씩 깎여 나가는 계좌를 지켜보는 일은 결코 만만치 않다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.fnnews.com/news/202612131040168243",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 11:00",
+                         "relativeTime":  "8시간 전",
+                         "keywords":  [
+                                          "AI",
+                                          "화요일",
+                                          "금요일"
+                                      ],
+                         "editorialScore":  35,
                          "topRank":  0
                      },
                      {
@@ -1565,9 +1657,9 @@ window.__DAILY_BRIEF_DATA__ = {
                          "publishedAt":  "2026-12-11 17:19",
                          "relativeTime":  "2일 전",
                          "keywords":  [
-                                          "투자",
                                           "태광산업",
-                                          "케이조선"
+                                          "케이조선",
+                                          "인수"
                                       ],
                          "editorialScore":  29,
                          "topRank":  0
@@ -1586,7 +1678,7 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.mt.co.kr/sports/2026/12/13/2026121316053494035",
                          "image":  "",
                          "publishedAt":  "2026-12-13 17:50",
-                         "relativeTime":  "17분 전",
+                         "relativeTime":  "48분 전",
                          "keywords":  [
                                           "하나은행",
                                           "놀라운",
@@ -1615,30 +1707,7 @@ window.__DAILY_BRIEF_DATA__ = {
                                           "위태로운",
                                           "코스피"
                                       ],
-                         "editorialScore":  37,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "chosun-2",
-                         "sourceId":  "chosun",
-                         "sourceName":  "조선일보",
-                         "subSource":  "조선일보",
-                         "category":  "general",
-                         "categoryLabel":  "정치·정책",
-                         "sourceRank":  2,
-                         "title":  "김상환 헌재소장은 與의원의 친동생... 이해충돌 논란",
-                         "summary":  "헌법재판소는 14일 재판관 9명 전원이 참석하는 재판관 회의를 열어 조희대 대법원장 탄핵 심판 관련 논의를 진행한다. 지난 10일 조 대법원장 탄핵소추의결서가 접수된 지 나흘 만이다. 조 대법원장 탄핵 심판의 법정 기간은 180일로, 내년 6월 8일까지다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.chosun.com/national/court_law/2026/12/13/LZPP3DWC2VDJVNIFIRMZJL4SME/",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:58",
-                         "relativeTime":  "9분 전",
-                         "keywords":  [
-                                          "김상환",
-                                          "헌재소장",
-                                          "의원"
-                                      ],
-                         "editorialScore":  26,
+                         "editorialScore":  33,
                          "topRank":  0
                      },
                      {
@@ -1655,11 +1724,34 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.mt.co.kr/economy/2026/12/13/2026121316212223826",
                          "image":  "",
                          "publishedAt":  "2026-12-13 17:45",
-                         "relativeTime":  "22분 전",
+                         "relativeTime":  "53분 전",
                          "keywords":  [
                                           "어촌지역",
                                           "특성",
                                           "맞게"
+                                      ],
+                         "editorialScore":  27,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "fnnews-3",
+                         "sourceId":  "fnnews",
+                         "sourceName":  "파이낸셜뉴스",
+                         "subSource":  "파이낸셜뉴스",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  3,
+                         "title":  "대차거래는 같이 줄었는데...삼성전자-SK하이닉스 공매도 왜 이래?",
+                         "summary":  "국내 증시가 조정 국면에 접어든 가운데 삼성전자와 SK하이닉스 대차거래-공매도 잔고가 엇갈리고 있다. 두 종목 모두 대차거래가 줄었지만 SK하이닉스는 공매도 잔고가 급반등한 반면 삼성전자는 최근 한달새 최저 수준으로 떨어졌다. 13일 금융투자업계에 따르면 지난 11일 기준 삼성전자와 SK하이닉스 대차거래 잔고는 31조912억원 규모다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.fnnews.com/news/202612130857116486",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 14:15",
+                         "relativeTime":  "4시간 전",
+                         "keywords":  [
+                                          "대차거래",
+                                          "삼성전자",
+                                          "SK"
                                       ],
                          "editorialScore":  27,
                          "topRank":  0
@@ -1688,52 +1780,6 @@ window.__DAILY_BRIEF_DATA__ = {
                          "topRank":  0
                      },
                      {
-                         "id":  "chosun-3",
-                         "sourceId":  "chosun",
-                         "sourceName":  "조선일보",
-                         "subSource":  "조선일보",
-                         "category":  "general",
-                         "categoryLabel":  "스포츠·연예",
-                         "sourceRank":  3,
-                         "title":  "[현장인터뷰] \"경기 잘했다. 하나는 아쉽다\" 정관장 유도훈 감독의 상반된 멘트 \"5대5 공격 효율 떨어져. 계속 찬스를 만드는 농구를 해야\"",
-                         "summary":  "안양 정관장은 여전히 경기력이 나쁘지 않았지만, 1순위 외국인 선수 존 무니가 없었다. 경기가 끝난 뒤 정관장 유도훈 감독은 \"오늘 선수들의 최선을 다했다. 아쉬운 점이 있지만, 경기력 자체는 나쁘지 않았다\"고 했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.chosun.com/sports/basketball/2026/12/13/GQZWKZJRG4YWMNRXGVRWIMLGGQ/",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:57",
-                         "relativeTime":  "10분 전",
-                         "keywords":  [
-                                          "현장인터뷰",
-                                          "경기",
-                                          "아쉽다"
-                                      ],
-                         "editorialScore":  24,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "mt-4",
-                         "sourceId":  "mt",
-                         "sourceName":  "머니투데이",
-                         "subSource":  "머니투데이",
-                         "category":  "economy",
-                         "categoryLabel":  "산업·테크",
-                         "sourceRank":  4,
-                         "title":  "137년 역사 日 종합상사도 K-자율주행에 베팅…피지컬 AI에 \u0027뭉칫돈\u0027",
-                         "summary":  "12월 둘째주 [이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 \u0027데이터랩\u0027에서 볼 수 있습니다.] 12월 둘째주(12월7~11일) 벤처투자 시장에서는 피지컬 AI(인공지능) 분야의 투자 유치 소식이 두드러졌다. 국내 자율주행 스타트업 오토노머스에이투지가 일본 종합상사 가네마쯔로부터 설립 이후 첫 해외 투자를 유치했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.mt.co.kr/future/2026/12/13/2026121311055565614",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:00",
-                         "relativeTime":  "1시간 전",
-                         "keywords":  [
-                                          "AI",
-                                          "투자",
-                                          "역사"
-                                      ],
-                         "editorialScore":  34,
-                         "topRank":  0
-                     },
-                     {
                          "id":  "edaily-4",
                          "sourceId":  "edaily",
                          "sourceName":  "이데일리",
@@ -1750,10 +1796,10 @@ window.__DAILY_BRIEF_DATA__ = {
                          "relativeTime":  "2일 전",
                          "keywords":  [
                                           "AI",
-                                          "투자",
-                                          "신흥시장"
+                                          "신흥시장",
+                                          "자금"
                                       ],
-                         "editorialScore":  33,
+                         "editorialScore":  29,
                          "topRank":  0
                      },
                      {
@@ -1770,7 +1816,7 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.fnnews.com/news/202612131141379865",
                          "image":  "",
                          "publishedAt":  "2026-12-13 15:06",
-                         "relativeTime":  "3시간 전",
+                         "relativeTime":  "4시간 전",
                          "keywords":  [
                                           "빚내",
                                           "로봇주",
@@ -1780,50 +1826,27 @@ window.__DAILY_BRIEF_DATA__ = {
                          "topRank":  0
                      },
                      {
-                         "id":  "chosun-5",
-                         "sourceId":  "chosun",
-                         "sourceName":  "조선일보",
-                         "subSource":  "조선일보",
-                         "category":  "general",
-                         "categoryLabel":  "스포츠·연예",
-                         "sourceRank":  5,
-                         "title":  "이종범 손자보다 어려..양준혁, 23개월 딸 손녀 오해에 \u0027발끈\u0027 (\u0027사당귀\u0027)",
-                         "summary":  "양준혁이 딸을 손녀라고 착각한 것에 대해 발끈했다.13일 오후 방송된 KBS 2TV 예능프로그램 ‘사장님 귀는 당나귀 귀’에서는 잠실야구장에서 열리는 마지막 경기인 ‘잠실 더 라스트 이닝’ 특별 해설위원으로 나선 양준혁의 모습이 그려졌다.양준혁은 현장을 찾은 여러 레전드 선수들과 인사를 나누던 도중 이종범이 손자를 안고 등장했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.chosun.com/entertainments/broadcast/2026/12/13/GNQTKYZYGZSGKMBWMQ2DSYZRGQ/",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:57",
-                         "relativeTime":  "10분 전",
-                         "keywords":  [
-                                          "이종범",
-                                          "손자보다",
-                                          "어려"
-                                      ],
-                         "editorialScore":  20,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "mt-5",
+                         "id":  "mt-4",
                          "sourceId":  "mt",
                          "sourceName":  "머니투데이",
                          "subSource":  "머니투데이",
                          "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  5,
-                         "title":  "삼성전자, 국내 AI 팹리스 리벨리온에 3000억 투자 검토",
-                         "summary":  "미국 법인 통해 제3자 배정 유상증자 참여 논의…지분 5~6% 확보 전망 삼성전자가 국내 AI(인공지능) 반도체 설계 기업 리벨리온에 3000억원 규모의 지분 투자를 추진하는 것으로 알려졌다. 파운드리(반도체 위탁생산)와 HBM(고대역폭메모리), 첨단 패키징 등 반도체 제조 분야에서 이어온 양사의 협력 관계가 지분 투자로까지 확대될 것으로 보인다. 13일 업계에 따르면 삼성전자는 미국 법인을 통해 리벨리온의 지분을 확보하는 방안을 추진 중이다.",
+                         "categoryLabel":  "산업·테크",
+                         "sourceRank":  4,
+                         "title":  "137년 역사 日 종합상사도 K-자율주행에 베팅…피지컬 AI에 \u0027뭉칫돈\u0027",
+                         "summary":  "12월 둘째주 [이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 \u0027데이터랩\u0027에서 볼 수 있습니다.] 12월 둘째주(12월7~11일) 벤처투자 시장에서는 피지컬 AI(인공지능) 분야의 투자 유치 소식이 두드러졌다. 국내 자율주행 스타트업 오토노머스에이투지가 일본 종합상사 가네마쯔로부터 설립 이후 첫 해외 투자를 유치했다.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.mt.co.kr/industry/2026/12/13/2026121316431247652",
+                         "url":  "https://www.mt.co.kr/future/2026/12/13/2026121311055565614",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 16:58",
-                         "relativeTime":  "1시간 전",
+                         "publishedAt":  "2026-12-13 17:00",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
                                           "AI",
-                                          "투자",
-                                          "삼성전자"
+                                          "기업",
+                                          "역사"
                                       ],
-                         "editorialScore":  40,
-                         "topRank":  4
+                         "editorialScore":  38,
+                         "topRank":  0
                      },
                      {
                          "id":  "edaily-5",
@@ -1862,83 +1885,37 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.fnnews.com/news/202612131332151799",
                          "image":  "",
                          "publishedAt":  "2026-12-13 15:06",
-                         "relativeTime":  "3시간 전",
+                         "relativeTime":  "4시간 전",
                          "keywords":  [
                                           "AI",
-                                          "투자",
-                                          "하루"
+                                          "하루",
+                                          "매수세"
                                       ],
                          "editorialScore":  27,
                          "topRank":  0
                      },
                      {
-                         "id":  "fnnews-6",
-                         "sourceId":  "fnnews",
-                         "sourceName":  "파이낸셜뉴스",
-                         "subSource":  "파이낸셜뉴스",
-                         "category":  "economy",
-                         "categoryLabel":  "부동산·민생",
-                         "sourceRank":  6,
-                         "title":  "트럼프, 셧다운 막는 임시예산안 서명",
-                         "summary":  "도널드 트럼프 미국 대통령이 12일(현지시간) 연방정부 셧다운(일시적 업무정지)을 내년 3월 19일까지 막을 수 있는 임시예산안에 서명했다. CNN 등 외신에 따르면 트럼프 대통령은 이날 백악관 밖에서 기자들에게 이 법안에 서명했다고 밝혔다. 셧다운이 초읽기에 들어가자 하원은 지난 9일 법안을 통과시켰고, 상원도 11일 밤 이견 속에서도 결국 법안을 승인했다.",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.fnnews.com/news/202612130655025552",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 07:10",
-                         "relativeTime":  "11시간 전",
-                         "keywords":  [
-                                          "트럼프",
-                                          "셧다운",
-                                          "임시예산안"
-                                      ],
-                         "editorialScore":  29,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "chosun-6",
-                         "sourceId":  "chosun",
-                         "sourceName":  "조선일보",
-                         "subSource":  "조선일보",
-                         "category":  "general",
-                         "categoryLabel":  "스포츠·연예",
-                         "sourceRank":  6,
-                         "title":  "[현장리포트] SK 단독 3위 등극. 고찬유 효과 터졌다! 선두 정관장 제압. 고찬유는 어떻게 SK 공격 시스템을 변화시켰나",
-                         "summary":  "서울 SK가 단독 선두 안양 정관장을 잡아냈다. SK는 13일 잠실학생체육관에서 열린 2026~2027시즌 KCC 프로농구 정규리그 홈 경기에서 자밀 워니(21득점, 15리바운드, 7어시스트), 고찬유(13득점, 6리바운드)의 맹활약으로 정관장을 69대64로 물리쳤다. SK는 10승8패로 3위, 정관장",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.chosun.com/sports/basketball/2026/12/13/MRQWIYJVMEZTOZDFHBTGCNJVMM/",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:53",
-                         "relativeTime":  "14분 전",
-                         "keywords":  [
-                                          "현장리포트",
-                                          "SK",
-                                          "등극"
-                                      ],
-                         "editorialScore":  18,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "mt-6",
+                         "id":  "mt-5",
                          "sourceId":  "mt",
                          "sourceName":  "머니투데이",
                          "subSource":  "머니투데이",
                          "category":  "economy",
-                         "categoryLabel":  "부동산·민생",
-                         "sourceRank":  6,
-                         "title":  "정부 집값 하락 추세라는데… 엇갈리는 서울 주간통계",
-                         "summary":  "서울 아파트값의 하락 신호가 커지는 가운데 대표 주간통계가 2주째 엇갈리고 있다. 한국부동산원은 서울 아파트값이 2주 연속 하락했다고 집계한 반면 KB부동산은 상승세를 이어갔다. 두 기관 모두 강남권과 한강벨트 일부 지역의 가격 하락을 포착했지만 서울 전체 지수는 반대 방향을 가리켰다.",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  5,
+                         "title":  "삼성전자, 국내 AI 팹리스 리벨리온에 3000억 투자 검토",
+                         "summary":  "미국 법인 통해 제3자 배정 유상증자 참여 논의…지분 5~6% 확보 전망 삼성전자가 국내 AI(인공지능) 반도체 설계 기업 리벨리온에 3000억원 규모의 지분 투자를 추진하는 것으로 알려졌다. 파운드리(반도체 위탁생산)와 HBM(고대역폭메모리), 첨단 패키징 등 반도체 제조 분야에서 이어온 양사의 협력 관계가 지분 투자로까지 확대될 것으로 보인다. 13일 업계에 따르면 삼성전자는 미국 법인을 통해 리벨리온의 지분을 확보하는 방안을 추진 중이다.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.mt.co.kr/estate/2026/12/13/2026121310472089926",
+                         "url":  "https://www.mt.co.kr/industry/2026/12/13/2026121316431247652",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 16:53",
-                         "relativeTime":  "1시간 전",
+                         "publishedAt":  "2026-12-13 16:58",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
-                                          "부동산",
-                                          "정부",
-                                          "집값"
+                                          "AI",
+                                          "기업",
+                                          "삼성전자"
                                       ],
-                         "editorialScore":  21,
-                         "topRank":  0
+                         "editorialScore":  40,
+                         "topRank":  7
                      },
                      {
                          "id":  "edaily-6",
@@ -1961,6 +1938,52 @@ window.__DAILY_BRIEF_DATA__ = {
                                           "주요국"
                                       ],
                          "editorialScore":  30,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "fnnews-6",
+                         "sourceId":  "fnnews",
+                         "sourceName":  "파이낸셜뉴스",
+                         "subSource":  "파이낸셜뉴스",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  6,
+                         "title":  "닛케이 10% 하락에 환차손까지… 日주식 매도 한달새 4.5배[\u0027역대급 엔저\u0027 일학개미 눈물]",
+                         "summary":  "엔화 가치가 연일 떨어지는 가운데 일학개미(일본 주식에 투자하는 국내 투자자)의 일본 주식 순매도액이 한 달 새 4.5배로 불어났다. 일본 증시가 조정을 받는 상황에서 엔화 약세까지 겹치면서 주가 하락과 환차손이라는 이중 부담이 투자심리를 위축시킨 것으로 풀이된다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.fnnews.com/news/202612131816332977",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 18:16",
+                         "relativeTime":  "22분 전",
+                         "keywords":  [
+                                          "닛케",
+                                          "하락",
+                                          "환차손"
+                                      ],
+                         "editorialScore":  21,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "mt-6",
+                         "sourceId":  "mt",
+                         "sourceName":  "머니투데이",
+                         "subSource":  "머니투데이",
+                         "category":  "economy",
+                         "categoryLabel":  "부동산·민생",
+                         "sourceRank":  6,
+                         "title":  "정부 집값 하락 추세라는데… 엇갈리는 서울 주간통계",
+                         "summary":  "서울 아파트값의 하락 신호가 커지는 가운데 대표 주간통계가 2주째 엇갈리고 있다. 한국부동산원은 서울 아파트값이 2주 연속 하락했다고 집계한 반면 KB부동산은 상승세를 이어갔다. 두 기관 모두 강남권과 한강벨트 일부 지역의 가격 하락을 포착했지만 서울 전체 지수는 반대 방향을 가리켰다.",
+                         "hasRealDesc":  true,
+                         "url":  "https://www.mt.co.kr/estate/2026/12/13/2026121310472089926",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 16:53",
+                         "relativeTime":  "2시간 전",
+                         "keywords":  [
+                                          "부동산",
+                                          "정부",
+                                          "집값"
+                                      ],
+                         "editorialScore":  25,
                          "topRank":  0
                      },
                      {
@@ -1992,21 +2015,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceName":  "파이낸셜뉴스",
                          "subSource":  "파이낸셜뉴스",
                          "category":  "economy",
-                         "categoryLabel":  "부동산·민생",
+                         "categoryLabel":  "산업·테크",
                          "sourceRank":  7,
-                         "title":  "담당 트레이너가 그만뒀는데 회원이 \u0027위약금 독박\u0027…PT 계약 주의해야 [소비의 정석]",
-                         "summary":  "\"트레이너가 그만둔 건 업체 귀책 아닌가요? 제가 위약금을 물어야 한다니요\" 30대 A씨는 동네 헬스장에서 자신과 잘 맞는 트레이너를 만나 수회째 재등록을 이어오고 있었다. 지난 5월에도 A씨는 해당 트레이너에게 운동을 배우기 위해 개인 강습(PT) 25회와 헬스장 6개월 이용권을 165만원에 결제했다.",
+                         "title":  "빅테크 암호체계 전환 급물살…국내 보안주 거래 몰렸다",
+                         "summary":  "오픈AI와 앤스로픽이 자체 시스템의 암호체계 교체 시기를 내년 상반기로 앞당기면서 국내 증시에서도 보안주에 거래가 몰리고 있다. 13일 파이낸셜뉴스가 신한투자증권이 실적을 제시한 국내 보안 관련주 8종목의 이달 1~11일 시세를 분석한 결과 지니언스의 추정 거래대금이 2조3891억원으로 가장 많았다. 이어 엑스게이트(2조1124억원), 안랩(1조4648억원) 순이었다.",
                          "hasRealDesc":  true,
-                         "url":  "https://www.fnnews.com/news/202612111426561298",
+                         "url":  "https://www.fnnews.com/news/202612131830555442",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 08:00",
-                         "relativeTime":  "10시간 전",
+                         "publishedAt":  "2026-12-13 18:30",
+                         "relativeTime":  "8분 전",
                          "keywords":  [
-                                          "담당",
-                                          "트레이너",
-                                          "회원"
+                                          "AI",
+                                          "빅테크",
+                                          "암호체계"
                                       ],
-                         "editorialScore":  19,
+                         "editorialScore":  23,
                          "topRank":  0
                      },
                      {
@@ -2023,60 +2046,14 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.mt.co.kr/estate/2026/12/13/2026121315581919198",
                          "image":  "",
                          "publishedAt":  "2026-12-13 16:48",
-                         "relativeTime":  "1시간 전",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
                                           "잔금담보",
                                           "규제해선",
                                           "강남"
                                       ],
-                         "editorialScore":  23,
+                         "editorialScore":  19,
                          "topRank":  0
-                     },
-                     {
-                         "id":  "yna-8",
-                         "sourceId":  "yna",
-                         "sourceName":  "연합뉴스",
-                         "subSource":  "연합뉴스",
-                         "category":  "general",
-                         "categoryLabel":  "생활·문화",
-                         "sourceRank":  8,
-                         "title":  "[북한단신] 전국 370여개 농장에 기술학교 시범운영",
-                         "summary":  "▲ 북한 전역에서 시범단위로 선정된 농장 370여곳에 이달 1일부터 기술학교가 개교해 운영에 들어갔다고 노동신...",
-                         "hasRealDesc":  true,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213039600504",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:27",
-                         "relativeTime":  "40분 전",
-                         "keywords":  [
-                                          "북한단신",
-                                          "전국",
-                                          "여개"
-                                      ],
-                         "editorialScore":  10,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "chosun-1",
-                         "sourceId":  "chosun",
-                         "sourceName":  "조선일보",
-                         "subSource":  "조선일보",
-                         "category":  "general",
-                         "categoryLabel":  "사회",
-                         "sourceRank":  1,
-                         "title":  "[문태준의 가슴이 따뜻해지는 詩] [146] 경고문",
-                         "summary":  "[조선일보 브리핑] 조선일보가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
-                         "hasRealDesc":  false,
-                         "url":  "https://www.chosun.com/opinion/specialist_column/2026/11/08/BDTFYHZUMFDWDNS7S53JBMZKHQ/",
-                         "image":  "https://www.chosun.com/resizer/v2/JZ2DPK7OZBANLBLB5SS5OH3S6I.png?auth=9fb621a8d43376974dd4c21736aba72e87fd3876911d9303e1df9f5adebb9cb7\u0026smart=true\u0026width=500\u0026height=500",
-                         "publishedAt":  "2026-11-08 23:38",
-                         "relativeTime":  "11월 8일",
-                         "keywords":  [
-                                          "문태준",
-                                          "가슴",
-                                          "따뜻해지"
-                                      ],
-                         "editorialScore":  29,
-                         "topRank":  6
                      },
                      {
                          "id":  "mk-2",
@@ -2092,12 +2069,35 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://www.mk.co.kr/news/economy/12232992",
                          "image":  "https://pimg.mk.co.kr/news/cms/202612/14/20261214_01110112000007_L00.jpg",
                          "publishedAt":  "2026-12-13 17:12",
-                         "relativeTime":  "55분 전",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
                                           "외국환율고시표"
                                       ],
                          "editorialScore":  30,
-                         "topRank":  5
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "hankyung-1",
+                         "sourceId":  "hankyung",
+                         "sourceName":  "한국경제",
+                         "subSource":  "한국경제",
+                         "category":  "economy",
+                         "categoryLabel":  "글로벌·통상",
+                         "sourceRank":  1,
+                         "title":  "美, 수입 배터리 추가 관세 검토",
+                         "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
+                         "hasRealDesc":  false,
+                         "url":  "https://www.hankyung.com/article/2026121367551",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 17:41",
+                         "relativeTime":  "57분 전",
+                         "keywords":  [
+                                          "수입",
+                                          "배터리",
+                                          "관세"
+                                      ],
+                         "editorialScore":  27,
+                         "topRank":  0
                      },
                      {
                          "id":  "sedaily-1",
@@ -2120,29 +2120,75 @@ window.__DAILY_BRIEF_DATA__ = {
                                           "AIDC"
                                       ],
                          "editorialScore":  36,
-                         "topRank":  7
+                         "topRank":  8
                      },
                      {
-                         "id":  "hankyung-1",
+                         "id":  "hankyung-2",
                          "sourceId":  "hankyung",
                          "sourceName":  "한국경제",
                          "subSource":  "한국경제",
                          "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  1,
-                         "title":  "또 금감원 출신이 회장 맡나...농협금융 \u0027낙하산\u0027 논란",
+                         "categoryLabel":  "산업·테크",
+                         "sourceRank":  2,
+                         "title":  "AI 시대 전력난에…美 신형 \u0027인공태양\u0027 띄운다",
                          "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://www.hankyung.com/article/202612136557i",
+                         "url":  "https://www.hankyung.com/article/2026121367521",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 17:05",
-                         "relativeTime":  "1시간 전",
+                         "publishedAt":  "2026-12-13 17:41",
+                         "relativeTime":  "57분 전",
                          "keywords":  [
-                                          "금감원",
-                                          "출신",
-                                          "회장"
+                                          "AI",
+                                          "시대",
+                                          "전력난"
                                       ],
-                         "editorialScore":  27,
+                         "editorialScore":  34,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "sedaily-2",
+                         "sourceId":  "sedaily",
+                         "sourceName":  "서울경제",
+                         "subSource":  "금융·증시",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  2,
+                         "title":  "뒤바뀐 금리 인상기 매수 공식…30대 버티고 40대 발 뺐다",
+                         "summary":  "[금융·증시 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027뒤바뀐 금리 인상기 매수 공식…30대 버티고 40대 발 뺐다\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
+                         "hasRealDesc":  false,
+                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03Umh3RkNtdEJvdlhIVjV5MXphQjlZNWNDVHVvaXlOYlpOWmxHQ0FKbGhxUVZpV3JfcHc1TFMzbmlxeUhGSzZ6bFlKcVFOYU1JY1HSAVNBVV95cUxNaWd2UVZEeDJRRVk5TGIzUW9DWkNsTzYxZ2pxa1lOQy1KenZ5RnRIdk5wUFhCakMzSlg5OVQ2WEZuTHdiRnBPbllibGZhTjZZbHlTUQ?oc=5",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 17:59",
+                         "relativeTime":  "39분 전",
+                         "keywords":  [
+                                          "뒤바뀐",
+                                          "금리",
+                                          "인상기"
+                                      ],
+                         "editorialScore":  25,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "yna-2",
+                         "sourceId":  "yna",
+                         "sourceName":  "연합뉴스",
+                         "subSource":  "연합뉴스",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  2,
+                         "title":  "[프로농구 부산전적] 한국가스공사 100-79 KCC",
+                         "summary":  "[연합뉴스 브리핑] 연합뉴스가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
+                         "hasRealDesc":  false,
+                         "url":  "https://www.yna.co.kr/view/AKR20261213044400007",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 18:28",
+                         "relativeTime":  "10분 전",
+                         "keywords":  [
+                                          "프로농구",
+                                          "부산전적",
+                                          "한국가스공사"
+                                      ],
+                         "editorialScore":  22,
                          "topRank":  0
                      },
                      {
@@ -2169,95 +2215,71 @@ window.__DAILY_BRIEF_DATA__ = {
                          "topRank":  0
                      },
                      {
-                         "id":  "yna-2",
-                         "sourceId":  "yna",
-                         "sourceName":  "연합뉴스",
-                         "subSource":  "연합뉴스",
-                         "category":  "general",
-                         "categoryLabel":  "스포츠·연예",
-                         "sourceRank":  2,
-                         "title":  "[여자농구 부천전적] 하나은행 83-62 KB",
-                         "summary":  "[연합뉴스 브리핑] 연합뉴스가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
-                         "hasRealDesc":  false,
-                         "url":  "https://www.yna.co.kr/view/AKR20261213043000007",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 17:52",
-                         "relativeTime":  "15분 전",
-                         "keywords":  [
-                                          "여자농구",
-                                          "부천전적",
-                                          "하나은행"
-                                      ],
-                         "editorialScore":  22,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "hankyung-2",
-                         "sourceId":  "hankyung",
-                         "sourceName":  "한국경제",
-                         "subSource":  "한국경제",
-                         "category":  "economy",
-                         "categoryLabel":  "산업·테크",
-                         "sourceRank":  2,
-                         "title":  "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
-                         "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
-                         "hasRealDesc":  false,
-                         "url":  "https://www.hankyung.com/article/202612136620i",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 16:17",
-                         "relativeTime":  "2시간 전",
-                         "keywords":  [
-                                          "AI",
-                                          "전력",
-                                          "수요"
-                                      ],
-                         "editorialScore":  34,
-                         "topRank":  9
-                     },
-                     {
-                         "id":  "sedaily-3",
-                         "sourceId":  "sedaily",
-                         "sourceName":  "서울경제",
-                         "subSource":  "경제·산업",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  3,
-                         "title":  "집값 폭등에… 韓 취득·상속세 비중 OECD 1위",
-                         "summary":  "[경제·산업 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027집값 폭등에… 韓 취득·상속세 비중 OECD 1위\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
-                         "hasRealDesc":  false,
-                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fdE1HdmhPUWtWS2o1WV9paEVrTmIzOVNiNlpha3BPR2ZrSWlJMTEzci1HSDlmdzdwZ0pGcW16cC0wNk1lTG9iNzJwTlJSVG9iclE?oc=5",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 16:17",
-                         "relativeTime":  "2시간 전",
-                         "keywords":  [
-                                          "집값",
-                                          "폭등",
-                                          "취득"
-                                      ],
-                         "editorialScore":  23,
-                         "topRank":  0
-                     },
-                     {
                          "id":  "hankyung-3",
                          "sourceId":  "hankyung",
                          "sourceName":  "한국경제",
                          "subSource":  "한국경제",
                          "category":  "economy",
-                         "categoryLabel":  "금융·증시",
+                         "categoryLabel":  "산업·테크",
                          "sourceRank":  3,
-                         "title":  "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
+                         "title":  "AI 덕에 일감 넘쳐나는데…韓 기업들 \u0027출혈경쟁\u0027 무슨 일?",
                          "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://www.hankyung.com/article/202612136369i",
+                         "url":  "https://www.hankyung.com/article/2026121367241",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 15:38",
-                         "relativeTime":  "2시간 전",
+                         "publishedAt":  "2026-12-13 17:35",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
-                                          "투자",
-                                          "수조원",
-                                          "놓칠"
+                                          "AI",
+                                          "기업",
+                                          "일감"
+                                      ],
+                         "editorialScore":  41,
+                         "topRank":  4
+                     },
+                     {
+                         "id":  "sedaily-3",
+                         "sourceId":  "sedaily",
+                         "sourceName":  "서울경제",
+                         "subSource":  "금융·증시",
+                         "category":  "economy",
+                         "categoryLabel":  "금융·증시",
+                         "sourceRank":  3,
+                         "title":  "“신용점수 100점인 서민도 대출금리 3%”",
+                         "summary":  "[금융·증시 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027“신용점수 100점인 서민도 대출금리 3%”\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
+                         "hasRealDesc":  false,
+                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xa3dQc051Vm4xVnkwal9pVlA2SGF0V3hDYnRPSzRsd1A0dmpDOTlfQ2dDcVY2X0ZDXzg2a0N4UEZLcmtrR1BuY1BZeGQxdWNxTXfSAVNBVV95cUxQMFRWYTRSa2UxbmZkT1VTS01fd1dRT1RGdmJ3T09aczJDYUFnS2pXOXV6SnVwaUhyeFVhWWtjWG1FaFdFUTMyNnFyMFdsZnIyN2VlNA?oc=5",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 17:50",
+                         "relativeTime":  "48분 전",
+                         "keywords":  [
+                                          "신용점수",
+                                          "점인",
+                                          "서민"
                                       ],
                          "editorialScore":  23,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "yna-3",
+                         "sourceId":  "yna",
+                         "sourceName":  "연합뉴스",
+                         "subSource":  "연합뉴스",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  3,
+                         "title":  "[프로배구 중간순위] 13일",
+                         "summary":  "[연합뉴스 브리핑] 연합뉴스가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
+                         "hasRealDesc":  false,
+                         "url":  "https://www.yna.co.kr/view/AKR20261203196259007",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 18:26",
+                         "relativeTime":  "12분 전",
+                         "keywords":  [
+                                          "프로배구",
+                                          "중간순위"
+                                      ],
+                         "editorialScore":  20,
                          "topRank":  0
                      },
                      {
@@ -2300,31 +2322,31 @@ window.__DAILY_BRIEF_DATA__ = {
                          "relativeTime":  "어제",
                          "keywords":  [
                                           "AI",
-                                          "대구가톨릭대",
-                                          "대구경북디자인진흥원"
+                                          "기업",
+                                          "대구가톨릭대"
                                       ],
-                         "editorialScore":  34,
+                         "editorialScore":  43,
                          "topRank":  0
                      },
                      {
                          "id":  "sedaily-4",
                          "sourceId":  "sedaily",
                          "sourceName":  "서울경제",
-                         "subSource":  "산업·테크",
+                         "subSource":  "경제·산업",
                          "category":  "economy",
                          "categoryLabel":  "산업·테크",
                          "sourceRank":  4,
-                         "title":  "[동십자각] AI 시대, 보안도 산업 경쟁력이다",
-                         "summary":  "[산업·테크 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027[동십자각] AI 시대, 보안도 산업 경쟁력이다\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
+                         "title":  "수협銀 기업 무수익여신, 1년새 74% 늘어 2450억",
+                         "summary":  "[경제·산업 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027수협銀 기업 무수익여신, 1년새 74% 늘어 2450억\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wVDFhTHd2YXhXRmdHQXlvNW9YYW9aMG1zdXUyRlJpeVUwcUdycFlxOEZJTDFrWGIzSUxwWXN2SXpLNkJtQnRVaWxRNjBNT1plZWfSAVNBVV95cUxOYkQ3VklRb1VRWjZVOFZWM0pZd2dZNkplR1Z2RkxJdWczRFZHMFo5czF0RVppNVRVNGEtRjBkTzFLUTQ0VHdJVGZRYXo2dnFYRkJ6dw?oc=5",
+                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jeHY1WDUtbEZ0eUpkbW15NkJXUnBETzFRZHVqZ2tSYWg0NHotNEJiaWNCVkRCZXpQMElvMXVhTkd0cjFLdGgtakFNVlh2WkJaMXfSAVNBVV95cUxPUGFTT0t6S1B0MGhFNVVrSnF6bmd0MGR1MTBmdmtUamw5THFyVnhqcl9Db29vc3ZIOHFob1J5VGNPYVByTkN2bU00MXR4UkFOZmN4UQ?oc=5",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 16:12",
-                         "relativeTime":  "2시간 전",
+                         "publishedAt":  "2026-12-13 18:06",
+                         "relativeTime":  "32분 전",
                          "keywords":  [
-                                          "AI",
-                                          "동십자각",
-                                          "시대"
+                                          "기업",
+                                          "수협",
+                                          "무수익여신"
                                       ],
                          "editorialScore":  30,
                          "topRank":  0
@@ -2335,44 +2357,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceName":  "한국경제",
                          "subSource":  "한국경제",
                          "category":  "economy",
-                         "categoryLabel":  "산업·테크",
+                         "categoryLabel":  "금융·증시",
                          "sourceRank":  4,
-                         "title":  "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
+                         "title":  "또 금감원 출신이 회장 맡나…농협금융 \u0027낙하산\u0027 논란",
                          "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://www.hankyung.com/article/202612136507i",
+                         "url":  "https://www.hankyung.com/article/202612136557i",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 15:02",
-                         "relativeTime":  "3시간 전",
+                         "publishedAt":  "2026-12-13 17:05",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
-                                          "열리",
-                                          "LNG",
-                                          "열병합"
+                                          "금감원",
+                                          "출신",
+                                          "회장"
                                       ],
                          "editorialScore":  21,
-                         "topRank":  0
-                     },
-                     {
-                         "id":  "hankyung-5",
-                         "sourceId":  "hankyung",
-                         "sourceName":  "한국경제",
-                         "subSource":  "한국경제",
-                         "category":  "economy",
-                         "categoryLabel":  "금융·증시",
-                         "sourceRank":  5,
-                         "title":  "BNK금융, 증권·자산운용 등 4개 회사 대표 교체..70년대생 CEO 2명",
-                         "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
-                         "hasRealDesc":  false,
-                         "url":  "https://www.hankyung.com/article/202612136511i",
-                         "image":  "",
-                         "publishedAt":  "2026-12-13 14:33",
-                         "relativeTime":  "4시간 전",
-                         "keywords":  [
-                                          "BNK",
-                                          "증권",
-                                          "자산운용"
-                                      ],
-                         "editorialScore":  19,
                          "topRank":  0
                      },
                      {
@@ -2389,36 +2388,36 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyYVVsazQwX2pQZ05Zb3JwUzJ3X2Q0RGYzRHBBVGVvbDB3Wl9XOWdydnVmNHVPQll4d1VLTzZKX2RjY3Fyb2JrY09MSFBGM3FNSkh4c0FB?oc=5",
                          "image":  "",
                          "publishedAt":  "2026-12-13 09:40",
-                         "relativeTime":  "8시간 전",
+                         "relativeTime":  "9시간 전",
                          "keywords":  [
+                                          "기업",
                                           "실내조명",
-                                          "전기",
-                                          "생산"
+                                          "전기"
                                       ],
-                         "editorialScore":  19,
+                         "editorialScore":  28,
                          "topRank":  0
                      },
                      {
-                         "id":  "sedaily-5",
-                         "sourceId":  "sedaily",
-                         "sourceName":  "서울경제",
-                         "subSource":  "부동산·민생",
+                         "id":  "hankyung-5",
+                         "sourceId":  "hankyung",
+                         "sourceName":  "한국경제",
+                         "subSource":  "한국경제",
                          "category":  "economy",
-                         "categoryLabel":  "부동산·민생",
+                         "categoryLabel":  "산업·테크",
                          "sourceRank":  5,
-                         "title":  "경기 가구 순자산 84% 늘 때 대구는 3%…부동산이 자산 격차 갈랐다",
-                         "summary":  "[부동산·민생 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027경기 가구 순자산 84% 늘 때 대구는 3%…부동산이 자산 격차 갈랐다\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
+                         "title":  "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
+                         "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TV2RPZDVoNVN6THRkNVIzZEQtSy1YendJRHJaXy1kb0V1eGJaU0poeUtOeGdDek84UHRka0hQVnl1M3BER0VYQ284T3pfaktFTEHSAVNBVV95cUxQNjhIVUxZYV9vTGI1c1h0S0Jla1VZVzFzZ3VmSjNETWxmcVVOMHc1Vk5YaGxaWHcwS3pJSHZpR1pBc25fb0xCemtiMzVwbGVWQjM0SQ?oc=5",
+                         "url":  "https://www.hankyung.com/article/202612136620i",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 17:08",
-                         "relativeTime":  "59분 전",
+                         "publishedAt":  "2026-12-13 16:17",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
-                                          "부동산",
-                                          "경기",
-                                          "가구"
+                                          "AI",
+                                          "전력",
+                                          "수요"
                                       ],
-                         "editorialScore":  19,
+                         "editorialScore":  28,
                          "topRank":  0
                      },
                      {
@@ -2427,21 +2426,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceName":  "서울경제",
                          "subSource":  "경제·산업",
                          "category":  "economy",
-                         "categoryLabel":  "금융·증시",
+                         "categoryLabel":  "산업·테크",
                          "sourceRank":  6,
-                         "title":  "코인 거래량 다시 반토막...韓 거래소 사면초가",
-                         "summary":  "[경제·산업 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027코인 거래량 다시 반토막...韓 거래소 사면초가\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
+                         "title":  "기업 신규 워크아웃 막힐판…공기업 ‘3% 청년고용’도 일몰 위기",
+                         "summary":  "[경제·산업 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027기업 신규 워크아웃 막힐판…공기업 ‘3% 청년고용’도 일몰 위기\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2S1VYbUsxV3Npd1JDXzREM3VWejBjU2czMkd1NEFvemthQ01XR3pLZU15RUxxNWN2c1ZmenFTNTE2SDRsQlJYYUt3cXBrREh3QkE?oc=5",
+                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HTGhBMTdNOEtDR0Z4RDhBVElHd0dqUzVCcW9xdlczaVFDU2hJM2tpX0lBd3ZYWU5VclBnQVlzckp0MTNPYWlXZUF5SE9EeENwT2fSAVNBVV95cUxQQ0ZKVnFJbVRXakwtYTlGM29qdk01YldmVjlRaTFvUm04MEYtSzY4aXNURHAtampwMFk1U0ZjbFZRZ05CVzRjd0FBSDQ0S1VIbUZFdw?oc=5",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 14:04",
-                         "relativeTime":  "4시간 전",
+                         "publishedAt":  "2026-12-13 18:17",
+                         "relativeTime":  "21분 전",
                          "keywords":  [
-                                          "코인",
-                                          "거래량",
-                                          "반토막"
+                                          "기업",
+                                          "신규",
+                                          "워크아웃"
                                       ],
-                         "editorialScore":  17,
+                         "editorialScore":  26,
                          "topRank":  0
                      },
                      {
@@ -2450,21 +2449,67 @@ window.__DAILY_BRIEF_DATA__ = {
                          "sourceName":  "한국경제",
                          "subSource":  "한국경제",
                          "category":  "economy",
-                         "categoryLabel":  "산업·테크",
+                         "categoryLabel":  "금융·증시",
                          "sourceRank":  6,
-                         "title":  "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 우려",
+                         "title":  "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
                          "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://www.hankyung.com/article/202612136292i",
+                         "url":  "https://www.hankyung.com/article/202612136369i",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 14:06",
-                         "relativeTime":  "4시간 전",
+                         "publishedAt":  "2026-12-13 15:38",
+                         "relativeTime":  "3시간 전",
                          "keywords":  [
-                                          "텔레그램",
-                                          "믿고",
-                                          "방산업체"
+                                          "수조원",
+                                          "투자",
+                                          "놓칠"
                                       ],
                          "editorialScore":  17,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "sedaily-7",
+                         "sourceId":  "sedaily",
+                         "sourceName":  "서울경제",
+                         "subSource":  "부동산·민생",
+                         "category":  "economy",
+                         "categoryLabel":  "부동산·민생",
+                         "sourceRank":  7,
+                         "title":  "[부동산 라운지] “부르기도 외우기도 힘드네”…자꾸 길어지는 단지명",
+                         "summary":  "[부동산·민생 브리핑] 서울경제가 전한 최신 핵심 기사입니다. \u0027[부동산 라운지] “부르기도 외우기도 힘드네”…자꾸 길어지는 단지명\u0027의 상세 배경과 내용을 원문 기사에서 확인해 보세요.",
+                         "hasRealDesc":  false,
+                         "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ra21LaE9Td2dXVVRPb0xZeUxlbzBhVjVzTlcxTGFpeDVEcFpZZ1JFV2VYUV9tdGZhZ3BocUxtMWdVbFJmZHNoM09fZmhRMVdDckHSAVNBVV95cUxOakY4Y21EQ0FPckIzTHhqUHBxcXNLREZtbFpYdldnSTIyaldFUjdVUk5qVEE3eW04UG1GdnlpQ0t2ZEo0Q1hpMkk1T0Z1VjB4akdZbw?oc=5",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 17:51",
+                         "relativeTime":  "47분 전",
+                         "keywords":  [
+                                          "부동산",
+                                          "라운지",
+                                          "부르기"
+                                      ],
+                         "editorialScore":  24,
+                         "topRank":  0
+                     },
+                     {
+                         "id":  "hankyung-7",
+                         "sourceId":  "hankyung",
+                         "sourceName":  "한국경제",
+                         "subSource":  "한국경제",
+                         "category":  "economy",
+                         "categoryLabel":  "산업·테크",
+                         "sourceRank":  7,
+                         "title":  "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
+                         "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
+                         "hasRealDesc":  false,
+                         "url":  "https://www.hankyung.com/article/202612136507i",
+                         "image":  "",
+                         "publishedAt":  "2026-12-13 15:02",
+                         "relativeTime":  "4시간 전",
+                         "keywords":  [
+                                          "열리",
+                                          "LNG",
+                                          "열병합"
+                                      ],
+                         "editorialScore":  15,
                          "topRank":  0
                      },
                      {
@@ -2487,30 +2532,29 @@ window.__DAILY_BRIEF_DATA__ = {
                                           "여의",
                                           "삼부아파트"
                                       ],
-                         "editorialScore":  19,
+                         "editorialScore":  28,
                          "topRank":  0
                      },
                      {
-                         "id":  "hankyung-7",
-                         "sourceId":  "hankyung",
-                         "sourceName":  "한국경제",
-                         "subSource":  "한국경제",
-                         "category":  "economy",
-                         "categoryLabel":  "산업·테크",
-                         "sourceRank":  7,
-                         "title":  "\"오피스텔 비상\"…카리프트 지하 전기차 충전 막는다",
-                         "summary":  "[한국경제 브리핑] 한국경제가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
+                         "id":  "yna-8",
+                         "sourceId":  "yna",
+                         "sourceName":  "연합뉴스",
+                         "subSource":  "연합뉴스",
+                         "category":  "general",
+                         "categoryLabel":  "스포츠·연예",
+                         "sourceRank":  8,
+                         "title":  "[프로배구 전적] 13일",
+                         "summary":  "[연합뉴스 브리핑] 연합뉴스가 전한 최신 주요 기사입니다. 원문 기사에서 상세 배경과 분석을 확인해 보세요.",
                          "hasRealDesc":  false,
-                         "url":  "https://www.hankyung.com/article/202612136344i",
+                         "url":  "https://www.yna.co.kr/view/AKR20261211087652007",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 12:00",
-                         "relativeTime":  "6시간 전",
+                         "publishedAt":  "2026-12-13 18:15",
+                         "relativeTime":  "23분 전",
                          "keywords":  [
-                                          "오피스텔",
-                                          "비상",
-                                          "카리프트"
+                                          "프로배구",
+                                          "전적"
                                       ],
-                         "editorialScore":  15,
+                         "editorialScore":  10,
                          "topRank":  0
                      },
                      {
@@ -2522,12 +2566,12 @@ window.__DAILY_BRIEF_DATA__ = {
                          "categoryLabel":  "정치·정책",
                          "sourceRank":  1,
                          "title":  "‘조희대 탄핵’ 공 넘겨받은 헌재…신속심리·완전체 재판 가능할까",
-                         "summary":  "주요 보도 흐름: \u0027\"우리가 안 올렸다\"면서 삭제는 안해… 대구과학고 총학 시국선언 시끌\u0027(조선일보) · \u0027경기지역 중·고생 명의 \u0027대법원장 탄핵 비판\u0027 시국선언 잇따라\u0027(연합뉴스) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "summary":  "주요 보도 흐름: \u0027오세훈, 대법원장 탄핵 반대 1인 시위‥\"대통령 한 사람 위한 나라 아니다\"\u0027(MBC 뉴스) · \u0027\"삼권분립·사법부 독립 지켜야\"…영남대 총학생회 가두집회 예고\u0027(연합뉴스TV) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
                          "url":  "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZWmR1UkVfbDZ3WW4tUzI5ekZsZFBOR3FvRzNDSVlNUFAybE5hZ2FQcE1TRFJGR0lfclE4V1hKVkRTa0NpUXZDaVNiTWlSVFJQM0k3X3l4bDFnQkxFdGtDbF9ZS1N0SVhjajVRN1ljNzhTUQ?oc=5",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 17:42",
-                         "relativeTime":  "25분 전",
+                         "publishedAt":  "2026-12-13 17:58",
+                         "relativeTime":  "40분 전",
                          "keywords":  [
                                           "조희대",
                                           "탄핵",
@@ -2540,21 +2584,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "id":  "google-2",
                          "sourceId":  "google",
                          "sourceName":  "Google 뉴스",
-                         "subSource":  "MBC 뉴스",
+                         "subSource":  "한겨레",
                          "category":  "general",
                          "categoryLabel":  "정치·정책",
                          "sourceRank":  2,
-                         "title":  "국힘 \"한준호 청문보고서 협조 안 해‥국민과 싸우겠다는 것\"",
-                         "summary":  "주요 보도 흐름: \u0027“여론 최악” 지지율 20% 찍을까…청문회 후 더 나빠진 한준호 여론에 여당 내에서도 비토론\u0027(경향신문) · \u0027[속보] 청와대 \"한준호, 청와대 관계자와 문자 주고받은 적 없어\"\u0027(YTN) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "title":  "한준호 “피부과·스폰서·유흥업소 영상 의혹 사실무근…책임 묻겠다”",
+                         "summary":  "주요 보도 흐름: \u0027[단독] 민주당 초선 일부, ‘한준호 임명 연명’ 초안 올렸다가 반대 의견에 삭제\u0027(경향신문) · \u0027청와대 \"한준호, 청문회 때 청와대 대변인실과 문자 교환 없어\"\u0027(YTN) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
-                         "url":  "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yRDhDN3U1RkdfbEtnUHpGbVoyZXRmWG9mZWJ6WkJ0TTRCdkprckJscDg2a3JEcWtzYWV2U3dKWDloQXJiclZCc3FOT2tmSnVoV3FGZWQ1WEVYck1QcWxhU292cEd5dFpGdVBuY3ZIRzRJNndKTWJTdFZB0gF6QVVfeXFMTThzTVJsWVh0SkxUTTRndDFKTFBTR1BfSFV3R1BuOW9QYjJjeTN2ZXNRZnpXbFU4NDJ1aHl4VmpkOGRSaFBMSUh0bzJYd09ORXlRcURlbWNYMEMwZFNkbFQ2SkZRQVhTa3pNUjRLa2FYQzFJbGVkcUU4YXc?oc=5",
+                         "url":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMncydGFlcXM4cEZJbnRYYmxiV21GX3QzazFNX0lUSGNpYnVoRmJyN044MW0wQWc3cEVYR2dzYTFFVjBWMWJ6WnR5ZnNYclBxOW9BMUtRMFUtVVlISEJnb0dIcnRMTnhOWFE?oc=5",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 16:48",
-                         "relativeTime":  "1시간 전",
+                         "publishedAt":  "2026-12-13 15:26",
+                         "relativeTime":  "3시간 전",
                          "keywords":  [
-                                          "국힘",
                                           "한준호",
-                                          "청문보고"
+                                          "피부",
+                                          "스폰"
                                       ],
                          "editorialScore":  22,
                          "topRank":  0
@@ -2568,18 +2612,18 @@ window.__DAILY_BRIEF_DATA__ = {
                          "categoryLabel":  "국제",
                          "sourceRank":  3,
                          "title":  "李, G20 순방 출국… 트럼프와 회담 성사 주목",
-                         "summary":  "주요 보도 흐름: \u0027이 대통령, G20 참석차 미국 출국‥한미정상회담 성사 주목\u0027(MBC 뉴스) · \u0027이재명 대통령, 미국-페루 순방…인천 바이오·경기 반도체도 기회 모색\u0027(인천일보) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "summary":  "주요 보도 흐름: \u0027李대통령, G20 참석차 미국으로 출국…한미정상회담 성사 주목\u0027(연합뉴스) · \u0027이재명 대통령, 미국-페루 순방…인천 바이오·경기 반도체도 기회 모색\u0027(인천일보) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
                          "url":  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1lTDdZbHdDdWpGMmhBZlNzbnlJUk9vR0lBbXljZmg4MXhNek9OQlVVcHJXWlFOaTlRajNuYXRpNDN2enV3RzVTU1NvS3pwMTJiVHppOEFhdkxxSEtUZDBWTXVCYXJCM0xaYXFhdTFkVmR1U2w3WnZCQVdhWE9XSkI1SXNpMmtWTFRuNVBUUTc?oc=5",
                          "image":  "",
                          "publishedAt":  "2026-12-13 16:44",
-                         "relativeTime":  "1시간 전",
+                         "relativeTime":  "2시간 전",
                          "keywords":  [
-                                          "미국",
-                                          "대통령",
-                                          "순방"
+                                          "순방",
+                                          "출국",
+                                          "트럼프"
                                       ],
-                         "editorialScore":  28,
+                         "editorialScore":  20,
                          "topRank":  0
                      },
                      {
@@ -2591,18 +2635,18 @@ window.__DAILY_BRIEF_DATA__ = {
                          "categoryLabel":  "정치·정책",
                          "sourceRank":  4,
                          "title":  "이재명 대통령 \"성남집 근저당 비판, 명예훼손\"",
-                         "summary":  "주요 보도 흐름: \u0027[속보]李 “불법 부동산 투기, 전담 기구 설치…예외없는 형사처벌”\u0027(문화일보) · \u0027李 \"서울 지역 내년 종부세 줄어들 것... 내후년은 훨씬 더 줄어\"\u0027(조선일보) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "summary":  "주요 보도 흐름: \u0027[속보]李 “불법 부동산 투기, 전담 기구 설치…예외없는 형사처벌”\u0027(문화일보) · \u0027李 “불법 투기 이익 이상 환수”… 부동산감독원 지연에 ‘전담팀’ 먼저 가동\u0027(서울신문) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
                          "url":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdG9TdWdoZDBDVDZmUWlMUlBDcndid0NmOGtIajBCdE1sX1lpLWhMaHJDWDhTaV9DWmNya0VId0FBSFNwZFhWQnVDTnRtVlVRN05ZZjZ0bXA3UQ?oc=5",
                          "image":  "",
                          "publishedAt":  "2026-12-13 17:31",
-                         "relativeTime":  "36분 전",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
-                                          "대통령",
+                                          "부동산",
                                           "이재명",
-                                          "성남집"
+                                          "대통령"
                                       ],
-                         "editorialScore":  27,
+                         "editorialScore":  22,
                          "topRank":  0
                      },
                      {
@@ -2619,13 +2663,13 @@ window.__DAILY_BRIEF_DATA__ = {
                          "url":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lYllhWUFicW9KSk8xUXgyYVpNNjQ3UjhIRkRNbUxSTGdUS1F6YjdyaXRQOGFicC1SN2ZXS1FxeHRDWDZMSUhVWnJiVnF6VWNzbnlzaXA2cUgtVWF3SkHSAWNBVV95cUxQYmJ0N2cxQldPaXROWmJTUlBDQXo3RVl5RVRnS29DbDMzdW5GR2NOYVdyanQyMWV1UnN4NmxsQ21ldkY0T2o1Y1F5Zi15LS1YSjF4UWFZVVRtRUlRLUNKajJKMjQ?oc=5",
                          "image":  "",
                          "publishedAt":  "2026-12-13 14:03",
-                         "relativeTime":  "4시간 전",
+                         "relativeTime":  "5시간 전",
                          "keywords":  [
-                                          "미국",
                                           "피살된",
-                                          "요리사"
+                                          "요리사",
+                                          "량제차"
                                       ],
-                         "editorialScore":  25,
+                         "editorialScore":  16,
                          "topRank":  0
                      },
                      {
@@ -2637,12 +2681,12 @@ window.__DAILY_BRIEF_DATA__ = {
                          "categoryLabel":  "사회",
                          "sourceRank":  6,
                          "title":  "밤사이 전국 대부분 비…강원 산지 최대 40cm 대설",
-                         "summary":  "주요 보도 흐름: \u0027다음 주 날씨, 17일 전국 비·중부 눈 가능성…전남광주·경남 강수 20일로\u0027(제민일보) · \u0027오늘 밤부터 강원산지에 또 폭설…최대 40㎝ 더 쌓인다\u0027(연합뉴스) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "summary":  "주요 보도 흐름: \u0027내일도 남부·동해안에 비·눈…강원 산지 모레까지 40cm 눈 [5시 날씨]\u0027(KBS 뉴스) · \u0027다음 주 날씨, 17일 전국 비·중부 눈 가능성…전남광주·경남 강수 20일로\u0027(제민일보) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
                          "url":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcnZqaE5QdW82VHZ0UFoyNVdFNmszdWdac3pJeDBNY0dDcGZiVmYya1JnMThQYXA0MkdZNWNDLXZOdGlNeE1oN1FCenRXOV9GSU5xMFdOV0twWHc?oc=5",
                          "image":  "",
                          "publishedAt":  "2026-12-13 17:23",
-                         "relativeTime":  "44분 전",
+                         "relativeTime":  "1시간 전",
                          "keywords":  [
                                           "밤사",
                                           "전국",
@@ -2660,12 +2704,12 @@ window.__DAILY_BRIEF_DATA__ = {
                          "categoryLabel":  "사회",
                          "sourceRank":  7,
                          "title":  "\u0027약수역 돌진 사고\u0027 피의자 60대 남성 구속심사 \"죄송하다\"",
-                         "summary":  "주요 보도 흐름: \u0027\u00273명 사상\u0027 약수역 돌진 사고 60대 구속…법원 \"도망 염려 있어\"\u0027(경기일보) · \u0027[속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···“도주 우려”\u0027(경향신문) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "summary":  "주요 보도 흐름: \u0027[속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···“도주 우려”\u0027(경향신문) · \u0027\u00273명 사상\u0027 약수역 운전자 영장실질심사 출석\u0027(뉴시스) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
                          "url":  "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5NGxGdjh6U2dPbEhhNnVrRW1vTTl3cm1DSjRjRDBtQnBEcjdsRE43cnBmTkpVNkRGNzRXMzdDdjdJeF9pcHlXdWxXTk1VN1JTd093ek93NmJObFZ4SGN4c2txWTVIOVo4YW8xXzlrSEljZlNwUTVid9IBeEFVX3lxTE5EY0hOaXdZb3k3S18zdU5BcU1VVm5zNC13dGc1aGIxeHo5S0UzRGxsSXRUTGsteEV3bHgtbHpqVS10Um9JLUFELTlUWG5sdmtjSFlpcWNLV0pnNDBJZ040cWxXM0ZRRGx1WWt5ZjVWQnI1SS1pMkNBVg?oc=5",
                          "image":  "",
                          "publishedAt":  "2026-12-13 15:01",
-                         "relativeTime":  "3시간 전",
+                         "relativeTime":  "4시간 전",
                          "keywords":  [
                                           "약수역",
                                           "돌진",
@@ -2678,21 +2722,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "id":  "google-8",
                          "sourceId":  "google",
                          "sourceName":  "Google 뉴스",
-                         "subSource":  "MBC 뉴스",
+                         "subSource":  "뉴스1",
                          "category":  "general",
                          "categoryLabel":  "정치·정책",
                          "sourceRank":  8,
-                         "title":  "연인 위협해 추락사 이르게 한 30대 징역 7년 선고",
-                         "summary":  "주요 보도 흐름: \u0027평택서 폭행·협박해 동거 연인 추락·사망 야기한 30대...1심서 징역 7년\u0027(경기일보) · \u0027남친 폭행 피하려다 추락사…가해 30대男에 징역 7년\u0027(동아일보) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "title":  "남친 폭행 피해 3층서 뛰어내린 30대 여성 숨져…남친 징역 7년",
+                         "summary":  "주요 보도 흐름: \u0027연인 위협해 추락사 이르게 한 30대 징역 7년 선고\u0027(MBC 뉴스) · \u0027평택서 폭행·협박해 동거 연인 추락·사망 야기한 30대...1심서 징역 7년\u0027(경기일보) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
-                         "url":  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fNlVkX2F6WVo0UmtkZ1J1cEVLSnYyMWxhMUNNanEtbmdweUFWRHBrQXh6UzR1V2NlcWJtdlAyQUJTQ08wS1BOTlczVS1jWEc3R1NpTkZkMTh4M05FVEJMVGVDYlJuT1YwcE1BcjBDRzlYWFh0cE1OWdIBeEFVX3lxTFB0d25NNlktdlBoZDJZN2t3aFBOUzI3R1NWdjRWLUdYamNnN0JlcG5IUTl4eER3UGhnMFFSYURhT1Z6OUxpeEZUUzhJVFRwektwWFRMbXBFR3BrUXFIMU1rM2lKbmlaRWtnc3BBOUN4bFlpZmFIWEp5Sw?oc=5",
+                         "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yaHVQdEdxSVk0QzRLM0ktRjRnVmN4SzFUQkQ0Z3FBV3Zaai1iREF0S2Y3b0t4bkxuNS12cUVUUkwtLTg4RkxmWDZoOUdQbUZhUU1GR01R?oc=5",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 13:41",
-                         "relativeTime":  "4시간 전",
+                         "publishedAt":  "2026-12-13 10:00",
+                         "relativeTime":  "9시간 전",
                          "keywords":  [
-                                          "연인",
-                                          "위협해",
-                                          "추락사"
+                                          "남친",
+                                          "폭행",
+                                          "피해"
                                       ],
                          "editorialScore":  10,
                          "topRank":  0
@@ -2701,21 +2745,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "id":  "google-9",
                          "sourceId":  "google",
                          "sourceName":  "Google 뉴스",
-                         "subSource":  "연합뉴스TV",
+                         "subSource":  "연합뉴스",
                          "category":  "general",
                          "categoryLabel":  "사회",
                          "sourceRank":  9,
-                         "title":  "불교 신자 10년 새 32% 급감…고령화도 뚜렷",
-                         "summary":  "주요 보도 흐름: \u0027국민 3명 중 2명 “종교 없어”…10년 새 9.1%p 뚝\u0027(KBS 뉴스) · \u0027‘힙불교’ 열풍도 도로아미타불···불교 신자 20년 만에 반토막, 10명 중 7명 50세 이상\u0027(경향신문) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "title":  "\"왜 반말해\" 술자리서 흉기 휘둘러…2명 사망·1명 중상(종합)",
+                         "summary":  "주요 보도 흐름: \u0027함께 술 마시다가 흉기 휘둘러 여성 2명 살해…50대 남성 붙잡혀\u0027(KBS 뉴스) · \u0027‘교제폭력’ 경찰 보호조치 끝나자 다시 만난 두 남녀···지인들만 숨졌다\u0027(경향신문) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
-                         "url":  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TUXFsSVZzVEdHYTE0QzdabXQtNWwzbmcyZ1FrSkI1aFg3Y2JYT1RHejY5c0VOQnpuUXYyYml5MUVVbVR5WG5fcmNxZG5vNUtUY1BuSDRESER4eHZ0ZGsyMi1aZTdLSWM?oc=5",
+                         "url":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85OEFlV0g5SnZyNlgzUjN1amVZcG8xbVB0TDN4MU04eHl4Y1FhVHVNQjNoZGd2T1pya0o3NGFKRTR4WjQ5UTZoVHZmRWV2YV90RVk1bkhMalVqOFXSAWBBVV95cUxNaFJhZjM0WmZBQ1hEdWpaUnEyUUFFN2pCZndBc0FEenA0TUpxX0s4MW5VSUpyUER0bmRUUmtEX0pEMVN3Y0VxcHJ4cktpbzhqczRfdl9yTWlISU1seVIwcHA?oc=5",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 10:43",
-                         "relativeTime":  "7시간 전",
+                         "publishedAt":  "2026-12-13 15:02",
+                         "relativeTime":  "4시간 전",
                          "keywords":  [
-                                          "불교",
-                                          "신자",
-                                          "급감"
+                                          "반말해",
+                                          "술자리",
+                                          "흉기"
                                       ],
                          "editorialScore":  8,
                          "topRank":  0
@@ -2724,21 +2768,21 @@ window.__DAILY_BRIEF_DATA__ = {
                          "id":  "google-10",
                          "sourceId":  "google",
                          "sourceName":  "Google 뉴스",
-                         "subSource":  "연합뉴스",
+                         "subSource":  "경향신문",
                          "category":  "general",
                          "categoryLabel":  "사회",
                          "sourceRank":  10,
-                         "title":  "\"왜 반말해\" 술자리서 흉기 휘둘러…2명 사망·1명 중상(종합)",
-                         "summary":  "주요 보도 흐름: \u0027아파트 술자리서 여성 3명에게 흉기 휘둘러 2명 살해···경찰 50대 남성 검거\u0027(경향신문) · \u0027\"무서워 문도 못 열어\"…한밤중 살인 사건에 공포에 떤 주민들\u0027(연합뉴스) 등 관련 후속 보도가 이어지고 있습니다.",
+                         "title":  "‘힙불교’ 열풍도 도로아미타불···불교 신자 20년 만에 반토막, 10명 중 7명 50세 이상",
+                         "summary":  "주요 보도 흐름: \u0027국민 3명 중 2명 “종교 없어”…10년 새 9.1%p 뚝\u0027(KBS 뉴스) · \u002710년새 개신교 123만명-천주교 58만명 줄어\u0027(동아일보) 등 관련 후속 보도가 이어지고 있습니다.",
                          "hasRealDesc":  true,
-                         "url":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85OEFlV0g5SnZyNlgzUjN1amVZcG8xbVB0TDN4MU04eHl4Y1FhVHVNQjNoZGd2T1pya0o3NGFKRTR4WjQ5UTZoVHZmRWV2YV90RVk1bkhMalVqOFXSAWBBVV95cUxNaFJhZjM0WmZBQ1hEdWpaUnEyUUFFN2pCZndBc0FEenA0TUpxX0s4MW5VSUpyUER0bmRUUmtEX0pEMVN3Y0VxcHJ4cktpbzhqczRfdl9yTWlISU1seVIwcHA?oc=5",
+                         "url":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RGJSd2lER05JcksxTWdhc05yT0hGZ3hZaTVKVURtX29RVUhkeUtoS21DRmdfMkNMdlhvcDY0ZC03YUJ2bk5YeFdoV2F6aEx0MEhRY0VtdVRZQQ?oc=5",
                          "image":  "",
-                         "publishedAt":  "2026-12-13 15:02",
-                         "relativeTime":  "3시간 전",
+                         "publishedAt":  "2026-12-13 14:53",
+                         "relativeTime":  "4시간 전",
                          "keywords":  [
-                                          "반말해",
-                                          "술자리",
-                                          "흉기"
+                                          "힙불교",
+                                          "열풍",
+                                          "도로아미타불"
                                       ],
                          "editorialScore":  6,
                          "topRank":  0
