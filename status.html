@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>업데이트 현황 시트 — THE DAILY TEN NEWS by Yujin</title>
+  <meta name="description" content="매일 06시~22시 1시간 간격 자동 뉴스 업데이트 성공·누락 시간 체크 시트" />
+  <meta name="theme-color" content="#F6F3EC" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .status-page {
+      padding: 28px 0 64px;
+    }
+
+    .status-hero {
+      border-bottom: 2px solid var(--rule-strong);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .status-hero__kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .status-hero__title {
+      margin: 0;
+      font-family: var(--font-serif-kr);
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .status-hero__sub {
+      margin: 8px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .status-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .sheet-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .sheet-btn:hover {
+      border-color: var(--ink);
+      background: var(--surface-alt);
+    }
+
+    .sheet-btn--primary {
+      background: var(--ink);
+      color: var(--surface);
+      border-color: var(--ink);
+    }
+
+    .sheet-btn--primary:hover {
+      opacity: 0.9;
+      background: var(--ink);
+      color: var(--surface);
+    }
+
+    /* KPI Summary Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    @media (max-width: 900px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kpi-card__label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kpi-card__value {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .kpi-card__sub {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .missed-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 8px;
+    }
+
+    .missed-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .ok-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--cat-economy-soft);
+      color: var(--cat-economy);
+    }
+
+    /* Section Header */
+    .sheet-section {
+      margin-bottom: 30px;
+    }
+
+    .sheet-section__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .sheet-section__title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .sheet-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .legend-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    .legend-dot--ok { background: var(--cat-economy); }
+    .legend-dot--missed { background: var(--accent); }
+    .legend-dot--pending { background: var(--rule); }
+
+    .filter-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Matrix Table */
+    .sheet-wrap {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      min-width: 1080px;
+    }
+
+    .matrix-table th,
+    .matrix-table td {
+      border-bottom: 1px solid var(--rule);
+      border-right: 1px solid var(--rule);
+      padding: 8px 6px;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .matrix-table th:last-child,
+    .matrix-table td:last-child {
+      border-right: none;
+    }
+
+    .matrix-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .matrix-table thead th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--ink-secondary);
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    .matrix-table .col-date {
+      position: sticky;
+      left: 0;
+      z-index: 3;
+      background: var(--surface);
+      font-weight: 700;
+      text-align: left;
+      padding: 8px 12px;
+      border-right: 2px solid var(--rule);
+      min-width: 112px;
+    }
+
+    .matrix-table thead .col-date {
+      background: var(--surface-alt);
+      z-index: 4;
+    }
+
+    .matrix-table tr.is-today .col-date {
+      color: var(--accent);
+    }
+
+    .cell-ok {
+      background: var(--cat-economy-soft);
+      color: var(--cat-economy);
+      font-weight: 700;
+    }
+
+    .cell-missed {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .cell-fail {
+      background: rgba(194, 59, 34, 0.22);
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .cell-pending {
+      color: var(--ink-muted);
+      opacity: 0.55;
+    }
+
+    .cell-time {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
+    .col-missed-list {
+      text-align: left !important;
+      padding-left: 10px !important;
+      padding-right: 10px !important;
+      max-width: 240px;
+      white-space: normal !important;
+      line-height: 1.4;
+    }
+
+    .col-off {
+      color: var(--ink-muted);
+      font-size: 11px;
+    }
+
+    /* Recent Log Table */
+    .log-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      min-width: 760px;
+    }
+
+    .log-table th,
+    .log-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--rule);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .log-table thead th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--ink-secondary);
+      font-size: 12px;
+    }
+
+    .log-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge-status {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .badge-status--ok {
+      background: var(--cat-economy-soft);
+      color: var(--cat-economy);
+    }
+
+    .badge-status--fail {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .badge-trig {
+      display: inline-flex;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--surface-alt);
+      color: var(--ink-secondary);
+    }
+
+    .gsheet-box {
+      margin-top: 14px;
+      background: var(--surface-alt);
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .gsheet-box code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 11.5px;
+      background: var(--surface);
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--rule);
+      word-break: break-all;
+    }
+
+    .empty-msg {
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="edition-strip">
+    <div class="container edition-strip__inner">
+      <div class="edition-strip__left">
+        <a href="index.html" class="sheet-btn" style="padding:4px 10px; font-size:12px;">
+          <svg class="svg-icon svg-icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+          매거진으로
+        </a>
+        <span class="sep hide-sm">·</span>
+        <span class="hide-sm" id="kstClock">한국 시각 계산 중...</span>
+      </div>
+      <div class="edition-strip__right">
+        <button id="reloadStatusBtn" class="icon-pill" type="button" title="시트 최신화">
+          <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
+          <span class="hide-xs">새로고침</span>
+        </button>
+        <button id="themeToggle" class="icon-pill icon-pill--square" type="button" aria-label="다크모드 전환" title="야간/주간 모드">
+          <span id="themeIcon" class="theme-icon-slot" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container status-page">
+    <header class="status-hero">
+      <div>
+        <div class="status-hero__kicker">AUTO-UPDATE MONITORING SHEET</div>
+        <h1 class="status-hero__title">자동 업데이트 현황 &amp; 누락 시간 체크 시트</h1>
+        <p class="status-hero__sub" id="scheduleSubtitle">
+          목표 스케줄: 매일 06:05 ~ 22:05 KST (1시간 간격 · 하루 17회) · 현재 시각 기준 누락 시간 자동 판정
+        </p>
+      </div>
+      <div class="status-actions">
+        <a class="sheet-btn sheet-btn--primary" href="data/update_matrix.csv" download="daily_ten_update_matrix.csv">
+          <svg class="svg-icon svg-icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          체크 시트 CSV
+        </a>
+        <a class="sheet-btn" href="data/update_log.csv" download="daily_ten_update_log.csv">
+          <svg class="svg-icon svg-icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+          </svg>
+          상세 로그 CSV
+        </a>
+        <button id="copyGsheetBtn" class="sheet-btn" type="button">
+          <svg class="svg-icon svg-icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          구글 시트 연동 수식 복사
+        </button>
+      </div>
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid" aria-label="업데이트 요약 지표">
+      <div class="kpi-card">
+        <div class="kpi-card__label">오늘 완료율 (06~22시 경과 기준)</div>
+        <div class="kpi-card__value" id="kpiTodayRate">-</div>
+        <div class="kpi-card__sub" id="kpiTodayDetail">불러오는 중...</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__label">오늘 누락된 시간대</div>
+        <div class="kpi-card__value" id="kpiMissedCount">-</div>
+        <div class="missed-pills" id="kpiMissedList"></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__label">마지막 정상 업데이트</div>
+        <div class="kpi-card__value" id="kpiLastTime" style="font-size:20px;">-</div>
+        <div class="kpi-card__sub" id="kpiLastAgo">불러오는 중...</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__label">최근 7일 평균 완료율</div>
+        <div class="kpi-card__value" id="kpiWeekRate">-</div>
+        <div class="kpi-card__sub" id="kpiWeekDetail">06~22시 슬롯 기준</div>
+      </div>
+    </section>
+
+    <!-- Matrix Section -->
+    <section class="sheet-section">
+      <div class="sheet-section__head">
+        <h2 class="sheet-section__title">날짜별 시간대 체크 시트 (06시 ~ 22시 KST)</h2>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px;">
+          <label class="filter-toggle">
+            <input type="checkbox" id="onlyMissedToggle" />
+            <span>누락 있는 날만 보기</span>
+          </label>
+          <div class="sheet-legend">
+            <span class="legend-item"><span class="legend-dot legend-dot--ok"></span>완료(시각)</span>
+            <span class="legend-item"><span class="legend-dot legend-dot--missed"></span>누락(✕)</span>
+            <span class="legend-item"><span class="legend-dot legend-dot--pending"></span>예정(·)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sheet-wrap">
+        <table class="matrix-table" id="matrixTable">
+          <thead>
+            <tr id="matrixHeadRow"></tr>
+          </thead>
+          <tbody id="matrixBody">
+            <tr><td colspan="22" class="empty-msg">업데이트 현황 데이터를 불러오고 있습니다...</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="gsheet-box">
+        <div>
+          <strong>Google Sheets 실시간 자동 연동:</strong> 새 구글 스프레드시트 <code>A1</code> 셀에 아래 수식을 붙여넣으면 별도 로그인·API 키 없이 자동 동기화됩니다.
+        </div>
+        <code id="gsheetFormula">=IMPORTDATA("https://ychae22.github.io/THE_DAILY_TEN_NEWS_by_Yujin/data/update_matrix.csv")</code>
+      </div>
+    </section>
+
+    <!-- Recent Execution Logs -->
+    <section class="sheet-section">
+      <div class="sheet-section__head">
+        <h2 class="sheet-section__title">최근 실행 상세 로그 (최신 60건)</h2>
+        <span style="font-size:12px; color:var(--ink-muted);" id="logCountMeta"></span>
+      </div>
+      <div class="sheet-wrap">
+        <table class="log-table">
+          <thead>
+            <tr>
+              <th>완료 시각 (KST)</th>
+              <th>시간대</th>
+              <th>상태</th>
+              <th>실행 방식</th>
+              <th>수집 기사</th>
+              <th>소요</th>
+              <th>예정 크론 / 비고</th>
+            </tr>
+          </thead>
+          <tbody id="logBody">
+            <tr><td colspan="7" class="empty-msg">실행 로그를 불러오고 있습니다...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_THEME = 'daily_ten_theme_v1';
+      const START_HOUR = 6;
+      const END_HOUR = 22;
+      const HOURS = [];
+      for (let h = START_HOUR; h <= END_HOUR; h++) HOURS.push(h);
+
+      const ICONS = {
+        moon: `<svg class="svg-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`,
+        sun: `<svg class="svg-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>`
+      };
+
+      let cachedData = null;
+      let toastTimer = null;
+
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { el.hidden = true; }, 2600);
+      }
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        document.getElementById('themeIcon').innerHTML = theme === 'dark' ? ICONS.sun : ICONS.moon;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#121210' : '#F6F3EC');
+      }
+
+      function initTheme() {
+        applyTheme(localStorage.getItem(STORAGE_THEME) || 'light');
+        document.getElementById('themeToggle').addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-theme') || 'light';
+          const next = cur === 'dark' ? 'light' : 'dark';
+          localStorage.setItem(STORAGE_THEME, next);
+          applyTheme(next);
+        });
+      }
+
+      function getNowKstParts() {
+        const fmt = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Seoul',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit',
+          hourCycle: 'h23'
+        });
+        const parts = {};
+        fmt.formatToParts(new Date()).forEach((p) => { parts[p.type] = p.value; });
+        const dateStr = `${parts.year}-${parts.month}-${parts.day}`;
+        const hour = parseInt(parts.hour, 10);
+        const minute = parseInt(parts.minute, 10);
+        return { dateStr, hour, minute, display: `${dateStr} ${parts.hour}:${parts.minute} KST` };
+      }
+
+      function pad2(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function esc(s) {
+        return String(s || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function triggerLabel(t) {
+        switch (t) {
+          case 'schedule': return '자동 스케줄';
+          case 'manual': return '수동 실행';
+          case 'local': return '로컬 PC';
+          case 'legacy_schedule': return '기존(구 4회)';
+          default: return t || '-';
+        }
+      }
+
+      function getDayOfWeekKor(dateStr) {
+        const d = new Date(`${dateStr}T12:00:00+09:00`);
+        const names = ['일', '월', '화', '수', '목', '금', '토'];
+        return Number.isNaN(d.getTime()) ? '' : names[d.getDay()];
+      }
+
+      // Compute real-time status per day using live KST clock so even a complete scheduler outage shows missed slots immediately
+      function computeLiveDays(data, kstNow) {
+        const rawDays = Array.isArray(data.days) ? data.days : [];
+        const dayMap = new Map();
+        rawDays.forEach((d) => dayMap.set(d.date, d));
+
+        if (!dayMap.has(kstNow.dateStr)) {
+          dayMap.set(kstNow.dateStr, {
+            date: kstNow.dateStr,
+            slots: {},
+            offHours: [],
+            lastUpdated: '-'
+          });
+        }
+
+        const dates = Array.from(dayMap.keys()).sort((a, b) => b.localeCompare(a));
+        return dates.map((dateStr) => {
+          const src = dayMap.get(dateStr) || {};
+          const srcSlots = src.slots || {};
+          const isToday = dateStr === kstNow.dateStr;
+          const isPast = dateStr < kstNow.dateStr;
+
+          const liveSlots = {};
+          let successCount = 0;
+          let expectedCount = 0;
+          let missedHours = [];
+
+          HOURS.forEach((h) => {
+            const hk = pad2(h);
+            const cell = srcSlots[hk];
+            const passed = isPast || (isToday && (h < kstNow.hour || (h === kstNow.hour && kstNow.minute >= 50)));
+
+            if (cell && cell.status === 'ok') {
+              liveSlots[hk] = cell;
+              successCount++;
+              expectedCount++;
+            } else if (cell && cell.status === 'fail') {
+              liveSlots[hk] = cell;
+              expectedCount++;
+              missedHours.push(`${hk}시(실패)`);
+            } else if (passed) {
+              liveSlots[hk] = { status: 'missed', time: '', count: 0 };
+              expectedCount++;
+              missedHours.push(`${hk}시`);
+            } else {
+              liveSlots[hk] = { status: 'pending', time: '', count: 0 };
+            }
+          });
+
+          return {
+            date: dateStr,
+            isToday,
+            slots: liveSlots,
+            offHours: Array.isArray(src.offHours) ? src.offHours : [],
+            successCount,
+            expectedCount,
+            missedCount: missedHours.length,
+            missedHours,
+            lastUpdated: src.lastUpdated || '-'
+          };
+        });
+      }
+
+      function renderAll(data) {
+        const kstNow = getNowKstParts();
+        document.getElementById('kstClock').textContent = `현재 ${kstNow.display}`;
+
+        if (data.schedule && data.schedule.label) {
+          document.getElementById('scheduleSubtitle').textContent =
+            `목표 스케줄: ${data.schedule.label} · 브라우저 현재 KST 시각 기준으로 누락 시간 자동 판정`;
+        }
+
+        const liveDays = computeLiveDays(data, kstNow);
+        const today = liveDays.find((d) => d.date === kstNow.dateStr) || liveDays[0];
+
+        // KPI 1: Today rate
+        if (today) {
+          const pct = today.expectedCount > 0 ? Math.round((today.successCount / today.expectedCount) * 100) : 100;
+          document.getElementById('kpiTodayRate').textContent = `${today.successCount} / ${today.expectedCount}`;
+          document.getElementById('kpiTodayDetail').textContent =
+            today.expectedCount > 0
+              ? `경과 슬롯 기준 성공률 ${pct}% (일일 목표 총 17회)`
+              : '오늘 06시 첫 업데이트 예정 전입니다.';
+
+          // KPI 2: Today missed
+          document.getElementById('kpiMissedCount').textContent = `${today.missedCount}건`;
+          const missedBox = document.getElementById('kpiMissedList');
+          if (today.missedCount === 0) {
+            missedBox.innerHTML = `<span class="ok-pill">누락 없음 ✓</span>`;
+          } else {
+            missedBox.innerHTML = today.missedHours
+              .map((m) => `<span class="missed-pill">${esc(m)}</span>`)
+              .join('');
+          }
+        }
+
+        // KPI 3: Last success
+        const logs = Array.isArray(data.recentLogs) ? data.recentLogs : [];
+        const lastOk = logs.find((l) => l.status === 'SUCCESS');
+        if (lastOk) {
+          document.getElementById('kpiLastTime').textContent = lastOk.recordedAtKst.slice(5, 16);
+          const lastMs = Date.parse(lastOk.recordedAtKst.replace(' ', 'T') + '+09:00');
+          if (!Number.isNaN(lastMs)) {
+            const diffMin = Math.max(0, Math.round((Date.now() - lastMs) / 60000));
+            const agoText = diffMin < 60
+              ? `${diffMin}분 전 (${lastOk.totalArticles}건 수집)`
+              : `${Math.floor(diffMin / 60)}시간 ${diffMin % 60}분 전 (${lastOk.totalArticles}건 수집)`;
+            document.getElementById('kpiLastAgo').textContent = agoText;
+          } else {
+            document.getElementById('kpiLastAgo').textContent = `${lastOk.totalArticles}건 수집`;
+          }
+        } else {
+          document.getElementById('kpiLastTime').textContent = '기록 없음';
+          document.getElementById('kpiLastAgo').textContent = '아직 수집 기록이 없습니다.';
+        }
+
+        // KPI 4: Last 7 days average
+        const last7 = liveDays.slice(0, 7);
+        const sumSucc = last7.reduce((a, d) => a + d.successCount, 0);
+        const sumExp = last7.reduce((a, d) => a + d.expectedCount, 0);
+        const weekPct = sumExp > 0 ? Math.round((sumSucc / sumExp) * 100) : 0;
+        document.getElementById('kpiWeekRate').textContent = `${weekPct}%`;
+        document.getElementById('kpiWeekDetail').textContent = `최근 ${last7.length}일: ${sumSucc} / ${sumExp} 슬롯 완료`;
+
+        // Render Matrix Table Header
+        const headRow = document.getElementById('matrixHeadRow');
+        headRow.innerHTML =
+          `<th class="col-date">날짜</th>` +
+          HOURS.map((h) => `<th>${pad2(h)}시</th>`).join('') +
+          `<th>기타</th><th>완료/목표</th><th>누락 시간</th>`;
+
+        // Render Matrix Body
+        const onlyMissed = document.getElementById('onlyMissedToggle').checked;
+        const visibleDays = onlyMissed ? liveDays.filter((d) => d.missedCount > 0) : liveDays;
+        const tbody = document.getElementById('matrixBody');
+
+        if (!visibleDays.length) {
+          tbody.innerHTML = `<tr><td colspan="${HOURS.length + 4}" class="empty-msg">표시할 날짜가 없습니다.</td></tr>`;
+        } else {
+          tbody.innerHTML = visibleDays.map((day) => {
+            const dow = getDayOfWeekKor(day.date);
+            const dateBadge = day.isToday ? `${day.date} (${dow}) 오늘` : `${day.date} (${dow})`;
+            const cellsHtml = HOURS.map((h) => {
+              const hk = pad2(h);
+              const cell = day.slots[hk] || { status: 'pending' };
+              if (cell.status === 'ok') {
+                const tip = `${day.date} ${hk}시 완료 (${cell.time} · ${triggerLabel(cell.trigger)} · ${cell.articles || 0}건)`;
+                return `<td class="cell-ok" title="${esc(tip)}">●<span class="cell-time">${esc(cell.time)}</span></td>`;
+              }
+              if (cell.status === 'fail') {
+                return `<td class="cell-fail" title="${esc(day.date)} ${hk}시 실행 실패">!<span class="cell-time">${esc(cell.time || '실패')}</span></td>`;
+              }
+              if (cell.status === 'missed') {
+                return `<td class="cell-missed" title="${esc(day.date)} ${hk}시 누락">✕</td>`;
+              }
+              return `<td class="cell-pending" title="예정">·</td>`;
+            }).join('');
+
+            const offHtml = day.offHours.length ? esc(day.offHours.join(', ')) : '-';
+            const rateHtml = `<strong>${day.successCount}</strong> / ${day.expectedCount}`;
+            const missedHtml = day.missedCount > 0
+              ? `<span style="color:var(--accent); font-weight:600;">${esc(day.missedHours.join(', '))}</span>`
+              : `<span style="color:var(--cat-economy); font-weight:600;">없음</span>`;
+
+            return `<tr class="${day.isToday ? 'is-today' : ''}">
+              <td class="col-date">${esc(dateBadge)}</td>
+              ${cellsHtml}
+              <td class="col-off">${offHtml}</td>
+              <td>${rateHtml}</td>
+              <td class="col-missed-list">${missedHtml}</td>
+            </tr>`;
+          }).join('');
+        }
+
+        // Render Recent Logs
+        const logSlice = logs.slice(0, 60);
+        document.getElementById('logCountMeta').textContent = `총 저장 이력 ${logs.length}건 중 최근 ${logSlice.length}건`;
+        const logBody = document.getElementById('logBody');
+        if (!logSlice.length) {
+          logBody.innerHTML = `<tr><td colspan="7" class="empty-msg">실행 기록이 아직 없습니다.</td></tr>`;
+        } else {
+          logBody.innerHTML = logSlice.map((l) => {
+            const ok = l.status === 'SUCCESS';
+            const statusBadge = ok
+              ? `<span class="badge-status badge-status--ok">성공</span>`
+              : `<span class="badge-status badge-status--fail">실패</span>`;
+            const artText = ok && l.totalArticles > 0
+              ? `${l.totalArticles}건 (종합 ${l.generalCount} · 경제 ${l.economyCount})`
+              : '-';
+            const durText = l.durationSec > 0 ? `${l.durationSec}초` : '-';
+            const noteText = [l.scheduledCron ? `cron: ${l.scheduledCron}` : '', l.note || ''].filter(Boolean).join(' · ');
+            return `<tr>
+              <td><strong>${esc(l.recordedAtKst)}</strong></td>
+              <td>${pad2(l.hourSlot)}시</td>
+              <td>${statusBadge}</td>
+              <td><span class="badge-trig">${esc(triggerLabel(l.trigger))}</span></td>
+              <td>${esc(artText)}</td>
+              <td>${esc(durText)}</td>
+              <td style="color:var(--ink-muted);">${esc(noteText || '-')}</td>
+            </tr>`;
+          }).join('');
+        }
+      }
+
+      async function loadStatus(silent = false) {
+        try {
+          const res = await fetch(`data/update_status.json?t=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          cachedData = await res.json();
+          renderAll(cachedData);
+          if (!silent) showToast('업데이트 현황 시트를 최신화했습니다.');
+        } catch (err) {
+          document.getElementById('matrixBody').innerHTML =
+            `<tr><td colspan="22" class="empty-msg">현황 데이터를 불러오지 못했습니다. (${esc(err.message)})</td></tr>`;
+        }
+      }
+
+      initTheme();
+
+      const formulaText = `=IMPORTDATA("https://ychae22.github.io/THE_DAILY_TEN_NEWS_by_Yujin/data/update_matrix.csv")`;
+      document.getElementById('gsheetFormula').textContent = formulaText;
+      document.getElementById('copyGsheetBtn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(formulaText);
+          showToast('구글 시트 연동 수식을 복사했습니다. A1 셀에 붙여넣으세요!');
+        } catch {
+          showToast('아래 수식을 직접 드래그해 복사해 주세요.');
+        }
+      });
+
+      document.getElementById('reloadStatusBtn').addEventListener('click', () => loadStatus(false));
+      document.getElementById('onlyMissedToggle').addEventListener('change', () => {
+        if (cachedData) renderAll(cachedData);
+      });
+
+      loadStatus(true);
+    })();
+  </script>
+</body>
+</html>

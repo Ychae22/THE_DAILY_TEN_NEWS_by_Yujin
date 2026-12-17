@@ -1,0 +1,2377 @@
+{
+    "generatedAt":  "2026-12-17 16:18:38",
+    "timezone":  "Asia/Seoul (KST)",
+    "schedule":  {
+                     "startHour":  6,
+                     "endHour":  22,
+                     "minute":  5,
+                     "totalSlots":  17,
+                     "label":  "매일 06:05 ~ 22:05 KST (1시간 간격 · 하루 17회)",
+                     "crons":  [
+                                   "5 21-23 * * *",
+                                   "5 0-13 * * *"
+                               ]
+                 },
+    "days":  [
+                 {
+                     "date":  "2026-12-17",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "ok",
+                                              "time":  "10:47",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "ok",
+                                              "time":  "11:19",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "04:28"
+                                  ],
+                     "successCount":  2,
+                     "expectedCount":  10,
+                     "missedCount":  8,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         9,
+                                         12,
+                                         13,
+                                         14,
+                                         15
+                                     ],
+                     "lastUpdated":  "2026-12-17 11:19"
+                 },
+                 {
+                     "date":  "2026-12-16",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "ok",
+                                              "time":  "08:46",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "ok",
+                                              "time":  "13:21",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "ok",
+                                              "time":  "18:49",
+                                              "count":  2,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "00:25",
+                                      "01:00",
+                                      "23:49"
+                                  ],
+                     "successCount":  3,
+                     "expectedCount":  17,
+                     "missedCount":  14,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         9,
+                                         10,
+                                         11,
+                                         12,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-16 23:49"
+                 },
+                 {
+                     "date":  "2026-12-15",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "ok",
+                                              "time":  "15:41",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "04:59"
+                                  ],
+                     "successCount":  1,
+                     "expectedCount":  17,
+                     "missedCount":  16,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         9,
+                                         10,
+                                         11,
+                                         12,
+                                         13,
+                                         14,
+                                         16,
+                                         17,
+                                         18,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-15 15:41"
+                 },
+                 {
+                     "date":  "2026-12-14",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "ok",
+                                              "time":  "09:57",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "ok",
+                                              "time":  "18:58",
+                                              "count":  2,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "03:24"
+                                  ],
+                     "successCount":  2,
+                     "expectedCount":  17,
+                     "missedCount":  15,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         10,
+                                         11,
+                                         12,
+                                         13,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-14 18:58"
+                 },
+                 {
+                     "date":  "2026-12-13",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "ok",
+                                              "time":  "10:12",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "ok",
+                                              "time":  "18:38",
+                                              "count":  2,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "03:53"
+                                  ],
+                     "successCount":  2,
+                     "expectedCount":  17,
+                     "missedCount":  15,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         9,
+                                         11,
+                                         12,
+                                         13,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-13 18:38"
+                 },
+                 {
+                     "date":  "2026-12-12",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "ok",
+                                              "time":  "11:31",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "ok",
+                                              "time":  "20:50",
+                                              "count":  2,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "05:04"
+                                  ],
+                     "successCount":  2,
+                     "expectedCount":  17,
+                     "missedCount":  15,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         9,
+                                         10,
+                                         12,
+                                         13,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         18,
+                                         19,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-12 20:50"
+                 },
+                 {
+                     "date":  "2026-12-11",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "ok",
+                                              "time":  "11:39",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "ok",
+                                              "time":  "19:55",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "ok",
+                                              "time":  "20:32",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "03:53"
+                                  ],
+                     "successCount":  3,
+                     "expectedCount":  17,
+                     "missedCount":  14,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         9,
+                                         10,
+                                         12,
+                                         13,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         18,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-11 20:32"
+                 },
+                 {
+                     "date":  "2026-12-10",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "ok",
+                                              "time":  "09:08",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "ok",
+                                              "time":  "18:34",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "ok",
+                                              "time":  "19:21",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "02:19"
+                                  ],
+                     "successCount":  3,
+                     "expectedCount":  17,
+                     "missedCount":  14,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         10,
+                                         11,
+                                         12,
+                                         13,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-10 19:21"
+                 },
+                 {
+                     "date":  "2026-12-09",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "ok",
+                                              "time":  "06:24",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "ok",
+                                              "time":  "14:43",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "ok",
+                                              "time":  "15:42",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+
+                                  ],
+                     "successCount":  3,
+                     "expectedCount":  17,
+                     "missedCount":  14,
+                     "missedHours":  [
+                                         7,
+                                         8,
+                                         9,
+                                         10,
+                                         11,
+                                         12,
+                                         13,
+                                         16,
+                                         17,
+                                         18,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-09 15:42"
+                 },
+                 {
+                     "date":  "2026-12-08",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "ok",
+                                              "time":  "07:54",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "ok",
+                                              "time":  "16:39",
+                                              "count":  2,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "23:52"
+                                  ],
+                     "successCount":  2,
+                     "expectedCount":  17,
+                     "missedCount":  15,
+                     "missedHours":  [
+                                         6,
+                                         8,
+                                         9,
+                                         10,
+                                         11,
+                                         12,
+                                         13,
+                                         14,
+                                         15,
+                                         17,
+                                         18,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-08 23:52"
+                 },
+                 {
+                     "date":  "2026-12-07",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "ok",
+                                              "time":  "11:57",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "23:10"
+                                  ],
+                     "successCount":  1,
+                     "expectedCount":  17,
+                     "missedCount":  16,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         9,
+                                         10,
+                                         12,
+                                         13,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         18,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-07 23:10"
+                 },
+                 {
+                     "date":  "2026-12-06",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "ok",
+                                              "time":  "14:24",
+                                              "count":  1,
+                                              "trigger":  "legacy_schedule",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "missed",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+
+                                  ],
+                     "successCount":  1,
+                     "expectedCount":  17,
+                     "missedCount":  16,
+                     "missedHours":  [
+                                         6,
+                                         7,
+                                         8,
+                                         9,
+                                         10,
+                                         11,
+                                         12,
+                                         13,
+                                         15,
+                                         16,
+                                         17,
+                                         18,
+                                         19,
+                                         20,
+                                         21,
+                                         22
+                                     ],
+                     "lastUpdated":  "2026-12-06 14:24"
+                 }
+             ],
+    "recentLogs":  [
+                       {
+                           "recordedAtKst":  "2026-12-17 11:19:10",
+                           "date":  "2026-12-17",
+                           "hourSlot":  11,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-17 10:47:18",
+                           "date":  "2026-12-17",
+                           "hourSlot":  10,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-17 04:28:37",
+                           "date":  "2026-12-17",
+                           "hourSlot":  4,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-16 23:49:42",
+                           "date":  "2026-12-16",
+                           "hourSlot":  23,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-16 18:49:11",
+                           "date":  "2026-12-16",
+                           "hourSlot":  18,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-16 18:30:26",
+                           "date":  "2026-12-16",
+                           "hourSlot":  18,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-16 13:21:14",
+                           "date":  "2026-12-16",
+                           "hourSlot":  13,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-16 08:46:02",
+                           "date":  "2026-12-16",
+                           "hourSlot":  8,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-16 01:00:19",
+                           "date":  "2026-12-16",
+                           "hourSlot":  1,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-16 00:25:58",
+                           "date":  "2026-12-16",
+                           "hourSlot":  0,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-15 15:41:47",
+                           "date":  "2026-12-15",
+                           "hourSlot":  15,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-15 04:59:38",
+                           "date":  "2026-12-15",
+                           "hourSlot":  4,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-14 18:58:20",
+                           "date":  "2026-12-14",
+                           "hourSlot":  18,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-14 18:31:21",
+                           "date":  "2026-12-14",
+                           "hourSlot":  18,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-14 09:57:04",
+                           "date":  "2026-12-14",
+                           "hourSlot":  9,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-14 03:24:02",
+                           "date":  "2026-12-14",
+                           "hourSlot":  3,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-13 18:38:39",
+                           "date":  "2026-12-13",
+                           "hourSlot":  18,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-13 18:07:01",
+                           "date":  "2026-12-13",
+                           "hourSlot":  18,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-13 10:12:29",
+                           "date":  "2026-12-13",
+                           "hourSlot":  10,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-13 03:53:41",
+                           "date":  "2026-12-13",
+                           "hourSlot":  3,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-12 20:50:55",
+                           "date":  "2026-12-12",
+                           "hourSlot":  20,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-12 20:04:25",
+                           "date":  "2026-12-12",
+                           "hourSlot":  20,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-12 11:31:16",
+                           "date":  "2026-12-12",
+                           "hourSlot":  11,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-12 05:04:41",
+                           "date":  "2026-12-12",
+                           "hourSlot":  5,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-11 20:32:55",
+                           "date":  "2026-12-11",
+                           "hourSlot":  20,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-11 19:55:26",
+                           "date":  "2026-12-11",
+                           "hourSlot":  19,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-11 11:39:53",
+                           "date":  "2026-12-11",
+                           "hourSlot":  11,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-11 03:53:51",
+                           "date":  "2026-12-11",
+                           "hourSlot":  3,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-10 19:21:37",
+                           "date":  "2026-12-10",
+                           "hourSlot":  19,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-10 18:34:45",
+                           "date":  "2026-12-10",
+                           "hourSlot":  18,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-10 09:08:19",
+                           "date":  "2026-12-10",
+                           "hourSlot":  9,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-10 02:19:48",
+                           "date":  "2026-12-10",
+                           "hourSlot":  2,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-09 15:42:19",
+                           "date":  "2026-12-09",
+                           "hourSlot":  15,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-09 14:43:35",
+                           "date":  "2026-12-09",
+                           "hourSlot":  14,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-09 06:24:22",
+                           "date":  "2026-12-09",
+                           "hourSlot":  6,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-08 23:52:44",
+                           "date":  "2026-12-08",
+                           "hourSlot":  23,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-08 16:39:06",
+                           "date":  "2026-12-08",
+                           "hourSlot":  16,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-08 16:08:00",
+                           "date":  "2026-12-08",
+                           "hourSlot":  16,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-08 07:54:34",
+                           "date":  "2026-12-08",
+                           "hourSlot":  7,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-07 23:10:21",
+                           "date":  "2026-12-07",
+                           "hourSlot":  23,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-07 11:57:11",
+                           "date":  "2026-12-07",
+                           "hourSlot":  11,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       },
+                       {
+                           "recordedAtKst":  "2026-12-06 14:24:55",
+                           "date":  "2026-12-06",
+                           "hourSlot":  14,
+                           "trigger":  "legacy_schedule",
+                           "scheduledCron":  "",
+                           "status":  "SUCCESS",
+                           "totalArticles":  0,
+                           "generalCount":  0,
+                           "economyCount":  0,
+                           "duplicatesRemoved":  0,
+                           "durationSec":  0,
+                           "note":  "기존 커밋 이력(구 4회 스케줄)"
+                       }
+                   ]
+}

@@ -1154,3 +1154,14 @@ Write-Host "`n==================================================" -ForegroundCol
 Write-Host " 수집 완료! 저장 위치: $LatestJsonPath" -ForegroundColor Green
 Write-Host " Top 10 구성 완료 / 전체 기사 $($UniqueArticles.Count)건 / 키워드: $($Top3Names -join ' · ')" -ForegroundColor Green
 Write-Host "==================================================" -ForegroundColor Green
+
+if ($env:GITHUB_ACTIONS -ne "true") {
+    $RecordScript = Join-Path (Split-Path -Parent $MyInvocation.MyCommand.Path) "record_update.ps1"
+    if (Test-Path $RecordScript) {
+        try {
+            & $RecordScript -OutDir $OutDir -Trigger "local" -Status "SUCCESS" -Note "로컬 PC 수집"
+        } catch {
+            Write-Warning "업데이트 기록 시트 갱신 중 경고: $($_.Exception.Message)"
+        }
+    }
+}

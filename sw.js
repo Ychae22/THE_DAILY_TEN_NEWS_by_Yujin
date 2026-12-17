@@ -1,7 +1,8 @@
-const CACHE_NAME = 'daily-ten-v11';
+const CACHE_NAME = 'daily-ten-v12';
 const APP_SHELL = [
   './',
   './index.html',
+  './status.html',
   './styles.css',
   './app.js',
   './manifest.webmanifest',

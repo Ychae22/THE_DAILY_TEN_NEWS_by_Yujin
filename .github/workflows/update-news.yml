@@ -2,12 +2,12 @@ name: Daily News Auto Update
 
 on:
   schedule:
-    # GitHub Actions 정각(:00) 부하 누락 방지를 위해 비정각 분산 + 오전 백업 슬롯 포함
-    # 매일 06:17 KST (21:17 UTC) · 07:13 KST (22:13 UTC) · 12:43 KST (03:43 UTC) · 18:17 KST (09:17 UTC)
-    - cron: '17 21 * * *'
-    - cron: '13 22 * * *'
-    - cron: '43 3 * * *'
-    - cron: '17 9 * * *'
+    # 매일 오전 06시 ~ 오후 22시 (KST) 1시간 간격 · 총 17회/일
+    # 정각(:00) 피크 부하 누락 완화를 위해 매시 05분(비정각)으로 분산 실행
+    # UTC 21:05~23:05 = KST 06:05~08:05 (3회)
+    - cron: '5 21-23 * * *'
+    # UTC 00:05~13:05 = KST 09:05~22:05 (14회)
+    - cron: '5 0-13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -25,23 +25,86 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Fetch latest news from 14 Korean outlets
-        shell: powershell
-        run: |
-          powershell -NoProfile -ExecutionPolicy Bypass -File scripts/fetch_news.ps1
-
-      - name: Commit and push updated news data
+        id: fetch
         shell: pwsh
+        continue-on-error: true
+        run: |
+          $sw = [System.Diagnostics.Stopwatch]::StartNew()
+          powershell -NoProfile -ExecutionPolicy Bypass -File scripts/fetch_news.ps1
+          $exitCode = $LASTEXITCODE
+          $sw.Stop()
+          $dur = [int][Math]::Round($sw.Elapsed.TotalSeconds)
+          "duration=$dur" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+          if ($exitCode -eq 0) {
+            "status=SUCCESS" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+          } else {
+            "status=FAIL" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+            exit $exitCode
+          }
+
+      - name: Record update log & missed-hour check sheet
+        if: always()
+        shell: pwsh
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULED_CRON: ${{ github.event.schedule }}
+          FETCH_STATUS: ${{ steps.fetch.outputs.status }}
+          FETCH_DURATION: ${{ steps.fetch.outputs.duration }}
+        run: |
+          $st = if ([string]::IsNullOrWhiteSpace($env:FETCH_STATUS)) { "FAIL" } else { $env:FETCH_STATUS }
+          $dur = 0
+          [void][int]::TryParse($env:FETCH_DURATION, [ref]$dur)
+          $note = if ($st -eq "SUCCESS") { "GitHub Actions 자동 수집" } else { "수집 스크립트 오류 발생" }
+          if ($env:EVENT_NAME -eq "workflow_dispatch" -and $st -eq "SUCCESS") {
+            $note = "GitHub Actions 수동 실행"
+          }
+          powershell -NoProfile -ExecutionPolicy Bypass -File scripts/record_update.ps1 `
+            -Trigger $env:EVENT_NAME `
+            -ScheduledCron $env:SCHEDULED_CRON `
+            -Status $st `
+            -DurationSec $dur `
+            -Note $note
+
+      - name: Commit and push updated news data & check sheets
+        if: always()
+        shell: pwsh
+        env:
+          FETCH_STATUS: ${{ steps.fetch.outputs.status }}
         run: |
           $kst = [System.TimeZoneInfo]::ConvertTimeFromUtc([DateTime]::UtcNow, [System.TimeZoneInfo]::FindSystemTimeZoneById("Korea Standard Time"))
           $stamp = $kst.ToString("yyyy-MM-dd HH:mm")
+          $st = if ([string]::IsNullOrWhiteSpace($env:FETCH_STATUS)) { "FAIL" } else { $env:FETCH_STATUS }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           git diff --cached --quiet
           if ($LASTEXITCODE -ne 0) {
-            git commit -m "chore(news): update daily news ($stamp KST)"
-            git pull --rebase origin main
-            git push
+            $msg = if ($st -eq "SUCCESS") {
+              "chore(news): update daily news ($stamp KST)"
+            } else {
+              "chore(log): record failed update ($stamp KST)"
+            }
+            git commit -m $msg
+            $pushed = $false
+            for ($attempt = 1; $attempt -le 3; $attempt++) {
+              git pull --rebase origin main
+              git push
+              if ($LASTEXITCODE -eq 0) {
+                $pushed = $true
+                break
+              }
+              Start-Sleep -Seconds 3
+            }
+            if (-not $pushed) {
+              throw "Failed to push after 3 attempts."
+            }
           } else {
             Write-Host "No changes in data/ to commit."
           }
+
+      - name: Fail job if news fetch failed
+        if: steps.fetch.outputs.status != 'SUCCESS'
+        shell: pwsh
+        run: |
+          Write-Error "News fetch step failed. Check fetch step logs above."
+          exit 1

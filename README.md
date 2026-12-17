@@ -41,7 +41,13 @@ Google 뉴스 · 중앙일보 · 조선일보 · 동아일보 · 연합뉴스 ·
 
 ### 방법 B. 밖에서도 24시간·매일 자동 업데이트로 쓰기 (GitHub Pages + GitHub Actions)
 - 이 저장소에는 `.github/workflows/update-news.yml` 자동 수집 워크플로우가 포함되어 있습니다.
-- 매일 **06:17 · 07:13 · 12:43 · 18:17 (KST)** 에 14개 언론사 최신 기사를 자동 수집·중복 정리하여 `data/`를 갱신하며(정각 부하 누락 방지를 위한 비정각 + 오전 백업 슬롯), GitHub 저장소의 **Actions → Daily News Auto Update → Run workflow** 버튼으로 언제든 수동 갱신할 수 있습니다.
+- 매일 **오전 06:05 ~ 오후 22:05 (KST) 1시간 간격(하루 17회)**으로 14개 언론사 최신 기사를 자동 수집·중복 정리하여 `data/`를 갱신합니다(정각 피크 부하 누락 완화를 위해 매시 05분 분산 실행).
+- 매 실행마다 성공/실패 여부와 수집 건수가 아래 시트에 자동 누적되어 **빠진 시간대(누락)**를 한눈에 확인할 수 있습니다.
+  - **웹 현황 시트**: `https://ychae22.github.io/THE_DAILY_TEN_NEWS_by_Yujin/status.html`
+  - **시간대 체크 매트릭스 CSV**: `data/update_matrix.csv` (날짜 × 06~22시 `O / X / -`)
+  - **상세 실행 로그 CSV**: `data/update_log.csv`
+  - **Google Sheets 실시간 연동**: 구글 시트 `A1` 셀에 `=IMPORTDATA("https://ychae22.github.io/THE_DAILY_TEN_NEWS_by_Yujin/data/update_matrix.csv")` 입력
+- GitHub 저장소의 **Actions → Daily News Auto Update → Run workflow** 버튼으로 언제든 수동 갱신할 수 있습니다.
 - GitHub Pages 주소로 휴대폰에서 접속한 뒤 `홈 화면에 추가`하면 PC를 꺼둬도 매일 최신 뉴스를 앱처럼 볼 수 있습니다.
 
 ---
