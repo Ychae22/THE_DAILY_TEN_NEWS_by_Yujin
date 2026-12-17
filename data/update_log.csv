@@ -1,4 +1,5 @@
 ﻿recorded_at_kst,date,hour_slot,trigger,scheduled_cron,status,total_articles,general_count,economy_count,duplicates_removed,duration_sec,note
+2026-12-17 16:22:20,2026-12-17,16,manual,,SUCCESS,99,27,72,6,28,GitHub Actions 수동 실행
 2026-12-17 11:19:10,2026-12-17,11,legacy_schedule,,SUCCESS,0,0,0,0,0,기존 커밋 이력(구 4회 스케줄)
 2026-12-17 10:47:18,2026-12-17,10,legacy_schedule,,SUCCESS,0,0,0,0,0,기존 커밋 이력(구 4회 스케줄)
 2026-12-17 04:28:37,2026-12-17,04,legacy_schedule,,SUCCESS,0,0,0,0,0,기존 커밋 이력(구 4회 스케줄)
