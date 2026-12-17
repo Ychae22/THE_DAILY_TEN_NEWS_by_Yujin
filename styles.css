@@ -215,15 +215,6 @@ button, input, select {
   width: 32px;
 }
 
-.icon-pill.is-loading .svg-icon--spin {
-  animation: spin 0.9s linear infinite;
-}
-
-@keyframes spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
 /* ---------- Magazine Masthead ---------- */
 .masthead {
   padding: 26px 0 16px;

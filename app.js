@@ -64,7 +64,6 @@
     editionDate: document.getElementById('editionDate'),
     editionUpdated: document.getElementById('editionUpdated'),
     archiveSelect: document.getElementById('archiveSelect'),
-    refreshBtn: document.getElementById('refreshBtn'),
     installGuideBtn: document.getElementById('installGuideBtn'),
     themeToggle: document.getElementById('themeToggle'),
     themeIcon: document.getElementById('themeIcon'),
@@ -847,36 +846,6 @@
     el.themeToggle.addEventListener('click', () => {
       const cur = document.documentElement.getAttribute('data-theme') || 'light';
       applyTheme(cur === 'dark' ? 'light' : 'dark');
-    });
-
-    // Live Refresh
-    el.refreshBtn.addEventListener('click', async () => {
-      if (el.refreshBtn.classList.contains('is-loading')) return;
-      el.refreshBtn.classList.add('is-loading');
-      if (!isLocalServerHost()) {
-        showToast('최신 뉴스 데이터를 확인하고 있습니다...');
-        try {
-          await loadNewsData('data/latest.json');
-          await loadArchiveList();
-          showToast('최신 배포 데이터를 불러왔습니다. (매일 자동 업데이트)');
-        } finally {
-          el.refreshBtn.classList.remove('is-loading');
-        }
-        return;
-      }
-      showToast('최신 뉴스를 수집하고 중복 기사를 정리하고 있습니다 (약 25초 소요)...');
-      try {
-        const res = await fetch('/api/refresh', { method: 'POST' });
-        if (!res.ok) throw new Error('서버 응답 오류');
-        await loadNewsData('data/latest.json');
-        await loadArchiveList();
-        showToast('오늘의 뉴스 Top 10 & 탭별 키워드 업데이트 완료!');
-      } catch {
-        await loadNewsData('data/latest.json');
-        showToast('로컬 서버(실행하기.bat)로 실행하면 버튼으로 실시간 수집이 가능합니다.');
-      } finally {
-        el.refreshBtn.classList.remove('is-loading');
-      }
     });
 
     // Install Guide Modal

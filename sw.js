@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daily-ten-v12';
+const CACHE_NAME = 'daily-ten-v13';
 const APP_SHELL = [
   './',
   './index.html',
