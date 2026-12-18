@@ -1,4 +1,5 @@
 ﻿recorded_at_kst,date,hour_slot,trigger,scheduled_cron,status,total_articles,general_count,economy_count,duplicates_removed,duration_sec,note
+2026-12-18 09:26:40,2026-12-18,09,schedule,5 21-23 * * *,SUCCESS,101,34,67,4,23,GitHub Actions 자동 수집
 2026-12-18 00:01:46,2026-12-18,00,schedule,5 0-13 * * *,SUCCESS,85,21,64,10,32,GitHub Actions 자동 수집
 2026-12-17 16:22:20,2026-12-17,16,manual,,SUCCESS,99,27,72,6,28,GitHub Actions 수동 실행
 2026-12-17 11:19:10,2026-12-17,11,legacy_schedule,,SUCCESS,0,0,0,0,0,기존 커밋 이력(구 4회 스케줄)
