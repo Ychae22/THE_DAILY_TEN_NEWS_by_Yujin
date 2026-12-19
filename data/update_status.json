@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-19 19:41:38",
+    "generatedAt":  "2026-12-20 00:51:18",
     "timezone":  "Asia/Seoul (KST)",
     "schedule":  {
                      "startHour":  6,
@@ -13,6 +13,140 @@
                                ]
                  },
     "days":  [
+                 {
+                     "date":  "2026-12-20",
+                     "slots":  {
+                                   "06":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "07":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "08":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "09":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "10":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "11":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "12":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "13":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "14":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "15":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "16":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "17":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "18":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "19":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "20":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "21":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          },
+                                   "22":  {
+                                              "status":  "pending",
+                                              "time":  "",
+                                              "count":  0,
+                                              "trigger":  "",
+                                              "articles":  0
+                                          }
+                               },
+                     "offHours":  [
+                                      "00:51"
+                                  ],
+                     "successCount":  0,
+                     "expectedCount":  0,
+                     "missedCount":  0,
+                     "missedHours":  [
+
+                                     ],
+                     "lastUpdated":  "2026-12-20 00:51"
+                 },
                  {
                      "date":  "2026-12-19",
                      "slots":  {
@@ -115,21 +249,21 @@
                                               "articles":  94
                                           },
                                    "20":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "21":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "22":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
@@ -140,8 +274,8 @@
                                       "03:04"
                                   ],
                      "successCount":  3,
-                     "expectedCount":  14,
-                     "missedCount":  11,
+                     "expectedCount":  17,
+                     "missedCount":  14,
                      "missedHours":  [
                                          6,
                                          7,
@@ -153,7 +287,10 @@
                                          15,
                                          16,
                                          17,
-                                         18
+                                         18,
+                                         20,
+                                         21,
+                                         22
                                      ],
                      "lastUpdated":  "2026-12-19 19:41"
                  },
@@ -2082,6 +2219,20 @@
                  }
              ],
     "recentLogs":  [
+                       {
+                           "recordedAtKst":  "2026-12-20 00:51:18",
+                           "date":  "2026-12-20",
+                           "hourSlot":  0,
+                           "trigger":  "schedule",
+                           "scheduledCron":  "5 0-13 * * *",
+                           "status":  "SUCCESS",
+                           "totalArticles":  93,
+                           "generalCount":  33,
+                           "economyCount":  60,
+                           "duplicatesRemoved":  12,
+                           "durationSec":  25,
+                           "note":  "GitHub Actions 자동 수집"
+                       },
                        {
                            "recordedAtKst":  "2026-12-19 19:41:38",
                            "date":  "2026-12-19",
