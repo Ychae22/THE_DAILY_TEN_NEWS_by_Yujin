@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-19 13:58:29",
+    "generatedAt":  "2026-12-19 19:41:38",
     "timezone":  "Asia/Seoul (KST)",
     "schedule":  {
                      "startHour":  6,
@@ -73,46 +73,46 @@
                                               "articles":  96
                                           },
                                    "14":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "15":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "16":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "17":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "18":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "19":  {
-                                              "status":  "pending",
-                                              "time":  "",
-                                              "count":  0,
-                                              "trigger":  "",
-                                              "articles":  0
+                                              "status":  "ok",
+                                              "time":  "19:41",
+                                              "count":  1,
+                                              "trigger":  "schedule",
+                                              "articles":  94
                                           },
                                    "20":  {
                                               "status":  "pending",
@@ -139,18 +139,23 @@
                      "offHours":  [
                                       "03:04"
                                   ],
-                     "successCount":  2,
-                     "expectedCount":  8,
-                     "missedCount":  6,
+                     "successCount":  3,
+                     "expectedCount":  14,
+                     "missedCount":  11,
                      "missedHours":  [
                                          6,
                                          7,
                                          8,
                                          10,
                                          11,
-                                         12
+                                         12,
+                                         14,
+                                         15,
+                                         16,
+                                         17,
+                                         18
                                      ],
-                     "lastUpdated":  "2026-12-19 13:58"
+                     "lastUpdated":  "2026-12-19 19:41"
                  },
                  {
                      "date":  "2026-12-18",
@@ -2077,6 +2082,20 @@
                  }
              ],
     "recentLogs":  [
+                       {
+                           "recordedAtKst":  "2026-12-19 19:41:38",
+                           "date":  "2026-12-19",
+                           "hourSlot":  19,
+                           "trigger":  "schedule",
+                           "scheduledCron":  "5 0-13 * * *",
+                           "status":  "SUCCESS",
+                           "totalArticles":  94,
+                           "generalCount":  38,
+                           "economyCount":  56,
+                           "duplicatesRemoved":  11,
+                           "durationSec":  29,
+                           "note":  "GitHub Actions 자동 수집"
+                       },
                        {
                            "recordedAtKst":  "2026-12-19 13:58:29",
                            "date":  "2026-12-19",
