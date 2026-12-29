@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-29 12:37:34",
+    "generatedAt":  "2026-12-29 15:57:45",
     "timezone":  "Asia/Seoul (KST)",
     "schedule":  {
                      "startHour":  6,
@@ -66,25 +66,25 @@
                                               "articles":  102
                                           },
                                    "13":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "14":  {
-                                              "status":  "pending",
+                                              "status":  "missed",
                                               "time":  "",
                                               "count":  0,
                                               "trigger":  "",
                                               "articles":  0
                                           },
                                    "15":  {
-                                              "status":  "pending",
-                                              "time":  "",
-                                              "count":  0,
-                                              "trigger":  "",
-                                              "articles":  0
+                                              "status":  "ok",
+                                              "time":  "15:57",
+                                              "count":  1,
+                                              "trigger":  "schedule",
+                                              "articles":  95
                                           },
                                    "16":  {
                                               "status":  "pending",
@@ -139,18 +139,20 @@
                      "offHours":  [
                                       "02:41"
                                   ],
-                     "successCount":  1,
-                     "expectedCount":  7,
-                     "missedCount":  6,
+                     "successCount":  2,
+                     "expectedCount":  10,
+                     "missedCount":  8,
                      "missedHours":  [
                                          6,
                                          7,
                                          8,
                                          9,
                                          10,
-                                         11
+                                         11,
+                                         13,
+                                         14
                                      ],
-                     "lastUpdated":  "2026-12-29 12:37"
+                     "lastUpdated":  "2026-12-29 15:57"
                  },
                  {
                      "date":  "2026-12-28",
@@ -3551,6 +3553,20 @@
                  }
              ],
     "recentLogs":  [
+                       {
+                           "recordedAtKst":  "2026-12-29 15:57:45",
+                           "date":  "2026-12-29",
+                           "hourSlot":  15,
+                           "trigger":  "schedule",
+                           "scheduledCron":  "5 0-13 * * *",
+                           "status":  "SUCCESS",
+                           "totalArticles":  95,
+                           "generalCount":  30,
+                           "economyCount":  65,
+                           "duplicatesRemoved":  10,
+                           "durationSec":  28,
+                           "note":  "GitHub Actions 자동 수집"
+                       },
                        {
                            "recordedAtKst":  "2026-12-29 12:37:34",
                            "date":  "2026-12-29",
